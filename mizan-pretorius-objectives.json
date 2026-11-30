@@ -1,6 +1,72 @@
 {
   "objectives": [
     {
+      "objective_id": "5ad8eadcz4954z3b1bzaae9z926246188d22",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",,,HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,HS20 Searches Completed 90D",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Mizan Pretorius",
+      "CSM Owner": "Vanessa Viertel",
+      "Objective Created Date": "2026-11-30",
+      "Account ID": "ed11d62c-6ae1-43f3-b434-8f77a769b687",
+      "Salesforce Opportunity ID": "006PH00000i25TjYAI",
+      "Objective Created By": "mizan.pretorius@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "809d4ef1z0134z34fbz808bza3013a2488fa",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Mizan Pretorius",
+      "CSM Owner": "Vanessa Viertel",
+      "Objective Created Date": "2026-11-30",
+      "Account ID": "ed11d62c-6ae1-43f3-b434-8f77a769b687",
+      "Salesforce Opportunity ID": "006PH00000i25TjYAI",
+      "Objective Created By": "mizan.pretorius@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "eee0366dz52d5z3b4ez9996zde7edf7f2ba3",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Mizan Pretorius",
+      "CSM Owner": "Vanessa Viertel",
+      "Objective Created Date": "2026-11-30",
+      "Account ID": "ed11d62c-6ae1-43f3-b434-8f77a769b687",
+      "Salesforce Opportunity ID": "006PH00000i25TjYAI",
+      "Objective Created By": "mizan.pretorius@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "0ac7a58azce2az3e36z8cd7z47cc0bf8f16a",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -507,7 +573,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-11-29T11:51:15.031Z",
-  "total": 23,
+  "fetched_at": "2026-11-30T11:51:15.969Z",
+  "total": 26,
   "im_name": "Mizan Pretorius"
 }
