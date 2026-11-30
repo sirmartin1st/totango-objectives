@@ -227,11 +227,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 55.555557,
+        "percentage_of_completed_milestones": 66.666664,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 5
+        "number_of_completed_milestones": 6
       },
-      "Pct Milestones Completed": 55.555557,
+      "Pct Milestones Completed": 66.666664,
       "Milestone Names": ",HS20 Articles Clicked 90D,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,,,MI IG Setup New,HS20 Searches Completed 90D,MI FB Setup New",
       "Onboarding Stage": "Training",
       "Implementation Manager": "Aimi Hatayama",
@@ -239,28 +239,6 @@
       "Objective Created Date": "2026-10-12",
       "Account ID": "91609fda-08fe-4f1f-8b8b-e703677c061a",
       "Salesforce Opportunity ID": "006PH00000rK81KYAS",
-      "Objective Created By": "aimi.hatayama@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "a78ae6b6z5303z3e8fz9837z66e28d2fafa0",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 77.77778,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 7
-      },
-      "Pct Milestones Completed": 77.77778,
-      "Milestone Names": "HS20 Articles Clicked 90D,MI IG Setup New,,,,HS20 Searches Completed 90D,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Aimi Hatayama",
-      "CSM Owner": "Shizuku Takayama",
-      "Objective Created Date": "2026-10-12",
-      "Account ID": "e2883264-62ab-4949-8848-f14f7828a650",
-      "Salesforce Opportunity ID": "006PH00000pdeHxYAI",
       "Objective Created By": "aimi.hatayama@meltwater.com",
       "Objective Description": ""
     },
@@ -372,50 +350,6 @@
       "Account ID": "b7a62a97-0ca0-4848-a4a4-d00f87519159",
       "Salesforce Opportunity ID": "006PH00000nEH3hYAG",
       "Objective Created By": "aimi.hatayama@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "9265136fz372dz3060zb878z71e7242173ce",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Influencer Marketing",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 28.571428,
-        "number_of_linked_milestones": 7,
-        "number_of_completed_milestones": 2
-      },
-      "Pct Milestones Completed": 28.571428,
-      "Milestone Names": ",HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Campaigns Opened 90D,,HS20 Klear Campaigns Opened 90D,Klear eCommerce Connected Nbr",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Aimi Hatayama",
-      "CSM Owner": "Shizuku Takayama",
-      "Objective Created Date": "2026-10-02",
-      "Account ID": "e2883264-62ab-4949-8848-f14f7828a650",
-      "Salesforce Opportunity ID": "006PH00000pdeHxYAI",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "a0303961zf5acz344az9fc2z2f7ca750e5d2",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 20,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 20,
-      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Aimi Hatayama",
-      "CSM Owner": "Shizuku Takayama",
-      "Objective Created Date": "2026-10-02",
-      "Account ID": "e2883264-62ab-4949-8848-f14f7828a650",
-      "Salesforce Opportunity ID": "006PH00000pdeHxYAI",
-      "Objective Created By": null,
       "Objective Description": ""
     },
     {
@@ -661,7 +595,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-11-29T11:51:15.031Z",
-  "total": 30,
+  "fetched_at": "2026-11-30T11:51:15.969Z",
+  "total": 27,
   "im_name": "Aimi Hatayama"
 }
