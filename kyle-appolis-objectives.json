@@ -221,28 +221,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "b0921be2zd2a8z3107z981bz9a274282a619",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Kyle Appolis",
-      "CSM Owner": "Tirza Lammers",
-      "Objective Created Date": "2026-10-15",
-      "Account ID": "11d96d16-6d79-4b4b-8383-dc7822ca916c",
-      "Salesforce Opportunity ID": "006PH00000s1OsPYAU",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "233d62ddz44a3z3f1fz8f0fz03b6dc944600",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -283,72 +261,6 @@
       "Objective Created Date": "2026-10-14",
       "Account ID": "ba6b7e07-db33-4656-b9b9-c120c4f2f004",
       "Salesforce Opportunity ID": "006PH00000iyGQLYA2",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "432e1599z3948z3b90z89c0ze5fe2ecf14cb",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
-      "Onboarding Stage": "Adoption",
-      "Implementation Manager": "Kyle Appolis",
-      "CSM Owner": "Sapna Tej Manglani",
-      "Objective Created Date": "2026-10-05",
-      "Account ID": "74d3967d-8b92-4f5f-a4a4-222a970b26e4",
-      "Salesforce Opportunity ID": "006PH00000ltYdtYAE",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "51e91fd9z0a64z3043z8751z31fbd49d6d53",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "",
-      "Onboarding Stage": "Adoption",
-      "Implementation Manager": "Kyle Appolis",
-      "CSM Owner": "Sapna Tej Manglani",
-      "Objective Created Date": "2026-10-05",
-      "Account ID": "74d3967d-8b92-4f5f-a4a4-222a970b26e4",
-      "Salesforce Opportunity ID": "006PH00000ltYdtYAE",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "7b1e092dzcc74z3c22z96bcze808f114d722",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 66.666664,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 2
-      },
-      "Pct Milestones Completed": 66.666664,
-      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
-      "Onboarding Stage": "Adoption",
-      "Implementation Manager": "Kyle Appolis",
-      "CSM Owner": "Sapna Tej Manglani",
-      "Objective Created Date": "2026-10-05",
-      "Account ID": "74d3967d-8b92-4f5f-a4a4-222a970b26e4",
-      "Salesforce Opportunity ID": "006PH00000ltYdtYAE",
       "Objective Created By": null,
       "Objective Description": ""
     },
@@ -397,28 +309,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "7531b2b3zfb94z37b6z9a59z88f548c8ccd3",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Influencer Marketing",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 7,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Campaigns Opened 90D,HS20 Klear Influencer Profiles Viewed 90D,Klear eCommerce Connected Nbr,,,HS20 Klear Campaigns Opened 90D",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Kyle Appolis",
-      "CSM Owner": "Louisa Isaacs",
-      "Objective Created Date": "2026-10-01",
-      "Account ID": "89d31fa6-05cb-4202-80c0-5895fe418b26",
-      "Salesforce Opportunity ID": "006PH00000hTW5NYAW",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "f5119d54z65b9z3e83zb092ze96a9d2347dd",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -437,28 +327,6 @@
       "Objective Created Date": "2026-10-01",
       "Account ID": "7772bba5-4388-4dfd-bb3b-9bae7a495c61",
       "Salesforce Opportunity ID": "006PH00000lpYm9YAE",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "3f2f73b4z296cz302fz933fz288f486ab44c",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Influencer Marketing",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 57.142857,
-        "number_of_linked_milestones": 7,
-        "number_of_completed_milestones": 4
-      },
-      "Pct Milestones Completed": 57.142857,
-      "Milestone Names": "HS20 Klear Campaigns Opened 90D,,,Klear eCommerce Connected Nbr,HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Campaigns Opened 90D",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Kyle Appolis",
-      "CSM Owner": "Tirza Lammers",
-      "Objective Created Date": "2026-09-30",
-      "Account ID": "11d96d16-6d79-4b4b-8383-dc7822ca916c",
-      "Salesforce Opportunity ID": "006PH00000s1OsPYAU",
       "Objective Created By": null,
       "Objective Description": ""
     },
@@ -485,28 +353,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "cb075773z29c4z362aza726zc69e93721db0",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Kyle Appolis",
-      "CSM Owner": "Tirza Lammers",
-      "Objective Created Date": "2026-09-30",
-      "Account ID": "11d96d16-6d79-4b4b-8383-dc7822ca916c",
-      "Salesforce Opportunity ID": "006PH00000s1OsPYAU",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "43196806z3473z3209z93e8z17d941574704",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -519,7 +365,7 @@
       },
       "Pct Milestones Completed": 20,
       "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Kyle Appolis",
       "CSM Owner": "Mohamed Farid",
       "Objective Created Date": "2026-09-28",
@@ -541,7 +387,7 @@
       },
       "Pct Milestones Completed": 66.666664,
       "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Kyle Appolis",
       "CSM Owner": "Mohamed Farid",
       "Objective Created Date": "2026-09-28",
@@ -551,7 +397,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-11-29T11:51:15.031Z",
-  "total": 25,
+  "fetched_at": "2026-11-30T11:51:15.969Z",
+  "total": 18,
   "im_name": "Kyle Appolis"
 }
