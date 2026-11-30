@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "2cad5b5fz6568z3619zb909zfd3bf9c4459f",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Emma Ekeroth",
+      "CSM Owner": "Mike Mauldin",
+      "Objective Created Date": "2026-11-29",
+      "Account ID": "81e68c64-bc4d-4444-a929-19db84bbc30f",
+      "Salesforce Opportunity ID": "006PH00000vJvmXYAS",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "23a1db94z2e49z3806z927azb67d3f93dc0a",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -573,7 +595,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-11-29T11:51:15.031Z",
-  "total": 26,
+  "fetched_at": "2026-11-30T11:51:15.969Z",
+  "total": 27,
   "im_name": "Emma Ekeroth"
 }
