@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "0147e5b9z2875z3cd3z8cfeze7472414c5b9",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Shen Haig",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-11-29",
+      "Account ID": "a118d97b-614e-4828-9818-3dcf9315dddf",
+      "Salesforce Opportunity ID": "006PH00000vkgJaYAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "b5b964fcz3b81z32edzb372z2be155f22015",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Shen Haig",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-11-29",
+      "Account ID": "a118d97b-614e-4828-9818-3dcf9315dddf",
+      "Salesforce Opportunity ID": "006PH00000vkgJaYAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "aaba2a0ezffc9z3241zac36zbea2fe4acf82",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -199,7 +243,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-11-29T11:51:15.031Z",
-  "total": 9,
+  "fetched_at": "2026-11-30T11:51:15.969Z",
+  "total": 11,
   "im_name": "Shen Haig"
 }
