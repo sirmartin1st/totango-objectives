@@ -1,6 +1,94 @@
 {
   "objectives": [
     {
+      "objective_id": "679e6d54zf732z3a35zb078z795027755a7d",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Taneil Mindham",
+      "CSM Owner": "Devan Wallace",
+      "Objective Created Date": "2026-11-29",
+      "Account ID": "08082f07-bcb6-40c0-a8e8-3724c23fde63",
+      "Salesforce Opportunity ID": "006PH00000p9ZVpYAM",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "a22e50fdz5daez3372zb200z17aa73774282",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,,,",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Taneil Mindham",
+      "CSM Owner": "Devan Wallace",
+      "Objective Created Date": "2026-11-29",
+      "Account ID": "08082f07-bcb6-40c0-a8e8-3724c23fde63",
+      "Salesforce Opportunity ID": "006PH00000p9ZVpYAM",
+      "Objective Created By": "taneil.mindham@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "b395f423z93abz3d7fzaecaz52c274cc0d86",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Taneil Mindham",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-11-29",
+      "Account ID": "33fe261d-d600-4727-8e0e-528690a41cd7",
+      "Salesforce Opportunity ID": "006PH00000vkEQXYA2",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "c6e54e2bz66b6z38a2z9cd4zb6ea1ceda677",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Taneil Mindham",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-11-29",
+      "Account ID": "33fe261d-d600-4727-8e0e-528690a41cd7",
+      "Salesforce Opportunity ID": "006PH00000vkEQXYA2",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "5d5f59e3zc8b0z3af2z8372zb7eaff1960c8",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -173,28 +261,6 @@
       "Objective Created Date": "2026-11-22",
       "Account ID": "329a9bac-729b-4b3b-b878-12dea311d869",
       "Salesforce Opportunity ID": "006PH00000u3F3vYAE",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "94a4c6a6z1a9ez3e6cza9c0z2bad8610efbc",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "",
-      "Onboarding Stage": "Internal Alignment",
-      "Implementation Manager": "Taneil Mindham",
-      "CSM Owner": "Devan Wallace",
-      "Objective Created Date": "2026-11-20",
-      "Account ID": "08082f07-bcb6-40c0-a8e8-3724c23fde63",
-      "Salesforce Opportunity ID": "006PH00000p9ZVpYAM",
       "Objective Created By": null,
       "Objective Description": ""
     },
@@ -463,7 +529,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-11-29T11:51:15.031Z",
-  "total": 21,
+  "fetched_at": "2026-11-30T11:51:15.969Z",
+  "total": 24,
   "im_name": "Taneil Mindham"
 }
