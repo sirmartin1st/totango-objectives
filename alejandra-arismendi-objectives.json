@@ -199,28 +199,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "67f1d0eazdfd7z35bez8830z86c60e032d9c",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 66.666664,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 6
-      },
-      "Pct Milestones Completed": 66.666664,
-      "Milestone Names": ",HS20 Articles Clicked 90D,HS20 Searches Completed 90D,,,MI IG Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,MI FB Setup New",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Alejandra Arismendi",
-      "CSM Owner": "B?n?dicte Bucharles",
-      "Objective Created Date": "2026-10-26",
-      "Account ID": "a31c3b9b-47d7-4d6d-a929-0ff810a8329a",
-      "Salesforce Opportunity ID": "006PH00000uHHKLYA4",
-      "Objective Created By": "alejandra.arismendi@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "c9411e29z1120z3aebz9d65z8483baf8fd48",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -375,7 +353,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-11-29T11:51:15.031Z",
-  "total": 17,
+  "fetched_at": "2026-11-30T11:51:15.969Z",
+  "total": 16,
   "im_name": "Alejandra Arismendi"
 }
