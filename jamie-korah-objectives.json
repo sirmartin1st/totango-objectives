@@ -73,11 +73,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 22.222221,
+        "percentage_of_completed_milestones": 33.333332,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 2
+        "number_of_completed_milestones": 3
       },
-      "Pct Milestones Completed": 22.222221,
+      "Pct Milestones Completed": 33.333332,
       "Milestone Names": ",HS20 Articles Clicked 90D,,,MI IG Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,MI FB Setup New,HS20 Searches Completed 90D",
       "Onboarding Stage": "Setup",
       "Implementation Manager": "Jamie Korah",
@@ -173,28 +173,6 @@
       "Objective Created Date": "2026-11-09",
       "Account ID": "b6774ce1-514b-4050-aeae-57c385b499b9",
       "Salesforce Opportunity ID": "006Rf00000FDTgHIAX",
-      "Objective Created By": "jamie.korah@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "f047bb2dzb471z35d5z8d34zc4e0c9243e37",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 66.666664,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 6
-      },
-      "Pct Milestones Completed": 66.666664,
-      "Milestone Names": "MI FB Setup New,HS20 Articles Clicked 90D,MI IG Setup New,,,HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Jamie Korah",
-      "CSM Owner": "Maria Maceikianec",
-      "Objective Created Date": "2026-11-03",
-      "Account ID": "9ca3a3a5-af4b-4818-acec-9ed23c7ff959",
-      "Salesforce Opportunity ID": "006PH00000ujkhZYAQ",
       "Objective Created By": "jamie.korah@meltwater.com",
       "Objective Description": ""
     },
@@ -441,7 +419,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-11-30T11:51:15.969Z",
-  "total": 20,
+  "fetched_at": "2026-12-01T11:51:14.673Z",
+  "total": 19,
   "im_name": "Jamie Korah"
 }
