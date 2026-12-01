@@ -23,28 +23,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "72085daczfe25z3ebdzac61za663c340d111",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "2",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 88.888885,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 8
-      },
-      "Pct Milestones Completed": 88.888885,
-      "Milestone Names": "HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,,,,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Adoption",
-      "Implementation Manager": "Ma Concepcion Zapanta",
-      "CSM Owner": "Monica Bondoc",
-      "Objective Created Date": "2026-10-08",
-      "Account ID": "33155e01-0e46-4979-bbbb-046ae465e01a",
-      "Salesforce Opportunity ID": "006PH00000s75K2YAI",
-      "Objective Created By": "maricon.zapanta@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "80d4d996z7c4fz3a83z8db0z919cb93b892e",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -153,31 +131,9 @@
       "Salesforce Opportunity ID": "006PH00000oQvttYAC",
       "Objective Created By": null,
       "Objective Description": ""
-    },
-    {
-      "objective_id": "f6ff5c72zae30z35cczbaa8z34004c33b37d",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 40,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 2
-      },
-      "Pct Milestones Completed": 40,
-      "Milestone Names": "HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Adoption",
-      "Implementation Manager": "Ma Concepcion Zapanta",
-      "CSM Owner": "Monica Bondoc",
-      "Objective Created Date": "2026-09-30",
-      "Account ID": "33155e01-0e46-4979-bbbb-046ae465e01a",
-      "Salesforce Opportunity ID": "006PH00000s75K2YAI",
-      "Objective Created By": null,
-      "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-11-30T11:51:15.969Z",
-  "total": 8,
+  "fetched_at": "2026-12-01T11:51:14.673Z",
+  "total": 6,
   "im_name": "Ma Concepcion Zapanta"
 }
