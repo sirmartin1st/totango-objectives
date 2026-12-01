@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "65f4888dz1accz3c28za378z7f3ca872abb9",
+      "display_name": null,
+      "Objective Name": "Digital SMB Customer Onboarding",
+      "Objective Status": "2",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 28.571428,
+        "number_of_linked_milestones": 7,
+        "number_of_completed_milestones": 2
+      },
+      "Pct Milestones Completed": 28.571428,
+      "Milestone Names": "Total Num Workshop Registrations ALL TIME,,MI Daily Digest Sent,MI Created Searches,users in community,MI Created Dashboards,Nbr of MI users Active 30d",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Alison Mowry",
+      "CSM Owner": "Walker Prince",
+      "Objective Created Date": "2026-12-01",
+      "Account ID": "74e9777c-5405-4bcb-abeb-d8136819ffdf",
+      "Salesforce Opportunity ID": "006PH00000q4ASfYAM",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "7deaaec9z7a67z33bczbcb6z314828df80aa",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -85,28 +107,6 @@
       "Objective Created Date": "2026-11-19",
       "Account ID": "a0b1b074-317b-49f9-9a9a-f814c559cf27",
       "Salesforce Opportunity ID": "006PH00000smUvxYAE",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "54103d17z5870z3211za857z7f6b5745397d",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 20,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 20,
-      "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": null,
-      "Implementation Manager": "Alison Mowry",
-      "CSM Owner": "Nathan Roshelli",
-      "Objective Created Date": "2026-11-18",
-      "Account ID": "0bc077c9-c039-4585-9d5d-aa0ab687f0e0",
-      "Salesforce Opportunity ID": "006PH00000rfrufYAA",
       "Objective Created By": null,
       "Objective Description": ""
     },
@@ -265,28 +265,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "6414e709z2812z3b01z8722za82e0cf7a2be",
-      "display_name": null,
-      "Objective Name": "Digital SMB Customer Onboarding",
-      "Objective Status": "2",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 1,
-        "percentage_of_completed_milestones": 85.71429,
-        "number_of_linked_milestones": 7,
-        "number_of_completed_milestones": 6
-      },
-      "Pct Milestones Completed": 85.71429,
-      "Milestone Names": "users in community,Nbr of MI users Active 30d,MI Daily Digest Sent,MI Created Dashboards,Total Num Workshop Registrations ALL TIME,MI Created Searches,",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Alison Mowry",
-      "CSM Owner": "Walker Prince",
-      "Objective Created Date": "2026-11-02",
-      "Account ID": "be112390-900f-4fdf-bb7b-c0d023737a9b",
-      "Salesforce Opportunity ID": "006PH00000uOevJYAS",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "99cdd0aaza577z3dccz9497z9e4a42e0b9b3",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -305,28 +283,6 @@
       "Objective Created Date": "2026-11-02",
       "Account ID": "ce9c31be-c1f7-4404-abeb-6f332ebb7bb5",
       "Salesforce Opportunity ID": "006PH00000ung13YAA",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "bd312e69z5f0az3fafz9f81z929c6de57ff1",
-      "display_name": null,
-      "Objective Name": "Digital SMB Customer Onboarding",
-      "Objective Status": "2",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 1,
-        "percentage_of_completed_milestones": 85.71429,
-        "number_of_linked_milestones": 7,
-        "number_of_completed_milestones": 6
-      },
-      "Pct Milestones Completed": 85.71429,
-      "Milestone Names": "MI Daily Digest Sent,Total Num Workshop Registrations ALL TIME,MI Created Searches,,Nbr of MI users Active 30d,MI Created Dashboards,users in community",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Alison Mowry",
-      "CSM Owner": "Ashley Rocchio",
-      "Objective Created Date": "2026-11-02",
-      "Account ID": "a2964e0a-a168-43e3-ab2b-e28ee902293c",
-      "Salesforce Opportunity ID": "006PH00000vAnUrYAK",
       "Objective Created By": null,
       "Objective Description": ""
     },
@@ -393,50 +349,6 @@
       "Objective Created Date": "2026-11-01",
       "Account ID": "f4b8e113-d033-4b5b-8080-80b77f3ae5e2",
       "Salesforce Opportunity ID": "006PH00000r70rDYAQ",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "4bbc346az3a8cz3f43z91b3z2cbdde9ea6a6",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 20,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 20,
-      "Milestone Names": ",HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Alison Mowry",
-      "CSM Owner": "Walker Prince",
-      "Objective Created Date": "2026-10-31",
-      "Account ID": "be112390-900f-4fdf-bb7b-c0d023737a9b",
-      "Salesforce Opportunity ID": "006PH00000uOevJYAS",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "5235824dza17cz3c94z8159z51dfa6e4ea70",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 20,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 20,
-      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Alison Mowry",
-      "CSM Owner": "Ashley Rocchio",
-      "Objective Created Date": "2026-10-31",
-      "Account ID": "a2964e0a-a168-43e3-ab2b-e28ee902293c",
-      "Salesforce Opportunity ID": "006PH00000vAnUrYAK",
       "Objective Created By": null,
       "Objective Description": ""
     },
@@ -551,28 +463,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "78b90c92z19a1z3374z9fb9z0b1b1c00fd9e",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Data Connections & Integrations",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 75,
-        "number_of_linked_milestones": 4,
-        "number_of_completed_milestones": 3
-      },
-      "Pct Milestones Completed": 75,
-      "Milestone Names": "MI API Articles Exported 30d,MI API Exports 30d,MI API Exports 30d,MI API Articles Exported 30d",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Alison Mowry",
-      "CSM Owner": "Mike Mauldin",
-      "Objective Created Date": "2026-10-19",
-      "Account ID": "d4e9dd2e-427f-4d8d-9c5c-afb2c4bcaee3",
-      "Salesforce Opportunity ID": "006PH00000rDxYPYA0",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "61d9b9efz25a5z3b18z83bbz420526a029d9",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -661,7 +551,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-11-30T11:51:15.969Z",
-  "total": 30,
+  "fetched_at": "2026-12-01T11:51:14.673Z",
+  "total": 25,
   "im_name": "Alison Mowry"
 }
