@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "6fcbf0fez8d5dz3aa5za60czb1330f05ed3e",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": "Training",
+      "Implementation Manager": "Mizan Pretorius",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-01",
+      "Account ID": "2ecff5ef-f56c-4bbb-9090-3c54762abd90",
+      "Salesforce Opportunity ID": "006PH00000mwwSzYAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "b22123bez3699z3652zaa30z98ddb5130009",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 20,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 1
+      },
+      "Pct Milestones Completed": 20,
+      "Milestone Names": ",HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": "Training",
+      "Implementation Manager": "Mizan Pretorius",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-01",
+      "Account ID": "2ecff5ef-f56c-4bbb-9090-3c54762abd90",
+      "Salesforce Opportunity ID": "006PH00000mwwSzYAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "5ad8eadcz4954z3b1bzaae9z926246188d22",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -293,11 +337,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
+        "percentage_of_completed_milestones": 100,
         "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 0
+        "number_of_completed_milestones": 1
       },
-      "Pct Milestones Completed": 0,
+      "Pct Milestones Completed": 100,
       "Milestone Names": "",
       "Onboarding Stage": "Training",
       "Implementation Manager": "Mizan Pretorius",
@@ -573,7 +617,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-01T11:51:14.673Z",
-  "total": 26,
+  "fetched_at": "2026-12-02T11:51:17.733Z",
+  "total": 28,
   "im_name": "Mizan Pretorius"
 }
