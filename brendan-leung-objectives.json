@@ -1,6 +1,204 @@
 {
   "objectives": [
     {
+      "objective_id": "1be3c7fbzf763z36f3z8c76zb087f34639af",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Training",
+      "Implementation Manager": "Brendan Leung",
+      "CSM Owner": "Josh Paradise",
+      "Objective Created Date": "2026-12-01",
+      "Account ID": "00d297da-b9b3-4575-9898-604c3a228793",
+      "Salesforce Opportunity ID": "006PH00000jpGFJYA2",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "541de82fz0b2fz31ecz8354z751d7d5ef861",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Brendan Leung",
+      "CSM Owner": "Jessie Page",
+      "Objective Created Date": "2026-12-01",
+      "Account ID": "8a0a0683-4611-4c4c-bc3c-f1f9bcdd83aa",
+      "Salesforce Opportunity ID": "006PH00000t2MJJYA2",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "66477bdazc9dbz38f7zbdfaz8dda37efdd74",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Brendan Leung",
+      "CSM Owner": "Connor Sikora",
+      "Objective Created Date": "2026-12-01",
+      "Account ID": "433b3931-4f8a-4bdb-b5b5-b0e60105dff7",
+      "Salesforce Opportunity ID": "006PH00000tjGiTYAU",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "8bf83522zb3a5z3cc2z9cb6zb4901c433f73",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Brendan Leung",
+      "CSM Owner": "Connor Sikora",
+      "Objective Created Date": "2026-12-01",
+      "Account ID": "433b3931-4f8a-4bdb-b5b5-b0e60105dff7",
+      "Salesforce Opportunity ID": "006PH00000tjGiTYAU",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "af39fbc4z0b79z328ezaf46z18141f9d3815",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Articles Clicked 90D,,,,HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Brendan Leung",
+      "CSM Owner": "Camila Henriquez",
+      "Objective Created Date": "2026-12-01",
+      "Account ID": "fb9a7264-03cb-4a8a-95d5-62ff2071476c",
+      "Salesforce Opportunity ID": "006PH00000tOyhhYAC",
+      "Objective Created By": "brendan.leung@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "b0ed3a2bz55e5z396fza4f9z5327545e7c30",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Brendan Leung",
+      "CSM Owner": "Jessie Page",
+      "Objective Created Date": "2026-12-01",
+      "Account ID": "8a0a0683-4611-4c4c-bc3c-f1f9bcdd83aa",
+      "Salesforce Opportunity ID": "006PH00000t2MJJYA2",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "d9458758z2c06z3cadza6b2zc328122b373b",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Brendan Leung",
+      "CSM Owner": "Camila Henriquez",
+      "Objective Created Date": "2026-12-01",
+      "Account ID": "fb9a7264-03cb-4a8a-95d5-62ff2071476c",
+      "Salesforce Opportunity ID": "006PH00000tOyhhYAC",
+      "Objective Created By": "brendan.leung@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "ee1cf4d7zdc96z3879zab90z77c702e7c45b",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Brendan Leung",
+      "CSM Owner": "Jessie Page",
+      "Objective Created Date": "2026-12-01",
+      "Account ID": "8a0a0683-4611-4c4c-bc3c-f1f9bcdd83aa",
+      "Salesforce Opportunity ID": "006PH00000t2MJJYA2",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "f1169631z6737z3c9ez999fz1577740b1ce0",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,",
+      "Onboarding Stage": "Training",
+      "Implementation Manager": "Brendan Leung",
+      "CSM Owner": "Josh Paradise",
+      "Objective Created Date": "2026-12-01",
+      "Account ID": "00d297da-b9b3-4575-9898-604c3a228793",
+      "Salesforce Opportunity ID": "006PH00000jpGFJYA2",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "cadd34f4z680bz3c89z91d5z30bbc457b75f",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -353,7 +551,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-01T11:51:14.673Z",
-  "total": 16,
+  "fetched_at": "2026-12-02T11:51:17.733Z",
+  "total": 25,
   "im_name": "Brendan Leung"
 }
