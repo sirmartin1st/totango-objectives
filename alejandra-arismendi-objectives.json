@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "b7f60fcbz4441z3b25za976zd9369bb499f2",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Alejandra Arismendi",
+      "CSM Owner": "Patricia Moreno",
+      "Objective Created Date": "2026-12-01",
+      "Account ID": "280cfb90-da11-4707-a626-2079570ab2f3",
+      "Salesforce Opportunity ID": "006PH00000uOduPYAS",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "23e0d82bza7a4z3556zac01ze0582fbd9329",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -265,50 +287,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "43ede5b9z42f1z3e5azb16bza6042fd28780",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 66.666664,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 2
-      },
-      "Pct Milestones Completed": 66.666664,
-      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Adoption",
-      "Implementation Manager": "Alejandra Arismendi",
-      "CSM Owner": "Patricia Moreno",
-      "Objective Created Date": "2026-10-01",
-      "Account ID": "04c77cae-869a-4c2c-8202-6a8723374f7c",
-      "Salesforce Opportunity ID": "006PH00000rLONNYA4",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "f057bb88za7f6z3f3az9b6az453f470bc070",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 80,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 4
-      },
-      "Pct Milestones Completed": 80,
-      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Adoption",
-      "Implementation Manager": "Alejandra Arismendi",
-      "CSM Owner": "Patricia Moreno",
-      "Objective Created Date": "2026-10-01",
-      "Account ID": "04c77cae-869a-4c2c-8202-6a8723374f7c",
-      "Salesforce Opportunity ID": "006PH00000rLONNYA4",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "ea651a6bz67ecz3517z94f7z9eeb525628b5",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -353,7 +331,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-01T11:51:14.673Z",
-  "total": 16,
+  "fetched_at": "2026-12-02T11:51:17.733Z",
+  "total": 15,
   "im_name": "Alejandra Arismendi"
 }
