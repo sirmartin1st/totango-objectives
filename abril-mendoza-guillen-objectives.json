@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "15614388z4553z3cd0z80bdz2e8fb4ea3937",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Abril Mendoza Guillen",
+      "CSM Owner": "Eric Gomes",
+      "Objective Created Date": "2026-12-01",
+      "Account ID": "be19c27a-4eac-4a1a-9090-3006076405c5",
+      "Salesforce Opportunity ID": "006PH00000ustNRYAY",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "423e3bb7z433az36a1z9477z4e008d3add24",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Abril Mendoza Guillen",
+      "CSM Owner": "Eric Gomes",
+      "Objective Created Date": "2026-12-01",
+      "Account ID": "be19c27a-4eac-4a1a-9090-3006076405c5",
+      "Salesforce Opportunity ID": "006PH00000ustNRYAY",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "2ce57d7cze5fcz3a01zb5e7zb8e315d43a5f",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -359,11 +403,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 77.77778,
+        "percentage_of_completed_milestones": 88.888885,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 7
+        "number_of_completed_milestones": 8
       },
-      "Pct Milestones Completed": 77.77778,
+      "Pct Milestones Completed": 88.888885,
       "Milestone Names": ",,,HS20 Searches Completed 90D,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,HS20 Articles Clicked 90D,MI IG Setup New,MI FB Setup New",
       "Onboarding Stage": "Adoption",
       "Implementation Manager": "Abril Mendoza Guillen",
@@ -441,7 +485,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-01T11:51:14.673Z",
-  "total": 20,
+  "fetched_at": "2026-12-02T11:51:17.733Z",
+  "total": 22,
   "im_name": "Abril Mendoza Guillen"
 }
