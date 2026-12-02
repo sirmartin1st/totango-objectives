@@ -23,28 +23,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "4f23daeez6b5ez38d5za755z718ae94e033e",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 66.666664,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 2
-      },
-      "Pct Milestones Completed": 66.666664,
-      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Kyle Appolis",
-      "CSM Owner": "Gina Kempen",
-      "Objective Created Date": "2026-11-02",
-      "Account ID": "241b63d6-61e6-47c7-9c5c-ba4e7eea185d",
-      "Salesforce Opportunity ID": "006PH00000iHT5wYAG",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "7221db2eze531z3cdez93e0ze7c4bf56eb45",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -63,29 +41,7 @@
       "Objective Created Date": "2026-11-02",
       "Account ID": "241b63d6-61e6-47c7-9c5c-ba4e7eea185d",
       "Salesforce Opportunity ID": "006PH00000iHT5wYAG",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "d5fc50d6z307ez397czbaeaz4d52326cc8ed",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 60,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 3
-      },
-      "Pct Milestones Completed": 60,
-      "Milestone Names": ",HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Kyle Appolis",
-      "CSM Owner": "Gina Kempen",
-      "Objective Created Date": "2026-11-02",
-      "Account ID": "241b63d6-61e6-47c7-9c5c-ba4e7eea185d",
-      "Salesforce Opportunity ID": "006PH00000iHT5wYAG",
-      "Objective Created By": null,
+      "Objective Created By": "kyle.appolis@meltwater.com",
       "Objective Description": ""
     },
     {
@@ -117,11 +73,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 66.666664,
+        "percentage_of_completed_milestones": 100,
         "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 2
+        "number_of_completed_milestones": 3
       },
-      "Pct Milestones Completed": 66.666664,
+      "Pct Milestones Completed": 100,
       "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
       "Onboarding Stage": "Training",
       "Implementation Manager": "Kyle Appolis",
@@ -419,7 +375,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-01T11:51:14.673Z",
-  "total": 19,
+  "fetched_at": "2026-12-02T11:51:17.733Z",
+  "total": 17,
   "im_name": "Kyle Appolis"
 }
