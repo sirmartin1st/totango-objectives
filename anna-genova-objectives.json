@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "a4dc0588z7d0ez3d71za2dcze94a325df7ab",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Anna Genova",
+      "CSM Owner": "Ryan Dotter",
+      "Objective Created Date": "2026-12-01",
+      "Account ID": "4de8118f-2621-40a0-afaf-431545d15ffb",
+      "Salesforce Opportunity ID": "006PH00000wYXBRYA4",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "bb2f910ezfb8fz34d0z93bezbd0ade128e46",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Anna Genova",
+      "CSM Owner": "Ryan Dotter",
+      "Objective Created Date": "2026-12-01",
+      "Account ID": "4de8118f-2621-40a0-afaf-431545d15ffb",
+      "Salesforce Opportunity ID": "006PH00000wYXBRYA4",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "5f30966fza55dz3eb4zb308zdc299a3da3c8",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -1057,7 +1101,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-01T11:51:14.673Z",
-  "total": 48,
+  "fetched_at": "2026-12-02T11:51:17.733Z",
+  "total": 50,
   "im_name": "Anna Genova"
 }
