@@ -213,7 +213,7 @@
       "Milestone Names": "HS20 Newsletters Articles Read 90D,2. Target Audience Assessed & Activated,1. Content Curation Defined,",
       "Onboarding Stage": null,
       "Implementation Manager": "Shen Haig",
-      "CSM Owner": null,
+      "CSM Owner": "Shen Haig",
       "Objective Created Date": "2026-08-27",
       "Account ID": "6c2a62a0-befe-4707-b030-b13b94482aaa",
       "Salesforce Opportunity ID": "006PH00000opOBbYAM",
@@ -235,7 +235,7 @@
       "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,2. Campaign Performance Tracking Fully Operational,1. Campaign & Media Contacts Framework Defined,",
       "Onboarding Stage": null,
       "Implementation Manager": "Shen Haig",
-      "CSM Owner": null,
+      "CSM Owner": "Shen Haig",
       "Objective Created Date": "2026-08-27",
       "Account ID": "6c2a62a0-befe-4707-b030-b13b94482aaa",
       "Salesforce Opportunity ID": "006PH00000opOBbYAM",
@@ -243,7 +243,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-01T11:51:14.673Z",
+  "fetched_at": "2026-12-02T11:51:17.733Z",
   "total": 11,
   "im_name": "Shen Haig"
 }
