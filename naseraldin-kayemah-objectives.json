@@ -23,6 +23,28 @@
       "Objective Description": ""
     },
     {
+      "objective_id": "3d18594bzaa4fz3dcdzacb6z2ae925ab4969",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Naseraldin Kayemah",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-01",
+      "Account ID": "eea1fee5-fcb0-47a7-8a4a-eab0c0a7d823",
+      "Salesforce Opportunity ID": "006PH00000qXJ2kYAG",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "3d01694fz62b6z3d9cza1ccza90d7bb5641f",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -331,7 +353,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-01T11:51:14.673Z",
-  "total": 15,
+  "fetched_at": "2026-12-02T11:51:17.733Z",
+  "total": 16,
   "im_name": "Naseraldin Kayemah"
 }
