@@ -299,7 +299,7 @@
       },
       "Pct Milestones Completed": 100,
       "Milestone Names": "",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Kyle Appolis",
       "CSM Owner": "Maria Maceikianec",
       "Objective Created Date": "2026-10-01",
@@ -321,7 +321,7 @@
       },
       "Pct Milestones Completed": 57.142857,
       "Milestone Names": "HS20 Klear Campaigns Opened 90D,Klear eCommerce Connected Nbr,HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Campaigns Opened 90D,,",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Kyle Appolis",
       "CSM Owner": "Maria Maceikianec",
       "Objective Created Date": "2026-09-30",
@@ -375,7 +375,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-02T11:51:17.733Z",
+  "fetched_at": "2026-12-03T11:51:19.306Z",
   "total": 17,
   "im_name": "Kyle Appolis"
 }
