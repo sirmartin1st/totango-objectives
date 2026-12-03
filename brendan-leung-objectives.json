@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "becb2dbczb4c7z3ef9za23ezf8a8d5beb1cf",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 100,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 3
+      },
+      "Pct Milestones Completed": 100,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Brendan Leung",
+      "CSM Owner": "Kendra Igoe",
+      "Objective Created Date": "2026-12-02",
+      "Account ID": "4a9d33ce-bb19-46b6-9fdf-ca5143584db9",
+      "Salesforce Opportunity ID": "006PH00000sNnVZYA0",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "1be3c7fbzf763z36f3z8c76zb087f34639af",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -551,7 +573,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-02T11:51:17.733Z",
-  "total": 25,
+  "fetched_at": "2026-12-03T11:51:19.306Z",
+  "total": 26,
   "im_name": "Brendan Leung"
 }
