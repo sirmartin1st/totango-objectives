@@ -7,11 +7,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
+        "percentage_of_completed_milestones": 100,
         "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 0
+        "number_of_completed_milestones": 1
       },
-      "Pct Milestones Completed": 0,
+      "Pct Milestones Completed": 100,
       "Milestone Names": "",
       "Onboarding Stage": "Internal Alignment",
       "Implementation Manager": "Kimberly Heng",
@@ -221,7 +221,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-02T11:51:17.733Z",
+  "fetched_at": "2026-12-03T11:51:19.306Z",
   "total": 10,
   "im_name": "Kimberly Heng"
 }
