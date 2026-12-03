@@ -7,15 +7,15 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 33.333332,
+        "percentage_of_completed_milestones": 44.444443,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 3
+        "number_of_completed_milestones": 4
       },
-      "Pct Milestones Completed": 33.333332,
+      "Pct Milestones Completed": 44.444443,
       "Milestone Names": "HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,,,",
       "Onboarding Stage": "Internal Alignment",
       "Implementation Manager": "Marco Cheng",
-      "CSM Owner": null,
+      "CSM Owner": "Haruka Matsuzaki",
       "Objective Created Date": "2026-12-01",
       "Account ID": "7334c264-bb4b-4e4e-9353-37242bd020de",
       "Salesforce Opportunity ID": "006PH00000tulauYAA",
@@ -199,7 +199,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-02T11:51:17.733Z",
+  "fetched_at": "2026-12-03T11:51:19.306Z",
   "total": 9,
   "im_name": "Marco Cheng"
 }
