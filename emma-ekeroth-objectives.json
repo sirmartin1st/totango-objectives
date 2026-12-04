@@ -7,11 +7,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 44.444443,
+        "percentage_of_completed_milestones": 55.555557,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 4
+        "number_of_completed_milestones": 5
       },
-      "Pct Milestones Completed": 44.444443,
+      "Pct Milestones Completed": 55.555557,
       "Milestone Names": ",HS20 Articles Clicked 90D,,,HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D",
       "Onboarding Stage": "Setup",
       "Implementation Manager": "Emma Ekeroth",
@@ -419,28 +419,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "010f79f7zd606z3a20za1f7z3d6002cdd46d",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 66.666664,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 6
-      },
-      "Pct Milestones Completed": 66.666664,
-      "Milestone Names": "MI FB Setup New,HS20 Articles Clicked 90D,MI IG Setup New,,,HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Emma Ekeroth",
-      "CSM Owner": "Camila Henriquez",
-      "Objective Created Date": "2026-10-28",
-      "Account ID": "82674c84-748f-48c8-b272-1fcaaa9861af",
-      "Salesforce Opportunity ID": "006PH00000tGQtKYAW",
-      "Objective Created By": "emma.ekeroth@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "1e10127fzf84dz3125zb1b1z95b1b19f8a67",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -557,11 +535,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 66.666664,
+        "percentage_of_completed_milestones": 77.77778,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 6
+        "number_of_completed_milestones": 7
       },
-      "Pct Milestones Completed": 66.666664,
+      "Pct Milestones Completed": 77.77778,
       "Milestone Names": "HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,,,HS20 Searches Completed 90D,HS20 Searches Completed 90D,,HS20 Articles Clicked 90D",
       "Onboarding Stage": "Setup",
       "Implementation Manager": "Emma Ekeroth",
@@ -661,7 +639,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-03T11:51:19.306Z",
-  "total": 30,
+  "fetched_at": "2026-12-04T11:51:13.769Z",
+  "total": 29,
   "im_name": "Emma Ekeroth"
 }
