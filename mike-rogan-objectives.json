@@ -199,50 +199,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "96b9327dzc466z308czbc30z49a85800c1bf",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "",
-      "Onboarding Stage": "Adoption",
-      "Implementation Manager": "Mike Rogan",
-      "CSM Owner": "Victoria Tessmar",
-      "Objective Created Date": "2026-09-26",
-      "Account ID": "768681d3-1345-4797-b737-4a14485ecda5",
-      "Salesforce Opportunity ID": "006PH00000jrVADYA2",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "28f6514bz5e19z3b33za4e8z4c20fd39da43",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 3
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
-      "Onboarding Stage": "Adoption",
-      "Implementation Manager": "Mike Rogan",
-      "CSM Owner": "Victoria Tessmar",
-      "Objective Created Date": "2026-09-04",
-      "Account ID": "768681d3-1345-4797-b737-4a14485ecda5",
-      "Salesforce Opportunity ID": "006PH00000jrVADYA2",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "b5a58daczff35z30ffzb691z047bd554180d",
       "display_name": null,
       "Objective Name": "(FIP) Media Relations Management",
@@ -309,7 +265,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-03T11:51:19.306Z",
-  "total": 14,
+  "fetched_at": "2026-12-04T11:51:13.769Z",
+  "total": 12,
   "im_name": "Mike Rogan"
 }
