@@ -177,28 +177,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "930bab5fz8708z3aa1z9d7bz80c04c91247d",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 9
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI FB Setup New,MI IG Setup New,HS20 Articles Clicked 90D,,,,HS20 Articles Clicked 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Maria Tavares",
-      "CSM Owner": "Rachel Yee",
-      "Objective Created Date": "2026-11-12",
-      "Account ID": "e44dd44f-0d0d-4eae-8383-694adf5d5a24",
-      "Salesforce Opportunity ID": "006PH00000rLHfGYAW",
-      "Objective Created By": "maria.tavares@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "e7f2e664z90c7z3a10za4cez613069806e14",
       "display_name": null,
       "Objective Name": "(Onboarding) Influencer Marketing",
@@ -287,28 +265,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "f626274ez4665z3895zbbf8z8a6629f2324c",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Maria Tavares",
-      "CSM Owner": "Rachel Yee",
-      "Objective Created Date": "2026-11-03",
-      "Account ID": "e44dd44f-0d0d-4eae-8383-694adf5d5a24",
-      "Salesforce Opportunity ID": "006PH00000rLHfGYAW",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "2ea7f73bz7b59z3bb1za65azf3be62d99da7",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -372,28 +328,6 @@
       "Account ID": "4bbfac55-ae54-4292-9454-5fb6335f810f",
       "Salesforce Opportunity ID": "006PH00000tjZd3YAE",
       "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "8b4305f6zf883z38fbz9a38z6eca22ac3f8b",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 44.444443,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 4
-      },
-      "Pct Milestones Completed": 44.444443,
-      "Milestone Names": "HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI IG Setup New,MI FB Setup New,HS20 Articles Clicked 90D,,",
-      "Onboarding Stage": "Adoption",
-      "Implementation Manager": "Maria Tavares",
-      "CSM Owner": "Luken Dalessandro",
-      "Objective Created Date": "2026-10-29",
-      "Account ID": "d33421b9-b077-4373-b575-2588dcb86358",
-      "Salesforce Opportunity ID": "006PH00000tfbVNYAY",
-      "Objective Created By": "maria.tavares@meltwater.com",
       "Objective Description": ""
     },
     {
@@ -485,7 +419,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-03T11:51:19.306Z",
-  "total": 22,
+  "fetched_at": "2026-12-04T11:51:13.769Z",
+  "total": 19,
   "im_name": "Maria Tavares"
 }
