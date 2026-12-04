@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "df44658fzc5f6z3e01za8b5zcce799ac111a",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 55.555557,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 5
+      },
+      "Pct Milestones Completed": 55.555557,
+      "Milestone Names": "MI IG Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,,,",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Taneil Mindham",
+      "CSM Owner": "Gina Kempen",
+      "Objective Created Date": "2026-12-04",
+      "Account ID": "9b6f4017-9d53-4878-af6f-a5137ebd25bf",
+      "Salesforce Opportunity ID": "006PH00000vRNm6YAG",
+      "Objective Created By": "taneil.mindham@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "0fcaf27cz2879z30a1zaf35z41bbdcab194e",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -167,29 +189,7 @@
       },
       "Pct Milestones Completed": 66.666664,
       "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
-      "Onboarding Stage": null,
-      "Implementation Manager": "Taneil Mindham",
-      "CSM Owner": "Gina Kempen",
-      "Objective Created Date": "2026-11-27",
-      "Account ID": "9b6f4017-9d53-4878-af6f-a5137ebd25bf",
-      "Salesforce Opportunity ID": "006PH00000vRNm6YAG",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "98e87683z1c1dz352fz8464zdb54a45b25c6",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D",
-      "Onboarding Stage": null,
+      "Onboarding Stage": "Setup",
       "Implementation Manager": "Taneil Mindham",
       "CSM Owner": "Gina Kempen",
       "Objective Created Date": "2026-11-27",
@@ -271,13 +271,13 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 33.333332,
+        "percentage_of_completed_milestones": 66.666664,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 3
+        "number_of_completed_milestones": 6
       },
-      "Pct Milestones Completed": 33.333332,
+      "Pct Milestones Completed": 66.666664,
       "Milestone Names": ",,,MI IG Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Taneil Mindham",
       "CSM Owner": "Jaimey-Ann Dyers",
       "Objective Created Date": "2026-11-24",
@@ -485,28 +485,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "a26ff6e2z60a9z3a6dzbfd7z2a8160721b6e",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Campaign Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 77.77778,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 7
-      },
-      "Pct Milestones Completed": 77.77778,
-      "Milestone Names": "MI FB Setup New,MI IG Setup New,,HS20 Articles Clicked 90D,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,,,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Taneil Mindham",
-      "CSM Owner": "Jaimey-Ann Dyers",
-      "Objective Created Date": "2026-10-27",
-      "Account ID": "1362fe38-c82d-4e5e-b5b5-ac965c562785",
-      "Salesforce Opportunity ID": "006PH00000tTgAfYAK",
-      "Objective Created By": "taneil.mindham@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "a7497704z646az3d51z8d06za4a75183ce82",
       "display_name": null,
       "Objective Name": "(Onboarding) Risk & Crisis Management",
@@ -529,7 +507,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-03T11:51:19.306Z",
-  "total": 24,
+  "fetched_at": "2026-12-04T11:51:13.769Z",
+  "total": 23,
   "im_name": "Taneil Mindham"
 }
