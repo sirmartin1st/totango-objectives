@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "6a87fe5cz3ec8z3a4dz9a75z89fcfd120afa",
+      "display_name": null,
+      "Objective Name": "Digital SMB Customer Onboarding",
+      "Objective Status": "2",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 2,
+        "percentage_of_completed_milestones": 42.857143,
+        "number_of_linked_milestones": 7,
+        "number_of_completed_milestones": 3
+      },
+      "Pct Milestones Completed": 42.857143,
+      "Milestone Names": "MI Created Dashboards,MI Daily Digest Sent,users in community,Nbr of MI users Active 30d,,MI Created Searches,Total Num Workshop Registrations ALL TIME",
+      "Onboarding Stage": "Adoption",
+      "Implementation Manager": "Drew Lipscomb",
+      "CSM Owner": "Walker Prince",
+      "Objective Created Date": "2026-12-03",
+      "Account ID": "4f480226-d172-48a8-8dcd-a3fadc83dca4",
+      "Salesforce Opportunity ID": "006PH00000qnj4TYAQ",
+      "Objective Created By": "drew.lipscomb@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "b1962d8eza639z3404z946cz649e2efe006c",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "MI IG Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,,,",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Drew Lipscomb",
+      "CSM Owner": "Catie Farwick",
+      "Objective Created Date": "2026-12-02",
+      "Account ID": "4548e747-f3d9-4868-8848-6831d5cffb8f",
+      "Salesforce Opportunity ID": "006PH00000qtIZRYA2",
+      "Objective Created By": "drew.lipscomb@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "0d7c9bfaz7ec5z3550za544z60f319acb931",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -189,7 +233,7 @@
       },
       "Pct Milestones Completed": 60,
       "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Drew Lipscomb",
       "CSM Owner": "Walker Prince",
       "Objective Created Date": "2026-11-15",
@@ -211,7 +255,7 @@
       },
       "Pct Milestones Completed": 57.142857,
       "Milestone Names": "Nbr of MI users Active 30d,users in community,MI Created Dashboards,MI Daily Digest Sent,MI Created Searches,Total Num Workshop Registrations ALL TIME,",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Drew Lipscomb",
       "CSM Owner": "Walker Prince",
       "Objective Created Date": "2026-11-12",
@@ -277,7 +321,7 @@
       },
       "Pct Milestones Completed": 57.142857,
       "Milestone Names": "MI Created Searches,MI Daily Digest Sent,,Total Num Workshop Registrations ALL TIME,Nbr of MI users Active 30d,MI Created Dashboards,users in community",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Drew Lipscomb",
       "CSM Owner": "Thomas Moore",
       "Objective Created Date": "2026-11-06",
@@ -299,35 +343,13 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Drew Lipscomb",
       "CSM Owner": "Thomas Moore",
       "Objective Created Date": "2026-11-05",
       "Account ID": "f5f20d9a-899a-41e1-bdbd-7ac96f991930",
       "Salesforce Opportunity ID": "006PH00000tGIsXYAW",
       "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "e83847f4z7ac3z3210z94f9z456aadca8381",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "2",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Drew Lipscomb",
-      "CSM Owner": "Catie Farwick",
-      "Objective Created Date": "2026-10-01",
-      "Account ID": "f9efc26b-993b-4606-a9e9-365312cb534f",
-      "Salesforce Opportunity ID": "006PH00000tSfRxYAK",
-      "Objective Created By": "drew.lipscomb@meltwater.com",
       "Objective Description": ""
     },
     {
@@ -350,72 +372,6 @@
       "Account ID": "7426ed1b-3697-4707-b1b1-ecc2a68bb18f",
       "Salesforce Opportunity ID": "006PH00000tS9yLYAS",
       "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "8cceeb27z7108z35dez8682z9d61aa147021",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Drew Lipscomb",
-      "CSM Owner": "Mike Mauldin",
-      "Objective Created Date": "2026-09-30",
-      "Account ID": "1b226551-92d6-4e2e-bdbd-2c31cf89bcd2",
-      "Salesforce Opportunity ID": "006PH00000pxJajYAE",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "957f7bd4z173bz363dzb047zbc8a08a534ae",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 20,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 20,
-      "Milestone Names": "HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Drew Lipscomb",
-      "CSM Owner": "Mike Mauldin",
-      "Objective Created Date": "2026-09-30",
-      "Account ID": "1b226551-92d6-4e2e-bdbd-2c31cf89bcd2",
-      "Salesforce Opportunity ID": "006PH00000pxJajYAE",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "e91d4163z55d2z3fd0z9763zf88e51beaf27",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "2",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Drew Lipscomb",
-      "CSM Owner": "Catie Farwick",
-      "Objective Created Date": "2026-09-30",
-      "Account ID": "f9efc26b-993b-4606-a9e9-365312cb534f",
-      "Salesforce Opportunity ID": "006PH00000tSfRxYAK",
-      "Objective Created By": "drew.lipscomb@meltwater.com",
       "Objective Description": ""
     },
     {
@@ -485,7 +441,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-03T11:51:19.306Z",
-  "total": 22,
+  "fetched_at": "2026-12-04T11:51:13.769Z",
+  "total": 20,
   "im_name": "Drew Lipscomb"
 }
