@@ -265,28 +265,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "e5947bb0z7b28z3734zb1e5z92ae3fbb8b00",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Data Connections & Integrations",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 75,
-        "number_of_linked_milestones": 4,
-        "number_of_completed_milestones": 3
-      },
-      "Pct Milestones Completed": 75,
-      "Milestone Names": "MI API Articles Exported 30d,MI API Exports 30d,MI API Exports 30d,MI API Articles Exported 30d",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Brendan Leung",
-      "CSM Owner": "Caroline Weatherly",
-      "Objective Created Date": "2026-11-12",
-      "Account ID": "e663314b-627a-45f5-8b8b-18a720c68441",
-      "Salesforce Opportunity ID": "006PH00000onsnGYAQ",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "897d4298z1c81z3e9bza254zcdb0270f4861",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -505,75 +483,9 @@
       "Salesforce Opportunity ID": "006PH00000sRJyjYAG",
       "Objective Created By": null,
       "Objective Description": ""
-    },
-    {
-      "objective_id": "7a883818zeafaz3d8ezb5f6zc31297a17e31",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Brendan Leung",
-      "CSM Owner": "Caroline Weatherly",
-      "Objective Created Date": "2026-09-30",
-      "Account ID": "e663314b-627a-45f5-8b8b-18a720c68441",
-      "Salesforce Opportunity ID": "006PH00000onsnGYAQ",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "84e9b637z092fz3598z946az868f84adacfe",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Brendan Leung",
-      "CSM Owner": "Caroline Weatherly",
-      "Objective Created Date": "2026-09-30",
-      "Account ID": "e663314b-627a-45f5-8b8b-18a720c68441",
-      "Salesforce Opportunity ID": "006PH00000onsnGYAQ",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "ccc1e57az6675z347az9fb7z377ec2466286",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Brendan Leung",
-      "CSM Owner": "Caroline Weatherly",
-      "Objective Created Date": "2026-09-30",
-      "Account ID": "e663314b-627a-45f5-8b8b-18a720c68441",
-      "Salesforce Opportunity ID": "006PH00000onsnGYAQ",
-      "Objective Created By": null,
-      "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-04T11:51:13.769Z",
-  "total": 26,
+  "fetched_at": "2026-12-05T11:51:16.219Z",
+  "total": 22,
   "im_name": "Brendan Leung"
 }
