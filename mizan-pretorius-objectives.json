@@ -139,11 +139,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 22.222221,
+        "percentage_of_completed_milestones": 44.444443,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 2
+        "number_of_completed_milestones": 4
       },
-      "Pct Milestones Completed": 22.222221,
+      "Pct Milestones Completed": 44.444443,
       "Milestone Names": ",,HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,MI FB Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI IG Setup New",
       "Onboarding Stage": "Training",
       "Implementation Manager": "Mizan Pretorius",
@@ -205,11 +205,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 50,
+        "percentage_of_completed_milestones": 75,
         "number_of_linked_milestones": 4,
-        "number_of_completed_milestones": 2
+        "number_of_completed_milestones": 3
       },
-      "Pct Milestones Completed": 50,
+      "Pct Milestones Completed": 75,
       "Milestone Names": "HS20 Searches Completed 90D,HS20 Searches Completed 90D,,",
       "Onboarding Stage": "Training",
       "Implementation Manager": "Mizan Pretorius",
@@ -529,28 +529,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "ed7c067az5e2az3e42za54azcf7b3bebb84f",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 66.666664,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 6
-      },
-      "Pct Milestones Completed": 66.666664,
-      "Milestone Names": ",,,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI IG Setup New,MI FB Setup New",
-      "Onboarding Stage": "Adoption",
-      "Implementation Manager": "Mizan Pretorius",
-      "CSM Owner": "Franziska Adelmann",
-      "Objective Created Date": "2026-10-02",
-      "Account ID": "b3d4840c-409e-4979-8848-bd536db0473c",
-      "Salesforce Opportunity ID": "006PH00000s43UrYAI",
-      "Objective Created By": "mizan.pretorius@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "34c79349z7bfaz3639z9808zf44ce940fd05",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -569,28 +547,6 @@
       "Objective Created Date": "2026-09-30",
       "Account ID": "bad37174-b2b7-4606-aa6a-e0da59fd2af1",
       "Salesforce Opportunity ID": "006Rf00000SNDywIAH",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "d85faf01zcd66z3c35z9a5azd99c7c5ae33a",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 3
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
-      "Onboarding Stage": "Adoption",
-      "Implementation Manager": "Mizan Pretorius",
-      "CSM Owner": "Franziska Adelmann",
-      "Objective Created Date": "2026-09-30",
-      "Account ID": "b3d4840c-409e-4979-8848-bd536db0473c",
-      "Salesforce Opportunity ID": "006PH00000s43UrYAI",
       "Objective Created By": null,
       "Objective Description": ""
     },
@@ -617,7 +573,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-04T11:51:13.769Z",
-  "total": 28,
+  "fetched_at": "2026-12-05T11:51:16.219Z",
+  "total": 26,
   "im_name": "Mizan Pretorius"
 }
