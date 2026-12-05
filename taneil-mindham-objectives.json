@@ -1,6 +1,94 @@
 {
   "objectives": [
     {
+      "objective_id": "20689613z4987z36dfz9a62za79eafb7944c",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Taneil Mindham",
+      "CSM Owner": "Eva Brynjarsdottir",
+      "Objective Created Date": "2026-12-04",
+      "Account ID": "c27fd22d-50a7-4aba-8404-d9737eb2a062",
+      "Salesforce Opportunity ID": "006PH00000tyzfGYAQ",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "77d085b3zad82z3370zba61zca8c082df8c7",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Taneil Mindham",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-04",
+      "Account ID": "eb10ef81-0413-4656-8101-2451c2e1c3bd",
+      "Salesforce Opportunity ID": "006PH00000oZiPZYA0",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "ccf82ff1ze94cz3329zbc32za809a1dbb144",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Taneil Mindham",
+      "CSM Owner": "Gina Kempen",
+      "Objective Created Date": "2026-12-04",
+      "Account ID": "9b6f4017-9d53-4878-af6f-a5137ebd25bf",
+      "Salesforce Opportunity ID": "006PH00000vRNm6YAG",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "d6b1215fzb241z3e6cz80ecze8b038899791",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Taneil Mindham",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-04",
+      "Account ID": "eb10ef81-0413-4656-8101-2451c2e1c3bd",
+      "Salesforce Opportunity ID": "006PH00000oZiPZYA0",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "df44658fzc5f6z3e01za8b5zcce799ac111a",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -507,7 +595,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-04T11:51:13.769Z",
-  "total": 23,
+  "fetched_at": "2026-12-05T11:51:16.219Z",
+  "total": 27,
   "im_name": "Taneil Mindham"
 }
