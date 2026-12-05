@@ -331,50 +331,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "9f313564zc2efz37e6z8c19za44d11b2b455",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 22.222221,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 2
-      },
-      "Pct Milestones Completed": 22.222221,
-      "Milestone Names": "HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI FB Setup New,HS20 Articles Clicked 90D,MI IG Setup New,,",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Jamie Korah",
-      "CSM Owner": "Eva Brynjarsdottir",
-      "Objective Created Date": "2026-10-29",
-      "Account ID": "51867cfe-1eb8-49a9-9b9b-07410c597d2d",
-      "Salesforce Opportunity ID": "006PH00000qACV1YAO",
-      "Objective Created By": "jamie.korah@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "70629d0bzd636z3f74z9afdz6ffef9ec9539",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Jamie Korah",
-      "CSM Owner": "Eva Brynjarsdottir",
-      "Objective Created Date": "2026-10-26",
-      "Account ID": "51867cfe-1eb8-49a9-9b9b-07410c597d2d",
-      "Salesforce Opportunity ID": "006PH00000qACV1YAO",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "2c79b43fz7e6ez3c9fz9bb9ze77b579ecf20",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -441,7 +397,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-04T11:51:13.769Z",
-  "total": 20,
+  "fetched_at": "2026-12-05T11:51:16.219Z",
+  "total": 18,
   "im_name": "Jamie Korah"
 }
