@@ -651,7 +651,7 @@
       },
       "Pct Milestones Completed": 100,
       "Milestone Names": "",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Sean DeRossett",
       "CSM Owner": "Natascha Woodard",
       "Objective Created Date": "2026-10-28",
@@ -673,7 +673,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Sean DeRossett",
       "CSM Owner": "Natascha Woodard",
       "Objective Created Date": "2026-10-28",
@@ -695,7 +695,7 @@
       },
       "Pct Milestones Completed": 77.77778,
       "Milestone Names": "MI IG Setup New,MI FB Setup New,HS20 Articles Clicked 90D,,,HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Sean DeRossett",
       "CSM Owner": "Natascha Woodard",
       "Objective Created Date": "2026-10-28",
@@ -783,7 +783,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Sean DeRossett",
       "CSM Owner": "Natascha Woodard",
       "Objective Created Date": "2026-10-28",
@@ -1013,7 +1013,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-06T11:51:20.175Z",
+  "fetched_at": "2026-12-07T11:51:20.719Z",
   "total": 46,
   "im_name": "Sean DeRossett"
 }
