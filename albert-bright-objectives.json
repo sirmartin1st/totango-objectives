@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "6c0ab89bz883fz358fz9da9z7308cdf4bc73",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Albert Bright",
+      "CSM Owner": "Sophie Deziel",
+      "Objective Created Date": "2026-12-06",
+      "Account ID": "01634d27-7604-4b3b-b474-8d4c215d0c18",
+      "Salesforce Opportunity ID": "006PH00000uKnnVYAS",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "12189424zd102z34e4z85feze3abe24081de",
       "display_name": null,
       "Objective Name": "Digital SMB Customer Onboarding",
@@ -123,7 +145,7 @@
       },
       "Pct Milestones Completed": 33.333332,
       "Milestone Names": "HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D,,HS20 Articles Clicked 90D,,",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Albert Bright",
       "CSM Owner": "Thomas Moore",
       "Objective Created Date": "2026-12-01",
@@ -145,7 +167,7 @@
       },
       "Pct Milestones Completed": 42.857143,
       "Milestone Names": "Nbr of MI users Active 30d,users in community,,MI Created Searches,Total Num Workshop Registrations ALL TIME,MI Created Dashboards,MI Daily Digest Sent",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Albert Bright",
       "CSM Owner": "Thomas Moore",
       "Objective Created Date": "2026-12-01",
@@ -727,7 +749,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-06T11:51:20.175Z",
-  "total": 33,
+  "fetched_at": "2026-12-07T11:51:20.719Z",
+  "total": 34,
   "im_name": "Albert Bright"
 }
