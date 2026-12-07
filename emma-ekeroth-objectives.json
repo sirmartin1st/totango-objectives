@@ -13,7 +13,7 @@
       },
       "Pct Milestones Completed": 55.555557,
       "Milestone Names": ",HS20 Articles Clicked 90D,,,HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Emma Ekeroth",
       "CSM Owner": "Michael Maryniuk",
       "Objective Created Date": "2026-12-02",
@@ -35,7 +35,7 @@
       },
       "Pct Milestones Completed": 20,
       "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Emma Ekeroth",
       "CSM Owner": "Michael Maryniuk",
       "Objective Created Date": "2026-12-01",
@@ -639,7 +639,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-06T11:51:20.175Z",
+  "fetched_at": "2026-12-07T11:51:20.719Z",
   "total": 29,
   "im_name": "Emma Ekeroth"
 }
