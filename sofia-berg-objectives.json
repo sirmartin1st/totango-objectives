@@ -1,6 +1,72 @@
 {
   "objectives": [
     {
+      "objective_id": "18d483a7z4b2cz3d14z864dze87e14c78926",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Sofia ?berg",
+      "CSM Owner": "Katherin Duque",
+      "Objective Created Date": "2026-12-06",
+      "Account ID": "7e5d831c-b5ed-4c7c-b8f8-72a2ae585608",
+      "Salesforce Opportunity ID": "006PH00000nIVltYAG",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "2768c305z3a56z3c09zb37dz55b03fc2dcea",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Sofia ?berg",
+      "CSM Owner": "Katherin Duque",
+      "Objective Created Date": "2026-12-06",
+      "Account ID": "7e5d831c-b5ed-4c7c-b8f8-72a2ae585608",
+      "Salesforce Opportunity ID": "006PH00000nIVltYAG",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "d0570715zb7b5z3a3dza344z974d99d4830f",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Influencer Marketing",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 7,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Influencer Profiles Viewed 90D,,HS20 Klear Campaigns Opened 90D,,HS20 Klear Campaigns Opened 90D,Klear eCommerce Connected Nbr",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Sofia ?berg",
+      "CSM Owner": "Katherin Duque",
+      "Objective Created Date": "2026-12-06",
+      "Account ID": "7e5d831c-b5ed-4c7c-b8f8-72a2ae585608",
+      "Salesforce Opportunity ID": "006PH00000nIVltYAG",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "1779ce29z8abfz39aezb08azcad40a5287da",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -419,7 +485,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-06T11:51:20.175Z",
-  "total": 19,
+  "fetched_at": "2026-12-07T11:51:20.719Z",
+  "total": 22,
   "im_name": "Sofia ?berg"
 }
