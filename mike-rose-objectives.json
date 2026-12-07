@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "ae1450bcz8b91z3ab5zaf8cz9991239cda13",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Mike Rose",
+      "CSM Owner": "Anastasia Severinets",
+      "Objective Created Date": "2026-12-06",
+      "Account ID": "28cde8ea-4f8d-4e1e-8fcf-746dc7aee9b6",
+      "Salesforce Opportunity ID": "006PH00000tg7TeYAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "755c7a1bz6e55z396fz885ez4b562fa9d440",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -837,7 +859,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-06T11:51:20.175Z",
-  "total": 38,
+  "fetched_at": "2026-12-07T11:51:20.719Z",
+  "total": 39,
   "im_name": "Mike Rose"
 }
