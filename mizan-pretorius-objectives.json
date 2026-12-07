@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "09166b09z7598z3a70z95a1z649c1d0d07bd",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Mizan Pretorius",
+      "CSM Owner": "Vanessa Viertel",
+      "Objective Created Date": "2026-12-06",
+      "Account ID": "aacfddf6-f04b-43f3-8787-f6df15497275",
+      "Salesforce Opportunity ID": "006PH00000rH85uYAC",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "f925cd81z0ef8z3102za460z2647289be381",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Mizan Pretorius",
+      "CSM Owner": "Vanessa Viertel",
+      "Objective Created Date": "2026-12-06",
+      "Account ID": "aacfddf6-f04b-43f3-8787-f6df15497275",
+      "Salesforce Opportunity ID": "006PH00000rH85uYAC",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "6fcbf0fez8d5dz3aa5za60czb1330f05ed3e",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -573,7 +617,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-06T11:51:20.175Z",
-  "total": 26,
+  "fetched_at": "2026-12-07T11:51:20.719Z",
+  "total": 28,
   "im_name": "Mizan Pretorius"
 }
