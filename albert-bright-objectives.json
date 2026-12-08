@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "9d2c2f90z9f4fz31e6z957ez232c3f82db3d",
+      "display_name": null,
+      "Objective Name": "Digital SMB Customer Onboarding",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 7,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "users in community,MI Created Dashboards,Nbr of MI users Active 30d,Total Num Workshop Registrations ALL TIME,,MI Daily Digest Sent,MI Created Searches",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Albert Bright",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-07",
+      "Account ID": "0b571673-9187-43d3-8545-f7311b682938",
+      "Salesforce Opportunity ID": "006PH00000wyhblYAA",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "6c0ab89bz883fz358fz9da9z7308cdf4bc73",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -607,7 +629,7 @@
       },
       "Pct Milestones Completed": 71.42857,
       "Milestone Names": "MI Daily Digest Sent,MI Created Dashboards,Total Num Workshop Registrations ALL TIME,MI Created Searches,,users in community,Nbr of MI users Active 30d",
-      "Onboarding Stage": "Adoption",
+      "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Albert Bright",
       "CSM Owner": "Ashley Rocchio",
       "Objective Created Date": "2026-11-09",
@@ -673,7 +695,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": ",HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
-      "Onboarding Stage": "Adoption",
+      "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Albert Bright",
       "CSM Owner": "Ashley Rocchio",
       "Objective Created Date": "2026-11-08",
@@ -749,7 +771,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-07T11:51:20.719Z",
-  "total": 34,
+  "fetched_at": "2026-12-08T11:51:16.489Z",
+  "total": 35,
   "im_name": "Albert Bright"
 }
