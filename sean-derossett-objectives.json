@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "24e98adbz122bz37bazaf23z3bfdad87bdc8",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Influencer Marketing",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 7,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Influencer Profiles Viewed 90D,,HS20 Klear Campaigns Opened 90D,,Klear eCommerce Connected Nbr,HS20 Klear Campaigns Opened 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Sean DeRossett",
+      "CSM Owner": "Lauren Zollo",
+      "Objective Created Date": "2026-12-07",
+      "Account ID": "f85439a9-ae4f-4f8f-a8a8-70a5513d8486",
+      "Salesforce Opportunity ID": "006PH00000wO1ETYA0",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "ae362b34zec8az30c8za8c3z065faa107abe",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 11.111111,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 1
+      },
+      "Pct Milestones Completed": 11.111111,
+      "Milestone Names": "HS20 Searches Completed 90D,HS20 Searches Completed 90D,,HS20 Articles Clicked 90D,,,MI IG Setup New,HS20 Articles Clicked 90D,MI FB Setup New",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Sean DeRossett",
+      "CSM Owner": "Lauren Zollo",
+      "Objective Created Date": "2026-12-07",
+      "Account ID": "3f874b8a-4628-41c1-a0e0-d676b1d26935",
+      "Salesforce Opportunity ID": "006PH00000vZqNvYAK",
+      "Objective Created By": "sean.derossett@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "0f620695z472cz36aaza6b1zebe531b85386",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -563,7 +607,7 @@
       },
       "Pct Milestones Completed": 66.666664,
       "Milestone Names": "MI FB Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI IG Setup New,,,HS20 Articles Clicked 90D,,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Sean DeRossett",
       "CSM Owner": "Zachary Leibell",
       "Objective Created Date": "2026-11-02",
@@ -871,7 +915,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Sean DeRossett",
       "CSM Owner": "Zachary Leibell",
       "Objective Created Date": "2026-10-01",
@@ -893,7 +937,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Sean DeRossett",
       "CSM Owner": "Zachary Leibell",
       "Objective Created Date": "2026-10-01",
@@ -915,56 +959,12 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Sean DeRossett",
       "CSM Owner": "Zachary Leibell",
       "Objective Created Date": "2026-10-01",
       "Account ID": "ed47ad49-09f4-4b9b-b232-403436f7c06d",
       "Salesforce Opportunity ID": "006PH00000ltJ29YAE",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "3dc3fb34z026bz3505za102zcbd4a8ec6668",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Sean DeRossett",
-      "CSM Owner": "Owen Tracy",
-      "Objective Created Date": "2026-09-25",
-      "Account ID": "55e2b66d-dcec-4ccc-9f5f-024a2a075854",
-      "Salesforce Opportunity ID": "006PH00000sGbvmYAC",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "c35b78e9z9867z3731zb6cfza37d54247c13",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Sean DeRossett",
-      "CSM Owner": "Owen Tracy",
-      "Objective Created Date": "2026-09-25",
-      "Account ID": "55e2b66d-dcec-4ccc-9f5f-024a2a075854",
-      "Salesforce Opportunity ID": "006PH00000sGbvmYAC",
       "Objective Created By": null,
       "Objective Description": ""
     },
@@ -1013,7 +1013,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-07T11:51:20.719Z",
+  "fetched_at": "2026-12-08T11:51:16.489Z",
   "total": 46,
   "im_name": "Sean DeRossett"
 }
