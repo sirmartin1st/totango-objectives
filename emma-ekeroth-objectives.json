@@ -397,28 +397,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "38844439zcb40z33b0zad27z7ff33ca80703",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 33.333332,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 33.333332,
-      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Emma Ekeroth",
-      "CSM Owner": "Camila Henriquez",
-      "Objective Created Date": "2026-10-30",
-      "Account ID": "a6775f21-9271-4161-8909-3ea36d730ba9",
-      "Salesforce Opportunity ID": "006PH00000qd9lSYAQ",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "1e10127fzf84dz3125zb1b1z95b1b19f8a67",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -437,28 +415,6 @@
       "Objective Created Date": "2026-10-28",
       "Account ID": "7e8f8772-957d-48c8-bc3c-a76fd41f401a",
       "Salesforce Opportunity ID": "006PH00000tAkoHYAS",
-      "Objective Created By": "emma.ekeroth@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "53f69071zb58bz3cffz8a69z9c62a6d57de8",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 40,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 2
-      },
-      "Pct Milestones Completed": 40,
-      "Milestone Names": ",HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Emma Ekeroth",
-      "CSM Owner": "Camila Henriquez",
-      "Objective Created Date": "2026-10-28",
-      "Account ID": "a6775f21-9271-4161-8909-3ea36d730ba9",
-      "Salesforce Opportunity ID": "006PH00000qd9lSYAQ",
       "Objective Created By": "emma.ekeroth@meltwater.com",
       "Objective Description": ""
     },
@@ -485,39 +441,17 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "d36d9e63zca7bz3ab2zab22zf5d49cb9ff6c",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 66.666664,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 6
-      },
-      "Pct Milestones Completed": 66.666664,
-      "Milestone Names": "HS20 Searches Completed 90D,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,MI IG Setup New,MI FB Setup New,HS20 Articles Clicked 90D,,,",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Emma Ekeroth",
-      "CSM Owner": "Camila Henriquez",
-      "Objective Created Date": "2026-10-28",
-      "Account ID": "a6775f21-9271-4161-8909-3ea36d730ba9",
-      "Salesforce Opportunity ID": "006PH00000qd9lSYAQ",
-      "Objective Created By": "emma.ekeroth@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "fa5adbd2zd2ffz3f85zaa4dz976e5e5866c2",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
+        "percentage_of_completed_milestones": 11.111111,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 0
+        "number_of_completed_milestones": 1
       },
-      "Pct Milestones Completed": 0,
+      "Pct Milestones Completed": 11.111111,
       "Milestone Names": ",,HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,MI FB Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI IG Setup New",
       "Onboarding Stage": "Internal Alignment",
       "Implementation Manager": "Emma Ekeroth",
@@ -639,7 +573,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-07T11:51:20.719Z",
-  "total": 29,
+  "fetched_at": "2026-12-08T11:51:16.489Z",
+  "total": 26,
   "im_name": "Emma Ekeroth"
 }
