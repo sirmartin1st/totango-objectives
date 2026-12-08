@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "4fadbc48zf057z3d6ez810aze712cf44c240",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Influencer Marketing",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 42.857143,
+        "number_of_linked_milestones": 7,
+        "number_of_completed_milestones": 3
+      },
+      "Pct Milestones Completed": 42.857143,
+      "Milestone Names": "HS20 Klear Influencer Profiles Viewed 90D,Klear eCommerce Connected Nbr,HS20 Klear Campaigns Opened 90D,HS20 Klear Influencer Profiles Viewed 90D,,,HS20 Klear Campaigns Opened 90D",
+      "Onboarding Stage": "Live",
+      "Implementation Manager": "Hana Yoshida",
+      "CSM Owner": "Catherine Innocenzi",
+      "Objective Created Date": "2026-12-07",
+      "Account ID": "707d8207-7d12-4434-bcbc-af4795447313",
+      "Salesforce Opportunity ID": "006PH00000g9zFNYAY",
+      "Objective Created By": "hana.yoshida@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "8f56c242z1431z33c6za25ez080a0b920264",
       "display_name": null,
       "Objective Name": "(Onboarding) Data Connections & Integrations",
@@ -287,72 +309,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "3a412effz29c0z3a22z8d6bz593b41962aa5",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Competitive Benchmarking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 77.77778,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 7
-      },
-      "Pct Milestones Completed": 77.77778,
-      "Milestone Names": "HS20 Searches Completed 90D,HS20 Searches Completed 90D,,HS20 Articles Clicked 90D,Mira Studio Usage,HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Hana Yoshida",
-      "CSM Owner": "Jake Brudenell",
-      "Objective Created Date": "2026-10-27",
-      "Account ID": "8784db76-53c1-4999-a4e4-32414312a895",
-      "Salesforce Opportunity ID": "006PH00000qDL2HYAW",
-      "Objective Created By": "hana.yoshida@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "b690fe28z69e5z3c98z8638z2694a6901c9f",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 77.77778,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 7
-      },
-      "Pct Milestones Completed": 77.77778,
-      "Milestone Names": ",,,HS20 Searches Completed 90D,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,MI IG Setup New,HS20 Articles Clicked 90D",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Hana Yoshida",
-      "CSM Owner": "Jake Brudenell",
-      "Objective Created Date": "2026-10-27",
-      "Account ID": "8784db76-53c1-4999-a4e4-32414312a895",
-      "Salesforce Opportunity ID": "006PH00000qDL2HYAW",
-      "Objective Created By": "hana.yoshida@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "c3eaa724zd3e9z3f41z9f88za5a7a3dd2aa2",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Hana Yoshida",
-      "CSM Owner": "Jake Brudenell",
-      "Objective Created Date": "2026-10-15",
-      "Account ID": "8784db76-53c1-4999-a4e4-32414312a895",
-      "Salesforce Opportunity ID": "006PH00000qDL2HYAW",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "a28431b5z3c55z3c63z9e64zfd81bd1b6e54",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -395,9 +351,97 @@
       "Salesforce Opportunity ID": "006PH00000qPA7uYAG",
       "Objective Created By": null,
       "Objective Description": ""
+    },
+    {
+      "objective_id": "b40c67a0zdef1z3951z9159zf020bade57e6",
+      "display_name": null,
+      "Objective Name": "(FIP) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Media List Updates 90D,2. Campaign Performance Tracking Fully Operational,HS20 Journalist Outreach 90D,1. Campaign & Media Contacts Framework Defined",
+      "Onboarding Stage": "Live",
+      "Implementation Manager": "Hana Yoshida",
+      "CSM Owner": "Catherine Innocenzi",
+      "Objective Created Date": "2026-08-27",
+      "Account ID": "707d8207-7d12-4434-bcbc-af4795447313",
+      "Salesforce Opportunity ID": "006PH00000g9zFNYAY",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "5c546d57z5acfz3046zb367z79b74874d996",
+      "display_name": null,
+      "Objective Name": "(FIP) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 100,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 9
+      },
+      "Pct Milestones Completed": 100,
+      "Milestone Names": "MI FB Setup New,MI IG Setup New,,,,b. Integration of Brand Search Analytics into dashboards,a. Brand Search Foundation Defined ,HS20 Articles Clicked 90D,HS20 Searches Completed 90D",
+      "Onboarding Stage": "Live",
+      "Implementation Manager": "Hana Yoshida",
+      "CSM Owner": "Catherine Innocenzi",
+      "Objective Created Date": "2026-07-31",
+      "Account ID": "707d8207-7d12-4434-bcbc-af4795447313",
+      "Salesforce Opportunity ID": "006PH00000g9zFNYAY",
+      "Objective Created By": "jannelle.leong@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "8be5f3f9z07fcz39fcz8d8ezb8de2d686abd",
+      "display_name": null,
+      "Objective Name": "(FIP) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 100,
+        "number_of_linked_milestones": 4,
+        "number_of_completed_milestones": 4
+      },
+      "Pct Milestones Completed": 100,
+      "Milestone Names": ",1. Content Curation Defined,2. Target Audience Assessed & Activated,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Live",
+      "Implementation Manager": "Hana Yoshida",
+      "CSM Owner": "Catherine Innocenzi",
+      "Objective Created Date": "2026-07-31",
+      "Account ID": "707d8207-7d12-4434-bcbc-af4795447313",
+      "Salesforce Opportunity ID": "006PH00000g9zFNYAY",
+      "Objective Created By": "jannelle.leong@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "e788a1b1zc725z31aez9bd0ze426ab545ec9",
+      "display_name": null,
+      "Objective Name": "(FIP) Executive Reporting & Dashboards",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 100,
+        "number_of_linked_milestones": 6,
+        "number_of_completed_milestones": 6
+      },
+      "Pct Milestones Completed": 100,
+      "Milestone Names": ",1. Executive Dashboard & Alerts Fully Operational,2. Market & Competitive Context Added,3. Executive Insight Narrative Developed,HS20 Searches Completed 90D,",
+      "Onboarding Stage": "Live",
+      "Implementation Manager": "Hana Yoshida",
+      "CSM Owner": "Catherine Innocenzi",
+      "Objective Created Date": "2026-07-31",
+      "Account ID": "707d8207-7d12-4434-bcbc-af4795447313",
+      "Salesforce Opportunity ID": "006PH00000g9zFNYAY",
+      "Objective Created By": "jannelle.leong@meltwater.com",
+      "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-07T11:51:20.719Z",
-  "total": 18,
+  "fetched_at": "2026-12-08T11:51:16.489Z",
+  "total": 20,
   "im_name": "Hana Yoshida"
 }
