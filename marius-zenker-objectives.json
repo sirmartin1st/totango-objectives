@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "0700078bz2c85z31c3zb31ez91f2a2a83bc6",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Marius Zenker",
+      "CSM Owner": "Katja Gottfried",
+      "Objective Created Date": "2026-12-08",
+      "Account ID": "8c0728ad-c09d-4838-a3e3-a24fed142833",
+      "Salesforce Opportunity ID": "006PH00000qDsLAYA0",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "3bd03664z35aaz3335z8111z46c3149946ad",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -73,11 +95,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
+        "percentage_of_completed_milestones": 22.222221,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 0
+        "number_of_completed_milestones": 2
       },
-      "Pct Milestones Completed": 0,
+      "Pct Milestones Completed": 22.222221,
       "Milestone Names": "HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D,,HS20 Articles Clicked 90D,,",
       "Onboarding Stage": "Setup",
       "Implementation Manager": "Marius Zenker",
@@ -161,11 +183,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
+        "percentage_of_completed_milestones": 33.333332,
         "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 0
+        "number_of_completed_milestones": 1
       },
-      "Pct Milestones Completed": 0,
+      "Pct Milestones Completed": 33.333332,
       "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
       "Onboarding Stage": "Setup",
       "Implementation Manager": "Marius Zenker",
@@ -205,11 +227,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
+        "percentage_of_completed_milestones": 66.666664,
         "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 0
+        "number_of_completed_milestones": 2
       },
-      "Pct Milestones Completed": 0,
+      "Pct Milestones Completed": 66.666664,
       "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
       "Onboarding Stage": "Setup",
       "Implementation Manager": "Marius Zenker",
@@ -409,7 +431,7 @@
       },
       "Pct Milestones Completed": 75,
       "Milestone Names": "MI API Articles Exported 30d,MI API Exports 30d,MI API Exports 30d,MI API Articles Exported 30d",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Marius Zenker",
       "CSM Owner": "Katja Gottfried",
       "Objective Created Date": "2026-11-16",
@@ -475,7 +497,7 @@
       },
       "Pct Milestones Completed": 77.77778,
       "Milestone Names": "HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI IG Setup New,MI FB Setup New,HS20 Articles Clicked 90D,,",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Marius Zenker",
       "CSM Owner": "Katja Gottfried",
       "Objective Created Date": "2026-11-09",
@@ -497,7 +519,7 @@
       },
       "Pct Milestones Completed": 77.77778,
       "Milestone Names": "HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI IG Setup New,MI FB Setup New,HS20 Articles Clicked 90D,,,HS20 Articles Clicked 90D,",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Marius Zenker",
       "CSM Owner": "Katja Gottfried",
       "Objective Created Date": "2026-11-09",
@@ -551,28 +573,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "1706b6a8zdbc4z30c5z978fz868a9ab4b83a",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Market & Industry Research",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "MI FB Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI IG Setup New,,,,HS20 Searches Completed 90D,HS20 Articles Clicked 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Marius Zenker",
-      "CSM Owner": "Franziska Adelmann",
-      "Objective Created Date": "2026-11-01",
-      "Account ID": "8d04f3fc-87b9-4202-a727-22ac7285c816",
-      "Salesforce Opportunity ID": "006PH00000lknUEYAY",
-      "Objective Created By": "marius.zenker@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "20974831z0fcbz3766z972cz386d863d0013",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -595,28 +595,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "70f743e8z0d45z3cb5zaeedz7386985ae977",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Marius Zenker",
-      "CSM Owner": "Franziska Adelmann",
-      "Objective Created Date": "2026-11-01",
-      "Account ID": "8d04f3fc-87b9-4202-a727-22ac7285c816",
-      "Salesforce Opportunity ID": "006PH00000lknUEYAY",
-      "Objective Created By": "marius.zenker@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "747cfa37z91edz33f8z83f3z0d866620db50",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -635,28 +613,6 @@
       "Objective Created Date": "2026-11-01",
       "Account ID": "8b2b71a0-3fff-4888-b232-f24cb8cb055a",
       "Salesforce Opportunity ID": "006PH00000jNr89YAC",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "888de510ze1b5z3de7z8cbdz5589d97dc05d",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Marius Zenker",
-      "CSM Owner": "Franziska Adelmann",
-      "Objective Created Date": "2026-10-31",
-      "Account ID": "8d04f3fc-87b9-4202-a727-22ac7285c816",
-      "Salesforce Opportunity ID": "006PH00000lknUEYAY",
       "Objective Created By": null,
       "Objective Description": ""
     },
@@ -815,7 +771,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-08T11:51:16.489Z",
-  "total": 37,
+  "fetched_at": "2026-12-09T11:51:15.019Z",
+  "total": 35,
   "im_name": "Marius Zenker"
 }
