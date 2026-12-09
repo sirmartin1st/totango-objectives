@@ -1,6 +1,138 @@
 {
   "objectives": [
     {
+      "objective_id": "37a25f2fz8c51z3a86za2e8zb543e420e3e5",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Murwan Mahdi",
+      "CSM Owner": "Gina Kempen",
+      "Objective Created Date": "2026-12-08",
+      "Account ID": "85e1c8b1-5460-4c6c-bc7c-2f07cc05fae3",
+      "Salesforce Opportunity ID": "006PH00000po2UHYAY",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "46e07618zbec6z3feaz95e2zc83bc4c1dab4",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Articles Clicked 90D,HS20 Searches Completed 90D,,,,HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Murwan Mahdi",
+      "CSM Owner": "Khushboo Manghnani",
+      "Objective Created Date": "2026-12-08",
+      "Account ID": "8084154f-27bc-44e4-a4a4-9e53b9c3b758",
+      "Salesforce Opportunity ID": "006PH00000vXpZBYA0",
+      "Objective Created By": "murwan.mahdi@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "b2cc54c2z93c6z3268z9f13ze0cd3f276c45",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Murwan Mahdi",
+      "CSM Owner": "Gina Kempen",
+      "Objective Created Date": "2026-12-08",
+      "Account ID": "85e1c8b1-5460-4c6c-bc7c-2f07cc05fae3",
+      "Salesforce Opportunity ID": "006PH00000po2UHYAY",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "dba49755zc419z311fzac54z293d33a69f20",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Murwan Mahdi",
+      "CSM Owner": "Gina Kempen",
+      "Objective Created Date": "2026-12-08",
+      "Account ID": "85e1c8b1-5460-4c6c-bc7c-2f07cc05fae3",
+      "Salesforce Opportunity ID": "006PH00000po2UHYAY",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "f072944bz5872z3e3eza707zf2ed2d549708",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Searches Completed 90D,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,,,,HS20 Articles Clicked 90D,MI IG Setup New",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Murwan Mahdi",
+      "CSM Owner": "Gina Kempen",
+      "Objective Created Date": "2026-12-08",
+      "Account ID": "85e1c8b1-5460-4c6c-bc7c-2f07cc05fae3",
+      "Salesforce Opportunity ID": "006PH00000po2UHYAY",
+      "Objective Created By": "murwan.mahdi@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "ff0e1a75z44a9z35baz911ez67fc03b182d6",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "MI IG Setup New,HS20 Searches Completed 90D,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,,,,HS20 Articles Clicked 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Murwan Mahdi",
+      "CSM Owner": "Sapna Tej Manglani",
+      "Objective Created Date": "2026-12-08",
+      "Account ID": "3833cf5d-6bb4-4c1c-9bdb-49a64d7a9aee",
+      "Salesforce Opportunity ID": "006PH00000oWczpYAC",
+      "Objective Created By": "murwan.mahdi@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "002a4affz9c7az3bf9zb880z3662d0701681",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -123,7 +255,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Client Kickoff",
+      "Onboarding Stage": "Setup",
       "Implementation Manager": "Murwan Mahdi",
       "CSM Owner": "Nada Alsaad",
       "Objective Created Date": "2026-11-29",
@@ -145,7 +277,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Murwan Mahdi",
       "CSM Owner": "Sapna Tej Manglani",
       "Objective Created Date": "2026-11-29",
@@ -167,7 +299,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Client Kickoff",
+      "Onboarding Stage": "Setup",
       "Implementation Manager": "Murwan Mahdi",
       "CSM Owner": "Nada Alsaad",
       "Objective Created Date": "2026-11-29",
@@ -189,7 +321,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": ",,MI IG Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,MI FB Setup New,HS20 Searches Completed 90D,,HS20 Articles Clicked 90D",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Murwan Mahdi",
       "CSM Owner": "Sapna Tej Manglani",
       "Objective Created Date": "2026-11-26",
@@ -205,11 +337,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 22.222221,
+        "percentage_of_completed_milestones": 44.444443,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 2
+        "number_of_completed_milestones": 4
       },
-      "Pct Milestones Completed": 22.222221,
+      "Pct Milestones Completed": 44.444443,
       "Milestone Names": "MI IG Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,,,",
       "Onboarding Stage": "Setup",
       "Implementation Manager": "Murwan Mahdi",
@@ -233,7 +365,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "MI IG Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,,,",
-      "Onboarding Stage": "Client Kickoff",
+      "Onboarding Stage": "Setup",
       "Implementation Manager": "Murwan Mahdi",
       "CSM Owner": "Nada Alsaad",
       "Objective Created Date": "2026-11-26",
@@ -397,28 +529,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "10ed9d66zc18dz3dbazafc2z89471bc7d606",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 88.888885,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 8
-      },
-      "Pct Milestones Completed": 88.888885,
-      "Milestone Names": ",,HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI FB Setup New,HS20 Articles Clicked 90D,MI IG Setup New",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Murwan Mahdi",
-      "CSM Owner": "Nada Alsaad",
-      "Objective Created Date": "2026-10-29",
-      "Account ID": "a4861cf6-99de-45b5-8000-3d913ee0213c",
-      "Salesforce Opportunity ID": "006PH00000kyrgTYAQ",
-      "Objective Created By": "murwan.mahdi@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "e8883ec0zef2ez3bfbz8a7bz68058efe8620",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -463,7 +573,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-08T11:51:16.489Z",
-  "total": 21,
+  "fetched_at": "2026-12-09T11:51:15.019Z",
+  "total": 26,
   "im_name": "Murwan Mahdi"
 }
