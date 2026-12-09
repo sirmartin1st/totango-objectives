@@ -45,28 +45,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "174055e3z1c62z3250zbcdez6b8fa1a01a93",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content & Campaign Optimization",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 5
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "HS20 Searches Completed 90D,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,,HS20 Articles Clicked 90D",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Aimi Hatayama",
-      "CSM Owner": "Chihiro Saito",
-      "Objective Created Date": "2026-12-02",
-      "Account ID": "0e976a1c-9d79-46d6-8b0b-ec9468b04e3b",
-      "Salesforce Opportunity ID": "006PH00000qzbRJYAY",
-      "Objective Created By": "aimi.hatayama@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "1874159bz995cz36abz841cz1d3bf540cb5a",
       "display_name": null,
       "Objective Name": "(Onboarding) Competitive Benchmarking",
@@ -95,11 +73,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 55.555557,
+        "percentage_of_completed_milestones": 77.77778,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 5
+        "number_of_completed_milestones": 7
       },
-      "Pct Milestones Completed": 55.555557,
+      "Pct Milestones Completed": 77.77778,
       "Milestone Names": "MI IG Setup New,Mira Studio Usage,HS20 Searches Completed 90D,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,,,HS20 Articles Clicked 90D",
       "Onboarding Stage": "Adoption",
       "Implementation Manager": "Aimi Hatayama",
@@ -129,28 +107,6 @@
       "Objective Created Date": "2026-12-02",
       "Account ID": "0f599012-469e-4e0e-9353-1e3ab3c9a838",
       "Salesforce Opportunity ID": "006PH00000m0UP4YAM",
-      "Objective Created By": "aimi.hatayama@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "82d45380z66b7z3ccaz9abfzc9c78023bf57",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 9
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "HS20 Searches Completed 90D,HS20 Searches Completed 90D,,HS20 Articles Clicked 90D,,,MI IG Setup New,HS20 Articles Clicked 90D,MI FB Setup New",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Aimi Hatayama",
-      "CSM Owner": "Chihiro Saito",
-      "Objective Created Date": "2026-12-02",
-      "Account ID": "0e976a1c-9d79-46d6-8b0b-ec9468b04e3b",
-      "Salesforce Opportunity ID": "006PH00000qzbRJYAY",
       "Objective Created By": "aimi.hatayama@meltwater.com",
       "Objective Description": ""
     },
@@ -205,11 +161,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 55.555557,
+        "percentage_of_completed_milestones": 77.77778,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 5
+        "number_of_completed_milestones": 7
       },
-      "Pct Milestones Completed": 55.555557,
+      "Pct Milestones Completed": 77.77778,
       "Milestone Names": "MI FB Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D,,HS20 Articles Clicked 90D,,,MI IG Setup New,HS20 Articles Clicked 90D",
       "Onboarding Stage": "Adoption",
       "Implementation Manager": "Aimi Hatayama",
@@ -463,50 +419,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "14ada168z2d36z3a6dz8dabz96dafc097d90",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Competitive Benchmarking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 77.77778,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 7
-      },
-      "Pct Milestones Completed": 77.77778,
-      "Milestone Names": "HS20 Articles Clicked 90D,MI IG Setup New,Mira Studio Usage,,,HS20 Searches Completed 90D,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Aimi Hatayama",
-      "CSM Owner": "Shoko Enomoto",
-      "Objective Created Date": "2026-10-12",
-      "Account ID": "d8b68bb6-a1d4-4f6f-be3e-b458ec4e3e46",
-      "Salesforce Opportunity ID": "006PH00000tTNEVYA4",
-      "Objective Created By": "aimi.hatayama@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "c96fae47zdc16z346fz8b7fz16b4819ac258",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 77.77778,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 7
-      },
-      "Pct Milestones Completed": 77.77778,
-      "Milestone Names": "MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D,,HS20 Articles Clicked 90D,,HS20 Articles Clicked 90D,",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Aimi Hatayama",
-      "CSM Owner": "Shoko Enomoto",
-      "Objective Created Date": "2026-10-12",
-      "Account ID": "d8b68bb6-a1d4-4f6f-be3e-b458ec4e3e46",
-      "Salesforce Opportunity ID": "006PH00000tTNEVYA4",
-      "Objective Created By": "aimi.hatayama@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "d50eb946zf3e7z3edaz9a23z93681a0cd6e1",
       "display_name": null,
       "Objective Name": "(Onboarding) Competitive Benchmarking",
@@ -549,53 +461,9 @@
       "Salesforce Opportunity ID": "006PH00000nEH3hYAG",
       "Objective Created By": "aimi.hatayama@meltwater.com",
       "Objective Description": ""
-    },
-    {
-      "objective_id": "7eeef951zb8f1z3159zb22az4a7b36da9c2c",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Aimi Hatayama",
-      "CSM Owner": "Shoko Enomoto",
-      "Objective Created Date": "2026-10-01",
-      "Account ID": "d8b68bb6-a1d4-4f6f-be3e-b458ec4e3e46",
-      "Salesforce Opportunity ID": "006PH00000tTNEVYA4",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "ac513d2dzf4b1z3b49z9528z5c0e1f7c4d43",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 20,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 20,
-      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Aimi Hatayama",
-      "CSM Owner": "Chihiro Saito",
-      "Objective Created Date": "2026-09-30",
-      "Account ID": "0e976a1c-9d79-46d6-8b0b-ec9468b04e3b",
-      "Salesforce Opportunity ID": "006PH00000qzbRJYAY",
-      "Objective Created By": null,
-      "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-08T11:51:16.489Z",
-  "total": 27,
+  "fetched_at": "2026-12-09T11:51:15.019Z",
+  "total": 21,
   "im_name": "Aimi Hatayama"
 }
