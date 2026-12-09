@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "6792e6cazf97fz360fzb3bbz2924af164c01",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Marco Cheng",
+      "CSM Owner": "Monica Bondoc",
+      "Objective Created Date": "2026-12-08",
+      "Account ID": "6afb3792-e6de-4020-9e9e-3118f1e8b310",
+      "Salesforce Opportunity ID": "006PH00000pqgIkYAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "a363b84dz43e3z339bzadfdz1704d4551376",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -199,7 +221,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-08T11:51:16.489Z",
-  "total": 9,
+  "fetched_at": "2026-12-09T11:51:15.019Z",
+  "total": 10,
   "im_name": "Marco Cheng"
 }
