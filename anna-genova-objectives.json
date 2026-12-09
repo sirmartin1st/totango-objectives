@@ -1,7 +1,29 @@
 {
   "objectives": [
     {
-      "objective_id": "25f61a0ez386bz3d40zafb4z89f29a1ac5e1",
+      "objective_id": "28d7da04z6036z36b2zaf2azce9d48809394",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,,HS20 Media List Updates 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Anna Genova",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-08",
+      "Account ID": "1cf5f4c1-4634-4898-91d1-ee4f7928e989",
+      "Salesforce Opportunity ID": "006PH00000v8lowYAA",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "e613ab04z56aez34b4za033z8ccd4079cfc1",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
       "Objective Status": "1",
@@ -12,6 +34,50 @@
         "number_of_completed_milestones": 0
       },
       "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Anna Genova",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-08",
+      "Account ID": "1cf5f4c1-4634-4898-91d1-ee4f7928e989",
+      "Salesforce Opportunity ID": "006PH00000v8lowYAA",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "f9f01440z4675z3723z9e02zb4dbbccd638a",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Anna Genova",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-08",
+      "Account ID": "1cf5f4c1-4634-4898-91d1-ee4f7928e989",
+      "Salesforce Opportunity ID": "006PH00000v8lowYAA",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "25f61a0ez386bz3d40zafb4z89f29a1ac5e1",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 100,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 1
+      },
+      "Pct Milestones Completed": 100,
       "Milestone Names": "",
       "Onboarding Stage": null,
       "Implementation Manager": "Anna Genova",
@@ -947,7 +1013,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-08T11:51:16.489Z",
-  "total": 43,
+  "fetched_at": "2026-12-09T11:51:15.019Z",
+  "total": 46,
   "im_name": "Anna Genova"
 }
