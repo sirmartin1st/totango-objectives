@@ -57,7 +57,7 @@
       },
       "Pct Milestones Completed": 40,
       "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Internal Alignment",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Mike Rose",
       "CSM Owner": "Mike Mauldin",
       "Objective Created Date": "2026-12-02",
@@ -695,7 +695,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": ",HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Mike Rose",
       "CSM Owner": "Sophie Deziel",
       "Objective Created Date": "2026-10-28",
@@ -717,7 +717,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Mike Rose",
       "CSM Owner": "Sophie Deziel",
       "Objective Created Date": "2026-10-22",
@@ -881,7 +881,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-09T11:51:15.019Z",
+  "fetched_at": "2026-12-10T11:51:15.830Z",
   "total": 40,
   "im_name": "Mike Rose"
 }
