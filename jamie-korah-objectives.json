@@ -29,11 +29,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 77.77778,
+        "percentage_of_completed_milestones": 88.888885,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 7
+        "number_of_completed_milestones": 8
       },
-      "Pct Milestones Completed": 77.77778,
+      "Pct Milestones Completed": 88.888885,
       "Milestone Names": "HS20 Articles Clicked 90D,MI IG Setup New,HS20 Searches Completed 90D,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,,,",
       "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Jamie Korah",
@@ -117,11 +117,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 60,
+        "percentage_of_completed_milestones": 80,
         "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 3
+        "number_of_completed_milestones": 4
       },
-      "Pct Milestones Completed": 60,
+      "Pct Milestones Completed": 80,
       "Milestone Names": "HS20 Articles Clicked 90D,HS20 Searches Completed 90D,HS20 Searches Completed 90D,,HS20 Articles Clicked 90D",
       "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Jamie Korah",
@@ -139,11 +139,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 55.555557,
+        "percentage_of_completed_milestones": 77.77778,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 5
+        "number_of_completed_milestones": 7
       },
-      "Pct Milestones Completed": 55.555557,
+      "Pct Milestones Completed": 77.77778,
       "Milestone Names": ",HS20 Articles Clicked 90D,,,MI IG Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,MI FB Setup New,HS20 Searches Completed 90D",
       "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Jamie Korah",
@@ -195,28 +195,6 @@
       "Objective Created Date": "2026-11-10",
       "Account ID": "5e58ac0b-5fc1-4191-85c5-e7708768aa37",
       "Salesforce Opportunity ID": "006PH00000oqFB3YAM",
-      "Objective Created By": "jamie.korah@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "2ab0098czb93cz374aza179z8abf40870730",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand & Competitor Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 22.222221,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 2
-      },
-      "Pct Milestones Completed": 22.222221,
-      "Milestone Names": "HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI FB Setup New,HS20 Articles Clicked 90D,MI IG Setup New,,",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Jamie Korah",
-      "CSM Owner": "Maria Maceikianec",
-      "Objective Created Date": "2026-11-09",
-      "Account ID": "1e082a40-ad35-4000-ac2c-1b9acf91af4a",
-      "Salesforce Opportunity ID": "006PH00000u7MmjYAE",
       "Objective Created By": "jamie.korah@meltwater.com",
       "Objective Description": ""
     },
@@ -309,28 +287,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "baab0ffcz62eez3a89z9071z8e61e1132b2c",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Jamie Korah",
-      "CSM Owner": "Maria Maceikianec",
-      "Objective Created Date": "2026-10-31",
-      "Account ID": "1e082a40-ad35-4000-ac2c-1b9acf91af4a",
-      "Salesforce Opportunity ID": "006PH00000u7MmjYAE",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "2c79b43fz7e6ez3c9fz9bb9ze77b579ecf20",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -397,7 +353,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-09T11:51:15.019Z",
-  "total": 18,
+  "fetched_at": "2026-12-10T11:51:15.830Z",
+  "total": 16,
   "im_name": "Jamie Korah"
 }
