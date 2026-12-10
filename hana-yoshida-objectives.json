@@ -7,13 +7,13 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 42.857143,
+        "percentage_of_completed_milestones": 57.142857,
         "number_of_linked_milestones": 7,
-        "number_of_completed_milestones": 3
+        "number_of_completed_milestones": 4
       },
-      "Pct Milestones Completed": 42.857143,
+      "Pct Milestones Completed": 57.142857,
       "Milestone Names": "HS20 Klear Influencer Profiles Viewed 90D,Klear eCommerce Connected Nbr,HS20 Klear Campaigns Opened 90D,HS20 Klear Influencer Profiles Viewed 90D,,,HS20 Klear Campaigns Opened 90D",
-      "Onboarding Stage": "Live",
+      "Onboarding Stage": "Internal Alignment",
       "Implementation Manager": "Hana Yoshida",
       "CSM Owner": "Catherine Innocenzi",
       "Objective Created Date": "2026-12-07",
@@ -365,7 +365,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": ",HS20 Media List Updates 90D,2. Campaign Performance Tracking Fully Operational,HS20 Journalist Outreach 90D,1. Campaign & Media Contacts Framework Defined",
-      "Onboarding Stage": "Live",
+      "Onboarding Stage": "Internal Alignment",
       "Implementation Manager": "Hana Yoshida",
       "CSM Owner": "Catherine Innocenzi",
       "Objective Created Date": "2026-08-27",
@@ -387,7 +387,7 @@
       },
       "Pct Milestones Completed": 100,
       "Milestone Names": "MI FB Setup New,MI IG Setup New,,,,b. Integration of Brand Search Analytics into dashboards,a. Brand Search Foundation Defined ,HS20 Articles Clicked 90D,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Live",
+      "Onboarding Stage": "Internal Alignment",
       "Implementation Manager": "Hana Yoshida",
       "CSM Owner": "Catherine Innocenzi",
       "Objective Created Date": "2026-07-31",
@@ -409,7 +409,7 @@
       },
       "Pct Milestones Completed": 100,
       "Milestone Names": ",1. Content Curation Defined,2. Target Audience Assessed & Activated,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Live",
+      "Onboarding Stage": "Internal Alignment",
       "Implementation Manager": "Hana Yoshida",
       "CSM Owner": "Catherine Innocenzi",
       "Objective Created Date": "2026-07-31",
@@ -431,7 +431,7 @@
       },
       "Pct Milestones Completed": 100,
       "Milestone Names": ",1. Executive Dashboard & Alerts Fully Operational,2. Market & Competitive Context Added,3. Executive Insight Narrative Developed,HS20 Searches Completed 90D,",
-      "Onboarding Stage": "Live",
+      "Onboarding Stage": "Internal Alignment",
       "Implementation Manager": "Hana Yoshida",
       "CSM Owner": "Catherine Innocenzi",
       "Objective Created Date": "2026-07-31",
@@ -441,7 +441,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-09T11:51:15.019Z",
+  "fetched_at": "2026-12-10T11:51:15.830Z",
   "total": 20,
   "im_name": "Hana Yoshida"
 }
