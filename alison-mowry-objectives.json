@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "2cd33dfcz98b8z3c24zb131za7e4fe00a35e",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Alison Mowry",
+      "CSM Owner": "Thomas Moore",
+      "Objective Created Date": "2026-12-10",
+      "Account ID": "f81208bb-e6d2-48d8-9bdb-44a16c2f11d7",
+      "Salesforce Opportunity ID": "006PH00000wUF3RYAW",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "80294300zdbcbz3d4bzb07czd2054850e84f",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -529,7 +551,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-10T11:51:15.830Z",
-  "total": 24,
+  "fetched_at": "2026-12-11T11:51:16.891Z",
+  "total": 25,
   "im_name": "Alison Mowry"
 }
