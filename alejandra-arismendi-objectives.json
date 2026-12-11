@@ -29,11 +29,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
+        "percentage_of_completed_milestones": 40,
         "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
+        "number_of_completed_milestones": 2
       },
-      "Pct Milestones Completed": 0,
+      "Pct Milestones Completed": 40,
       "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
       "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Alejandra Arismendi",
@@ -221,7 +221,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-10T11:51:15.830Z",
+  "fetched_at": "2026-12-11T11:51:16.891Z",
   "total": 10,
   "im_name": "Alejandra Arismendi"
 }
