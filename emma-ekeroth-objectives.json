@@ -139,11 +139,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 11.111111,
+        "percentage_of_completed_milestones": 22.222221,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 1
+        "number_of_completed_milestones": 2
       },
-      "Pct Milestones Completed": 11.111111,
+      "Pct Milestones Completed": 22.222221,
       "Milestone Names": "HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D,,HS20 Articles Clicked 90D,,",
       "Onboarding Stage": "Training",
       "Implementation Manager": "Emma Ekeroth",
@@ -183,11 +183,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 44.444443,
+        "percentage_of_completed_milestones": 55.555557,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 4
+        "number_of_completed_milestones": 5
       },
-      "Pct Milestones Completed": 44.444443,
+      "Pct Milestones Completed": 55.555557,
       "Milestone Names": "HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D,,HS20 Articles Clicked 90D,,",
       "Onboarding Stage": "Adoption",
       "Implementation Manager": "Emma Ekeroth",
@@ -327,28 +327,6 @@
       "Objective Created Date": "2026-11-04",
       "Account ID": "6fd223b8-1704-4b5b-ac2c-50cfd2df039a",
       "Salesforce Opportunity ID": "006PH00000tAcNjYAK",
-      "Objective Created By": "emma.ekeroth@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "dd875575z375ez321bz9988z9646a9c70ba5",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 9
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,MI FB Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI IG Setup New,,",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Emma Ekeroth",
-      "CSM Owner": "Lyndsey Wallen",
-      "Objective Created Date": "2026-11-04",
-      "Account ID": "fb191290-7a1b-4e6e-a727-d20d54de3b5a",
-      "Salesforce Opportunity ID": "006PH00000uobqXYAQ",
       "Objective Created By": "emma.ekeroth@meltwater.com",
       "Objective Description": ""
     },
@@ -595,7 +573,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-10T11:51:15.830Z",
-  "total": 27,
+  "fetched_at": "2026-12-11T11:51:16.891Z",
+  "total": 26,
   "im_name": "Emma Ekeroth"
 }
