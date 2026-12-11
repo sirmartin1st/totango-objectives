@@ -1,6 +1,72 @@
 {
   "objectives": [
     {
+      "objective_id": "36fc36fez023ez39fdz9b59z0dae77fcf793",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Abril Mendoza Guillen",
+      "CSM Owner": "Ellen Silva",
+      "Objective Created Date": "2026-12-10",
+      "Account ID": "0d076c12-b925-4ada-9ada-403fb9bb0efd",
+      "Salesforce Opportunity ID": "006PH00000s8bg1YAA",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "5223beeez7db9z3b59zbf17z3dc36548e22e",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Abril Mendoza Guillen",
+      "CSM Owner": "Ellen Silva",
+      "Objective Created Date": "2026-12-10",
+      "Account ID": "0d076c12-b925-4ada-9ada-403fb9bb0efd",
+      "Salesforce Opportunity ID": "006PH00000s8bg1YAA",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "5553fca5z4a46z36bezb470z05c83c82b99c",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Data Connections & Integrations",
+      "Objective Status": "6",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 4,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "MI API Articles Exported 30d,MI API Articles Exported 30d,MI API Exports 30d,MI API Exports 30d",
+      "Onboarding Stage": "Live",
+      "Implementation Manager": "Abril Mendoza Guillen",
+      "CSM Owner": "Carina Zamudio",
+      "Objective Created Date": "2026-12-10",
+      "Account ID": "3991e13b-5c74-4cac-9252-b8f326895f93",
+      "Salesforce Opportunity ID": "006Rf00000ODWfOIAX",
+      "Objective Created By": "abril.mendoza@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "0386c830z95a6z3b29z8ee9ze3507cd2fab0",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -290,22 +356,22 @@
       "objective_id": "40f209cczeff0z3a19z84e7z1efafac12ef9",
       "display_name": null,
       "Objective Name": "(Onboarding) Influencer Marketing",
-      "Objective Status": "1",
+      "Objective Status": "2",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 28.571428,
+        "percentage_of_completed_milestones": 42.857143,
         "number_of_linked_milestones": 7,
-        "number_of_completed_milestones": 2
+        "number_of_completed_milestones": 3
       },
-      "Pct Milestones Completed": 28.571428,
+      "Pct Milestones Completed": 42.857143,
       "Milestone Names": "Klear eCommerce Connected Nbr,HS20 Klear Campaigns Opened 90D,,,HS20 Klear Campaigns Opened 90D,HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Influencer Profiles Viewed 90D",
-      "Onboarding Stage": null,
+      "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Abril Mendoza Guillen",
       "CSM Owner": "Isabella Conti",
       "Objective Created Date": "2026-11-18",
       "Account ID": "6e30b35a-01a5-49c9-8606-be0397ae63b0",
       "Salesforce Opportunity ID": "006PH00000w7QQzYAM",
-      "Objective Created By": null,
+      "Objective Created By": "abril.mendoza@meltwater.com",
       "Objective Description": ""
     },
     {
@@ -353,7 +419,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-10T11:51:15.830Z",
-  "total": 16,
+  "fetched_at": "2026-12-11T11:51:16.891Z",
+  "total": 19,
   "im_name": "Abril Mendoza Guillen"
 }
