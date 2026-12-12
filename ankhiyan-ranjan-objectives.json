@@ -67,6 +67,28 @@
       "Objective Description": ""
     },
     {
+      "objective_id": "7ed2eebbz6fb1z37f5z91adz89d9010d5695",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Influencer Marketing",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 7,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Influencer Profiles Viewed 90D,Klear eCommerce Connected Nbr,HS20 Klear Campaigns Opened 90D,,,HS20 Klear Campaigns Opened 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Ankhiyan Ranjan",
+      "CSM Owner": "Miki Hamakawa",
+      "Objective Created Date": "2026-11-16",
+      "Account ID": "bd1dc625-f0be-4d9d-93d3-782bab0a00c3",
+      "Salesforce Opportunity ID": "006PH00000tTb69YAC",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "c1a4f605z684fz3ad5z81e3z08ca49625cfd",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -573,6 +595,28 @@
       "Objective Description": ""
     },
     {
+      "objective_id": "17177656z978dz30eezab95z2487ce318d4d",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 100,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 1
+      },
+      "Pct Milestones Completed": 100,
+      "Milestone Names": "",
+      "Onboarding Stage": "Training",
+      "Implementation Manager": "Ankhiyan Ranjan",
+      "CSM Owner": "Miki Hamakawa",
+      "Objective Created Date": "2026-10-01",
+      "Account ID": "6fb3f92d-81d7-4959-8444-006befe39cc1",
+      "Salesforce Opportunity ID": "006PH00000oN5GmYAK",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "92abdd31z8b69z34e3zbb38z020dd5e7808f",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -613,6 +657,28 @@
       "Objective Created Date": "2026-10-01",
       "Account ID": "963d78ac-18ed-4737-ae6e-19b01230a41d",
       "Salesforce Opportunity ID": "006PH00000iMLqrYAG",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "02266b9bzf7efz31c8zab3bz84bc1ebbd564",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Influencer Marketing",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 28.571428,
+        "number_of_linked_milestones": 7,
+        "number_of_completed_milestones": 2
+      },
+      "Pct Milestones Completed": 28.571428,
+      "Milestone Names": "HS20 Klear Campaigns Opened 90D,,,Klear eCommerce Connected Nbr,HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Campaigns Opened 90D",
+      "Onboarding Stage": "Training",
+      "Implementation Manager": "Ankhiyan Ranjan",
+      "CSM Owner": "Miki Hamakawa",
+      "Objective Created Date": "2026-09-30",
+      "Account ID": "6fb3f92d-81d7-4959-8444-006befe39cc1",
+      "Salesforce Opportunity ID": "006PH00000oN5GmYAK",
       "Objective Created By": null,
       "Objective Description": ""
     },
@@ -680,6 +746,28 @@
       "Account ID": "a1100f7c-c4f1-4686-8444-7a5b0b6edb59",
       "Salesforce Opportunity ID": "006PH00000p7v2cYAA",
       "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "2caf02f7z1dc4z33d3zaf55zee7bce1dc267",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 44.444443,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 4
+      },
+      "Pct Milestones Completed": 44.444443,
+      "Milestone Names": "HS20 Articles Clicked 90D,MI IG Setup New,HS20 Articles Clicked 90D,,,,MI FB Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D",
+      "Onboarding Stage": "Training",
+      "Implementation Manager": "Ankhiyan Ranjan",
+      "CSM Owner": "Miki Hamakawa",
+      "Objective Created Date": "2026-09-28",
+      "Account ID": "6fb3f92d-81d7-4959-8444-006befe39cc1",
+      "Salesforce Opportunity ID": "006PH00000oN5GmYAK",
+      "Objective Created By": "erica.xing@meltwater.com",
       "Objective Description": ""
     },
     {
@@ -793,7 +881,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-11T11:51:16.891Z",
-  "total": 36,
+  "fetched_at": "2026-12-12T11:51:14.962Z",
+  "total": 40,
   "im_name": "Ankhiyan Ranjan"
 }
