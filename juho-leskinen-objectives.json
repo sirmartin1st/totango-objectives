@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "9afef70dz4decz356az83b0z55ffe915344f",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Juho Leskinen",
+      "CSM Owner": "Nathalie Litvine",
+      "Objective Created Date": "2026-12-11",
+      "Account ID": "f390e5c3-2ccf-4050-9f5f-8c1faf8e58da",
+      "Salesforce Opportunity ID": "006PH00000xC2wvYAC",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "a2a1e643z5827z386bza9b6z817a6f37c8fc",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Juho Leskinen",
+      "CSM Owner": "Nathalie Litvine",
+      "Objective Created Date": "2026-12-11",
+      "Account ID": "f390e5c3-2ccf-4050-9f5f-8c1faf8e58da",
+      "Salesforce Opportunity ID": "006PH00000xC2wvYAC",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "d240a8f2zd53ez34a2za830zfdecf79820e8",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -397,7 +441,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-11T11:51:16.891Z",
-  "total": 18,
+  "fetched_at": "2026-12-12T11:51:14.962Z",
+  "total": 20,
   "im_name": "Juho Leskinen"
 }
