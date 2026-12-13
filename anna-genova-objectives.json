@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "698172b3zba6fz3c2czb5c7z7c4cf0866198",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Anna Genova",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-12",
+      "Account ID": "4bebd410-94a4-4f8f-8585-81af72e92657",
+      "Salesforce Opportunity ID": "006PH00000rTXJpYAO",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "8ed82feaz5854z338eza14ezc5b68d0e23c8",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Anna Genova",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-12",
+      "Account ID": "4bebd410-94a4-4f8f-8585-81af72e92657",
+      "Salesforce Opportunity ID": "006PH00000rTXJpYAO",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "28d7da04z6036z36b2zaf2azce9d48809394",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -881,7 +925,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-12T11:51:14.962Z",
-  "total": 40,
+  "fetched_at": "2026-12-13T11:51:14.849Z",
+  "total": 42,
   "im_name": "Anna Genova"
 }
