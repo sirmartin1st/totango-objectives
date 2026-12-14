@@ -101,7 +101,7 @@
       },
       "Pct Milestones Completed": 40,
       "Milestone Names": ",HS20 Articles Clicked 90D,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Aimi Hatayama",
       "CSM Owner": "Shizuku Takayama",
       "Objective Created Date": "2026-12-02",
@@ -123,7 +123,7 @@
       },
       "Pct Milestones Completed": 44.444443,
       "Milestone Names": ",MI IG Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,,",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Aimi Hatayama",
       "CSM Owner": "Shizuku Takayama",
       "Objective Created Date": "2026-12-02",
@@ -211,7 +211,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Klear Campaigns Opened 90D,HS20 Klear Influencer Profiles Viewed 90D,Klear eCommerce Connected Nbr,HS20 Klear Campaigns Opened 90D,HS20 Klear Influencer Profiles Viewed 90D,,",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Aimi Hatayama",
       "CSM Owner": "Shizuku Takayama",
       "Objective Created Date": "2026-12-01",
@@ -375,7 +375,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-13T11:51:14.849Z",
+  "fetched_at": "2026-12-14T11:51:14.350Z",
   "total": 17,
   "im_name": "Aimi Hatayama"
 }
