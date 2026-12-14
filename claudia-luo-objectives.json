@@ -1,0 +1,29 @@
+{
+  "objectives": [
+    {
+      "objective_id": "72dfb5e5z47bdz317cz9863ze9f57f2b79b3",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Data Connections & Integrations",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 75,
+        "number_of_linked_milestones": 4,
+        "number_of_completed_milestones": 3
+      },
+      "Pct Milestones Completed": 75,
+      "Milestone Names": "MI API Exports 30d,MI API Articles Exported 30d,MI API Exports 30d,MI API Articles Exported 30d",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Claudia Luo",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-13",
+      "Account ID": "63e54e9f-ae6d-4d1d-9ada-17a1f2efd7f4",
+      "Salesforce Opportunity ID": "006PH00000wm8Y9YAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    }
+  ],
+  "fetched_at": "2026-12-14T11:51:14.350Z",
+  "total": 1,
+  "im_name": "Claudia Luo"
+}
