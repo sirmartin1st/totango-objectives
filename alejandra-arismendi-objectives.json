@@ -177,28 +177,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "c9411e29z1120z3aebz9d65z8483baf8fd48",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Alejandra Arismendi",
-      "CSM Owner": "B?n?dicte Bucharles",
-      "Objective Created Date": "2026-10-22",
-      "Account ID": "15f10a8d-da56-4646-8b8b-cd7036f0aecf",
-      "Salesforce Opportunity ID": "006PH00000r6fbRYAQ",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "55cbf566zfbfaz3ad3z8544zd1244432364a",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -221,7 +199,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-13T11:51:14.849Z",
-  "total": 10,
+  "fetched_at": "2026-12-14T11:51:14.350Z",
+  "total": 9,
   "im_name": "Alejandra Arismendi"
 }
