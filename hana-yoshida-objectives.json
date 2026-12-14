@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "86790941z6a34z3007zac33z10a5d48a5235",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Market & Industry Research",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",,MI IG Setup New,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Hana Yoshida",
+      "CSM Owner": "Shoko Enomoto",
+      "Objective Created Date": "2026-12-14",
+      "Account ID": "801e7f43-89a7-4ccc-8bcb-1989b05f4f73",
+      "Salesforce Opportunity ID": "006PH00000v5KGbYAM",
+      "Objective Created By": "hana.yoshida@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "4fadbc48zf057z3d6ez810aze712cf44c240",
       "display_name": null,
       "Objective Name": "(Onboarding) Influencer Marketing",
@@ -441,7 +463,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-13T11:51:14.849Z",
-  "total": 20,
+  "fetched_at": "2026-12-14T11:51:14.350Z",
+  "total": 21,
   "im_name": "Hana Yoshida"
 }
