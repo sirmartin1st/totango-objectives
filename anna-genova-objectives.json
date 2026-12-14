@@ -255,7 +255,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Anna Genova",
       "CSM Owner": "Ryan Dotter",
       "Objective Created Date": "2026-12-01",
@@ -277,7 +277,7 @@
       },
       "Pct Milestones Completed": 100,
       "Milestone Names": "",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Anna Genova",
       "CSM Owner": "Ryan Dotter",
       "Objective Created Date": "2026-12-01",
@@ -925,7 +925,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-13T11:51:14.849Z",
+  "fetched_at": "2026-12-14T11:51:14.350Z",
   "total": 42,
   "im_name": "Anna Genova"
 }
