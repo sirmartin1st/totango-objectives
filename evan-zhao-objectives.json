@@ -243,50 +243,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "2fbe2b8cz9e0fz3f70z938cz623cc8eeb8ae",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 40,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 2
-      },
-      "Pct Milestones Completed": 40,
-      "Milestone Names": "HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Evan Zhao",
-      "CSM Owner": "Monica Bondoc",
-      "Objective Created Date": "2026-09-30",
-      "Account ID": "a8a42e98-dd1c-4535-b6b6-19201fbfea3f",
-      "Salesforce Opportunity ID": "006PH00000r2RK9YAM",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "8ead98c3z4fd4z384aza74bzab2b27b43ee2",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 33.333332,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 33.333332,
-      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Evan Zhao",
-      "CSM Owner": "Monica Bondoc",
-      "Objective Created Date": "2026-09-30",
-      "Account ID": "a8a42e98-dd1c-4535-b6b6-19201fbfea3f",
-      "Salesforce Opportunity ID": "006PH00000r2RK9YAM",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "142830cczec36z3486zba15z4a860de3eff4",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -309,7 +265,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-13T11:51:14.849Z",
-  "total": 14,
+  "fetched_at": "2026-12-14T11:51:14.350Z",
+  "total": 12,
   "im_name": "Evan Zhao"
 }
