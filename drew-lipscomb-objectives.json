@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "3832afa3z4af5z3bb5z88aez31fed7f8b5b6",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Drew Lipscomb",
+      "CSM Owner": "Walker Prince",
+      "Objective Created Date": "2026-12-13",
+      "Account ID": "f5c8fb8b-2cdf-4151-9b1b-facc6c82224c",
+      "Salesforce Opportunity ID": "006PH00000wNupiYAC",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "8e3b52faz9ec1z3744zb6e4z48765ddf0a7d",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Drew Lipscomb",
+      "CSM Owner": "Thomas Moore",
+      "Objective Created Date": "2026-12-13",
+      "Account ID": "291bf744-6bcc-4bfb-bfbf-8034a5adff86",
+      "Salesforce Opportunity ID": "006PH00000wswOzYAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "3b5f4b6azbf64z340czba02z0032dfed3528",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -13,7 +57,7 @@
       },
       "Pct Milestones Completed": 40,
       "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Drew Lipscomb",
       "CSM Owner": "Walker Prince",
       "Objective Created Date": "2026-12-09",
@@ -35,7 +79,7 @@
       },
       "Pct Milestones Completed": 42.857143,
       "Milestone Names": ",Total Num Workshop Registrations ALL TIME,MI Created Dashboards,MI Created Searches,MI Daily Digest Sent,users in community,Nbr of MI users Active 30d",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Drew Lipscomb",
       "CSM Owner": "Walker Prince",
       "Objective Created Date": "2026-12-08",
@@ -145,7 +189,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": ",HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Drew Lipscomb",
       "CSM Owner": "Nathan Roshelli",
       "Objective Created Date": "2026-12-01",
@@ -189,7 +233,7 @@
       },
       "Pct Milestones Completed": 71.42857,
       "Milestone Names": "MI Created Searches,Total Num Workshop Registrations ALL TIME,MI Daily Digest Sent,users in community,MI Created Dashboards,Nbr of MI users Active 30d,",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Drew Lipscomb",
       "CSM Owner": "Nathan Roshelli",
       "Objective Created Date": "2026-12-01",
@@ -211,7 +255,7 @@
       },
       "Pct Milestones Completed": 71.42857,
       "Milestone Names": ",MI Created Searches,Total Num Workshop Registrations ALL TIME,MI Created Dashboards,MI Daily Digest Sent,Nbr of MI users Active 30d,users in community",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Drew Lipscomb",
       "CSM Owner": "Ashley Rocchio",
       "Objective Created Date": "2026-11-24",
@@ -419,7 +463,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-13T11:51:14.849Z",
-  "total": 19,
+  "fetched_at": "2026-12-14T11:51:14.350Z",
+  "total": 21,
   "im_name": "Drew Lipscomb"
 }
