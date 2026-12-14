@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "d726026bz2ba1z346dzb23az16537da136f7",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Taneil Mindham",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-13",
+      "Account ID": "51d6d0d6-4ffe-43b3-9d9d-9e2b8675f522",
+      "Salesforce Opportunity ID": "006PH00000wH073YAC",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "00277e75z1037z374az9e29zd3322c0d2fda",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -617,7 +639,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-13T11:51:14.849Z",
-  "total": 28,
+  "fetched_at": "2026-12-14T11:51:14.350Z",
+  "total": 29,
   "im_name": "Taneil Mindham"
 }
