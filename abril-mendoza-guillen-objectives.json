@@ -365,7 +365,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Abril Mendoza Guillen",
       "CSM Owner": "Antonia Spencer",
       "Objective Created Date": "2026-11-24",
@@ -441,7 +441,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-13T11:51:14.849Z",
+  "fetched_at": "2026-12-14T11:51:14.350Z",
   "total": 20,
   "im_name": "Abril Mendoza Guillen"
 }
