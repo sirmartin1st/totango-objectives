@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "ef081adaz17c5z3acbza8b9z5c914594f28e",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Abril Mendoza Guillen",
+      "CSM Owner": "Anne-Claire Penvern",
+      "Objective Created Date": "2026-12-14",
+      "Account ID": "14675432-a89d-4262-b838-f0ca4a1bc1c0",
+      "Salesforce Opportunity ID": "006PH00000oW2OUYA0",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "00bcdedez75f4z32eez82bdzf6f2d650b9a7",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -211,7 +233,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Abril Mendoza Guillen",
       "CSM Owner": "Eric Gomes",
       "Objective Created Date": "2026-12-01",
@@ -233,7 +255,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Abril Mendoza Guillen",
       "CSM Owner": "Eric Gomes",
       "Objective Created Date": "2026-12-01",
@@ -441,7 +463,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-14T11:51:14.350Z",
-  "total": 20,
+  "fetched_at": "2026-12-15T11:51:14.748Z",
+  "total": 21,
   "im_name": "Abril Mendoza Guillen"
 }
