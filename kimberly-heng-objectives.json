@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "2b9db984zee2az3906za177z0e0012e2c662",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Executive Reporting & Dashboards",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 4,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Searches Completed 90D,,HS20 Searches Completed 90D,",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Kimberly Heng",
+      "CSM Owner": "Yee Jian Ng",
+      "Objective Created Date": "2026-12-14",
+      "Account ID": "f1591f3c-bf16-4a6a-8585-0589d6a25b52",
+      "Salesforce Opportunity ID": "006PH00000pe9qPYAQ",
+      "Objective Created By": "kimberly.heng@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "2c175330zeb34z359czb67cz7909d78a8917",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",,HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI IG Setup New,MI FB Setup New,HS20 Articles Clicked 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Kimberly Heng",
+      "CSM Owner": "Yee Jian Ng",
+      "Objective Created Date": "2026-12-14",
+      "Account ID": "f1591f3c-bf16-4a6a-8585-0589d6a25b52",
+      "Salesforce Opportunity ID": "006PH00000pe9qPYAQ",
+      "Objective Created By": "kimberly.heng@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "6686fac1zfc73z349ez9c0dzc6f5a4d0188d",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -221,7 +265,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-14T11:51:14.350Z",
-  "total": 10,
+  "fetched_at": "2026-12-15T11:51:14.748Z",
+  "total": 12,
   "im_name": "Kimberly Heng"
 }
