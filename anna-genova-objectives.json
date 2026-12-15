@@ -485,28 +485,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "d9e16ac1zfdf4z3ac1za438z16c7017ca39a",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Anna Genova",
-      "CSM Owner": "Bobby Choppa",
-      "Objective Created Date": "2026-10-31",
-      "Account ID": "1307adcf-0f4f-48e8-94d4-71608726c0f7",
-      "Salesforce Opportunity ID": "006PH00000tS9zxYAC",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "34ecbac9zaf93z32efzbce8zf88c6648510e",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -925,7 +903,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-14T11:51:14.350Z",
-  "total": 42,
+  "fetched_at": "2026-12-15T11:51:14.748Z",
+  "total": 41,
   "im_name": "Anna Genova"
 }
