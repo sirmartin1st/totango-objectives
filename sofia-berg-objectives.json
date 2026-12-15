@@ -233,7 +233,7 @@
       },
       "Pct Milestones Completed": 88.888885,
       "Milestone Names": "HS20 Articles Clicked 90D,HS20 Searches Completed 90D,,,,HS20 Articles Clicked 90D,MI IG Setup New,HS20 Searches Completed 90D,MI FB Setup New",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Sofia ?berg",
       "CSM Owner": "Jakob Holst",
       "Objective Created Date": "2026-12-04",
@@ -255,7 +255,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Sofia ?berg",
       "CSM Owner": "Jakob Holst",
       "Objective Created Date": "2026-12-04",
@@ -337,11 +337,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 40,
+        "percentage_of_completed_milestones": 60,
         "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 2
+        "number_of_completed_milestones": 3
       },
-      "Pct Milestones Completed": 40,
+      "Pct Milestones Completed": 60,
       "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
       "Onboarding Stage": "Setup",
       "Implementation Manager": "Sofia ?berg",
@@ -551,7 +551,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-14T11:51:14.350Z",
+  "fetched_at": "2026-12-15T11:51:14.748Z",
   "total": 25,
   "im_name": "Sofia ?berg"
 }
