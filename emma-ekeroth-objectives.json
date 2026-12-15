@@ -1,6 +1,160 @@
 {
   "objectives": [
     {
+      "objective_id": "1fd408a0z4a2ez37d8za3aeza819a87be6a4",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,,HS20 Media List Updates 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Emma Ekeroth",
+      "CSM Owner": "Antonia Spencer",
+      "Objective Created Date": "2026-12-14",
+      "Account ID": "93c03bfa-b894-41a1-b232-9dcee2aeff80",
+      "Salesforce Opportunity ID": "006PH00000u71OwYAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "2e5c539bz4682z3b68z99c4z142bdfca5b84",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Emma Ekeroth",
+      "CSM Owner": "Will Swift",
+      "Objective Created Date": "2026-12-14",
+      "Account ID": "64beb37f-dcf0-4d3d-b7b7-44de8b79e6e4",
+      "Salesforce Opportunity ID": "006PH00000sR3QvYAK",
+      "Objective Created By": "emma.ekeroth@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "708e5620z6534z32ebzabd3zd3390b2d1e69",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Emma Ekeroth",
+      "CSM Owner": "Bryan Bartolome",
+      "Objective Created Date": "2026-12-14",
+      "Account ID": "ee63de47-07f6-4999-aded-1f99e2946e6c",
+      "Salesforce Opportunity ID": "006PH00000qZU6wYAG",
+      "Objective Created By": "emma.ekeroth@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "8469b5c4z1400z3037z9d98z26ee0a6f45ff",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Emma Ekeroth",
+      "CSM Owner": "Will Swift",
+      "Objective Created Date": "2026-12-14",
+      "Account ID": "51eef86c-8089-4b4b-a1a1-0cb4f94b5af5",
+      "Salesforce Opportunity ID": "006PH00000wYYAkYAO",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "97866973z15c7z39eazacc8zb2379a814c00",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Articles Clicked 90D,,,HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI IG Setup New,MI FB Setup New",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Emma Ekeroth",
+      "CSM Owner": "Bryan Bartolome",
+      "Objective Created Date": "2026-12-14",
+      "Account ID": "ee63de47-07f6-4999-aded-1f99e2946e6c",
+      "Salesforce Opportunity ID": "006PH00000qZU6wYAG",
+      "Objective Created By": "emma.ekeroth@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "b50b0caez9803z32d0z8e7azc58c801f67ef",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Articles Clicked 90D,MI IG Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI FB Setup New,,,HS20 Articles Clicked 90D,",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Emma Ekeroth",
+      "CSM Owner": "Will Swift",
+      "Objective Created Date": "2026-12-14",
+      "Account ID": "d44c1039-0ccb-4b6b-8747-6329e5b80d48",
+      "Salesforce Opportunity ID": "006PH00000wvfTFYAY",
+      "Objective Created By": "emma.ekeroth@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "f9062cc9z3bd2z3895zae44zff5a68d9f521",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,,,MI FB Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI IG Setup New",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Emma Ekeroth",
+      "CSM Owner": "Will Swift",
+      "Objective Created Date": "2026-12-14",
+      "Account ID": "64beb37f-dcf0-4d3d-b7b7-44de8b79e6e4",
+      "Salesforce Opportunity ID": "006PH00000sR3QvYAK",
+      "Objective Created By": "emma.ekeroth@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "83d8caccz2e29z3b30za767z1d58e05888d9",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -89,28 +243,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "1221a8b7z9dcfz3a54za8eaz32e189a5273e",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 66.666664,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 6
-      },
-      "Pct Milestones Completed": 66.666664,
-      "Milestone Names": "MI IG Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,,,",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Emma Ekeroth",
-      "CSM Owner": "Nikita Sharma",
-      "Objective Created Date": "2026-11-30",
-      "Account ID": "8874f9c6-ad9b-48e8-bdfd-000bed12b7db",
-      "Salesforce Opportunity ID": "006PH00000vjrAbYAI",
-      "Objective Created By": "emma.ekeroth@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "d135f7d1zc7b5z3ce4z95d3z63ae1c41e725",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -167,7 +299,7 @@
       },
       "Pct Milestones Completed": 22.222221,
       "Milestone Names": "HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D,,HS20 Articles Clicked 90D,,",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Emma Ekeroth",
       "CSM Owner": "Sophie Deziel",
       "Objective Created Date": "2026-11-25",
@@ -519,7 +651,7 @@
       },
       "Pct Milestones Completed": 66.666664,
       "Milestone Names": "MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,,HS20 Articles Clicked 90D,,",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Emma Ekeroth",
       "CSM Owner": "Mike Mauldin",
       "Objective Created Date": "2026-10-26",
@@ -595,7 +727,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-14T11:51:14.350Z",
-  "total": 27,
+  "fetched_at": "2026-12-15T11:51:14.748Z",
+  "total": 33,
   "im_name": "Emma Ekeroth"
 }
