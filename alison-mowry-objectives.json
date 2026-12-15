@@ -35,7 +35,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": ",,HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Campaigns Opened 90D,Klear eCommerce Connected Nbr,HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Campaigns Opened 90D",
-      "Onboarding Stage": "Internal Alignment",
+      "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Alison Mowry",
       "CSM Owner": "Lauren Damp",
       "Objective Created Date": "2026-12-12",
@@ -57,7 +57,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,,HS20 Media List Updates 90D,HS20 Media List Updates 90D",
-      "Onboarding Stage": "Internal Alignment",
+      "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Alison Mowry",
       "CSM Owner": "Lauren Damp",
       "Objective Created Date": "2026-12-12",
@@ -255,7 +255,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Adoption",
+      "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Alison Mowry",
       "CSM Owner": "Natascha Woodard",
       "Objective Created Date": "2026-12-01",
@@ -349,28 +349,6 @@
       "Objective Created Date": "2026-11-19",
       "Account ID": "a0b1b074-317b-49f9-9a9a-f814c559cf27",
       "Salesforce Opportunity ID": "006PH00000smUvxYAE",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "3056e6dbz3739z39a6z87ffzbc9f4c9f9486",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Influencer Marketing",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 42.857143,
-        "number_of_linked_milestones": 7,
-        "number_of_completed_milestones": 3
-      },
-      "Pct Milestones Completed": 42.857143,
-      "Milestone Names": "HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Influencer Profiles Viewed 90D,Klear eCommerce Connected Nbr,HS20 Klear Campaigns Opened 90D,,,HS20 Klear Campaigns Opened 90D",
-      "Onboarding Stage": "Adoption",
-      "Implementation Manager": "Alison Mowry",
-      "CSM Owner": "Anne-Claire Penvern",
-      "Objective Created Date": "2026-11-17",
-      "Account ID": "107ffa60-3776-48f8-8989-f4efb0b7af45",
-      "Salesforce Opportunity ID": "006PH00000ugcF7YAI",
       "Objective Created By": null,
       "Objective Description": ""
     },
@@ -617,7 +595,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-14T11:51:14.350Z",
-  "total": 28,
+  "fetched_at": "2026-12-15T11:51:14.748Z",
+  "total": 27,
   "im_name": "Alison Mowry"
 }
