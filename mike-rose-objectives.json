@@ -57,7 +57,7 @@
       },
       "Pct Milestones Completed": 40,
       "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Mike Rose",
       "CSM Owner": "Mike Mauldin",
       "Objective Created Date": "2026-12-02",
@@ -123,7 +123,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Mike Rose",
       "CSM Owner": "Bryan Bartolome",
       "Objective Created Date": "2026-12-01",
@@ -218,72 +218,6 @@
       "Account ID": "dfd03a1e-b7ef-4d8d-b939-f26b219d521a",
       "Salesforce Opportunity ID": "006PH00000l83bxYAA",
       "Objective Created By": "mike.rose@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "b102c4c5z1ddcz355bz864fz8168748f7f8f",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 88.888885,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 8
-      },
-      "Pct Milestones Completed": 88.888885,
-      "Milestone Names": "HS20 Articles Clicked 90D,,,,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI FB Setup New,MI IG Setup New",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Mike Rose",
-      "CSM Owner": "Sharlene Wenner",
-      "Objective Created Date": "2026-11-17",
-      "Account ID": "9fc75653-f14f-40b0-8aca-ff279d10436a",
-      "Salesforce Opportunity ID": "006PH00000uWfFtYAK",
-      "Objective Created By": "mike.rose@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "17e23595z5eb5z3e03z8a6ez33a8ee4e5159",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Mike Rose",
-      "CSM Owner": "Sharlene Wenner",
-      "Objective Created Date": "2026-11-12",
-      "Account ID": "9fc75653-f14f-40b0-8aca-ff279d10436a",
-      "Salesforce Opportunity ID": "006PH00000uWfFtYAK",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "22a66061z4003z3a1eza11fz590eeed1097f",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Mike Rose",
-      "CSM Owner": "Sharlene Wenner",
-      "Objective Created Date": "2026-11-12",
-      "Account ID": "9fc75653-f14f-40b0-8aca-ff279d10436a",
-      "Salesforce Opportunity ID": "006PH00000uWfFtYAK",
-      "Objective Created By": null,
       "Objective Description": ""
     },
     {
@@ -397,50 +331,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "89b29b4bzf05cz3e44z8691za57fa7114744",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Mike Rose",
-      "CSM Owner": "Sophie Deziel",
-      "Objective Created Date": "2026-11-03",
-      "Account ID": "54d41b43-69fd-4c1c-be3e-db231466673a",
-      "Salesforce Opportunity ID": "006PH00000tHzVeYAK",
-      "Objective Created By": "mike.rose@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "e568888dz7a7fz3202zb8d6z873eeb1105ea",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 77.77778,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 7
-      },
-      "Pct Milestones Completed": 77.77778,
-      "Milestone Names": "HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI FB Setup New,HS20 Articles Clicked 90D,MI IG Setup New,,",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Mike Rose",
-      "CSM Owner": "Sophie Deziel",
-      "Objective Created Date": "2026-11-03",
-      "Account ID": "54d41b43-69fd-4c1c-be3e-db231466673a",
-      "Salesforce Opportunity ID": "006PH00000tHzVeYAK",
-      "Objective Created By": "mike.rose@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "0c37b23bzedabz315eza510z33a07fffea2a",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -507,28 +397,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "784cd729za5fcz362ezbecez035578570aca",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Mike Rose",
-      "CSM Owner": "Sophie Deziel",
-      "Objective Created Date": "2026-11-02",
-      "Account ID": "54d41b43-69fd-4c1c-be3e-db231466673a",
-      "Salesforce Opportunity ID": "006PH00000tHzVeYAK",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "a71be527z1218z311ez9776zd336fd061681",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -547,50 +415,6 @@
       "Objective Created Date": "2026-11-02",
       "Account ID": "adeae3bf-ff50-4909-bafa-e270076ae31a",
       "Salesforce Opportunity ID": "006PH00000rSyIrYAK",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "e6b4e1e4z0930z3a65z8b38zeb09f0ca9abd",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 20,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 20,
-      "Milestone Names": "HS20 Journalist Outreach 90D,,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Mike Rose",
-      "CSM Owner": "Sophie Deziel",
-      "Objective Created Date": "2026-11-01",
-      "Account ID": "54d41b43-69fd-4c1c-be3e-db231466673a",
-      "Salesforce Opportunity ID": "006PH00000tHzVeYAK",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "fa8c7717z3d65z3e02z96abz31e31fc881b1",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 3
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Mike Rose",
-      "CSM Owner": "Sophie Deziel",
-      "Objective Created Date": "2026-11-01",
-      "Account ID": "54d41b43-69fd-4c1c-be3e-db231466673a",
-      "Salesforce Opportunity ID": "006PH00000tHzVeYAK",
       "Objective Created By": null,
       "Objective Description": ""
     },
@@ -661,50 +485,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "2bddab1azb08ez3ee1z9e01z03086537e48a",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": ",HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Mike Rose",
-      "CSM Owner": "Sophie Deziel",
-      "Objective Created Date": "2026-10-28",
-      "Account ID": "d29378b2-bb3c-4ddd-a525-7d69edf3eb66",
-      "Salesforce Opportunity ID": "006PH00000u8X6bYAE",
-      "Objective Created By": "mike.rose@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "dbd473b9z5d9az3c4az864czdad5b0b87224",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Mike Rose",
-      "CSM Owner": "Sophie Deziel",
-      "Objective Created Date": "2026-10-22",
-      "Account ID": "d29378b2-bb3c-4ddd-a525-7d69edf3eb66",
-      "Salesforce Opportunity ID": "006PH00000u8X6bYAE",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "ade466f5z3a80z35b5z9b50zbd0850aba309",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -749,7 +529,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-14T11:51:14.350Z",
-  "total": 34,
+  "fetched_at": "2026-12-15T11:51:14.748Z",
+  "total": 24,
   "im_name": "Mike Rose"
 }
