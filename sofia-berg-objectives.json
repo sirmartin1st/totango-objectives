@@ -1,39 +1,17 @@
 {
   "objectives": [
     {
-      "objective_id": "5bc8a5c9z3000z3002z95ccz112590da1a84",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": ",MI FB Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI IG Setup New,,,HS20 Searches Completed 90D,HS20 Articles Clicked 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Sofia ?berg",
-      "CSM Owner": "Evelina Delsing",
-      "Objective Created Date": "2026-12-08",
-      "Account ID": "1be6317f-7c02-4aea-baba-94df25718848",
-      "Salesforce Opportunity ID": "006PH00000vfIrNYAU",
-      "Objective Created By": "sofia.aberg@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "7538b2a0zf10az3699z84e6z770ac5482831",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
+        "percentage_of_completed_milestones": 11.111111,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 0
+        "number_of_completed_milestones": 1
       },
-      "Pct Milestones Completed": 0,
+      "Pct Milestones Completed": 11.111111,
       "Milestone Names": ",,,HS20 Articles Clicked 90D,MI IG Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI FB Setup New,HS20 Searches Completed 90D",
       "Onboarding Stage": "Setup",
       "Implementation Manager": "Sofia ?berg",
@@ -79,35 +57,13 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "",
-      "Onboarding Stage": "On Hold",
+      "Onboarding Stage": "Setup",
       "Implementation Manager": "Sofia ?berg",
       "CSM Owner": "Isabella Grassick",
       "Objective Created Date": "2026-12-08",
       "Account ID": "acdd2373-3c50-46f6-aaea-fe6b1ee8dc04",
       "Salesforce Opportunity ID": "006PH00000r02ZbYAI",
       "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "d7dcf4d8z5dd2z3eb7za5cdzffd9afe3ded6",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Influencer Marketing",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 7,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Klear Campaigns Opened 90D,Klear eCommerce Connected Nbr,HS20 Klear Campaigns Opened 90D,,HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Influencer Profiles Viewed 90D,",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Sofia ?berg",
-      "CSM Owner": "Evelina Delsing",
-      "Objective Created Date": "2026-12-08",
-      "Account ID": "1be6317f-7c02-4aea-baba-94df25718848",
-      "Salesforce Opportunity ID": "006PH00000vfIrNYAU",
-      "Objective Created By": "sofia.aberg@meltwater.com",
       "Objective Description": ""
     },
     {
@@ -123,7 +79,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "On Hold",
+      "Onboarding Stage": "Setup",
       "Implementation Manager": "Sofia ?berg",
       "CSM Owner": "Isabella Grassick",
       "Objective Created Date": "2026-12-08",
@@ -145,7 +101,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "",
-      "Onboarding Stage": "On Hold",
+      "Onboarding Stage": "Setup",
       "Implementation Manager": "Sofia ?berg",
       "CSM Owner": "Katherin Duque",
       "Objective Created Date": "2026-12-07",
@@ -167,7 +123,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "On Hold",
+      "Onboarding Stage": "Setup",
       "Implementation Manager": "Sofia ?berg",
       "CSM Owner": "Katherin Duque",
       "Objective Created Date": "2026-12-06",
@@ -189,7 +145,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
-      "Onboarding Stage": "On Hold",
+      "Onboarding Stage": "Setup",
       "Implementation Manager": "Sofia ?berg",
       "CSM Owner": "Katherin Duque",
       "Objective Created Date": "2026-12-06",
@@ -211,7 +167,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Influencer Profiles Viewed 90D,,HS20 Klear Campaigns Opened 90D,,HS20 Klear Campaigns Opened 90D,Klear eCommerce Connected Nbr",
-      "Onboarding Stage": "On Hold",
+      "Onboarding Stage": "Setup",
       "Implementation Manager": "Sofia ?berg",
       "CSM Owner": "Katherin Duque",
       "Objective Created Date": "2026-12-06",
@@ -551,7 +507,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-15T11:51:14.748Z",
-  "total": 25,
+  "fetched_at": "2026-12-16T11:51:14.755Z",
+  "total": 23,
   "im_name": "Sofia ?berg"
 }
