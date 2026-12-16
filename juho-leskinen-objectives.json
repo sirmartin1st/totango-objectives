@@ -1,50 +1,6 @@
 {
   "objectives": [
     {
-      "objective_id": "9afef70dz4decz356az83b0z55ffe915344f",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": null,
-      "Implementation Manager": "Juho Leskinen",
-      "CSM Owner": "Nathalie Litvine",
-      "Objective Created Date": "2026-12-11",
-      "Account ID": "f390e5c3-2ccf-4050-9f5f-8c1faf8e58da",
-      "Salesforce Opportunity ID": "006PH00000xC2wvYAC",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "a2a1e643z5827z386bza9b6z817a6f37c8fc",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": null,
-      "Implementation Manager": "Juho Leskinen",
-      "CSM Owner": "Nathalie Litvine",
-      "Objective Created Date": "2026-12-11",
-      "Account ID": "f390e5c3-2ccf-4050-9f5f-8c1faf8e58da",
-      "Salesforce Opportunity ID": "006PH00000xC2wvYAC",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "d240a8f2zd53ez34a2za830zfdecf79820e8",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -64,28 +20,6 @@
       "Account ID": "0bf713ca-5a6d-46d6-a525-0996ea636de2",
       "Salesforce Opportunity ID": "006Rf00000XmLWzIAN",
       "Objective Created By": "juho.leskinen@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "3daa11bezbd6bz3479z8868z23365f8cf2d6",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Data Connections & Integrations",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 75,
-        "number_of_linked_milestones": 4,
-        "number_of_completed_milestones": 3
-      },
-      "Pct Milestones Completed": 75,
-      "Milestone Names": "MI API Articles Exported 30d,MI API Exports 30d,MI API Exports 30d,MI API Articles Exported 30d",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Juho Leskinen",
-      "CSM Owner": "Tirza Lammers",
-      "Objective Created Date": "2026-11-19",
-      "Account ID": "3add0e83-5d14-4666-9b9b-3ba5f036fbd8",
-      "Salesforce Opportunity ID": "006PH00000uHShBYAW",
-      "Objective Created By": null,
       "Objective Description": ""
     },
     {
@@ -243,28 +177,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "3331c333z1c99z33b1z845ez08ec919ff874",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Data Connections & Integrations",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 4,
-        "number_of_completed_milestones": 4
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "MI API Articles Exported 30d,MI API Articles Exported 30d,MI API Exports 30d,MI API Exports 30d",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Juho Leskinen",
-      "CSM Owner": "Malin Jiremark",
-      "Objective Created Date": "2026-10-19",
-      "Account ID": "6820f8aa-efa4-4a0a-8646-ebfb6887beb6",
-      "Salesforce Opportunity ID": "006PH00000jgtuEYAQ",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "8c31787bz891bz31a3z89b4z513d2bdd2507",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -284,28 +196,6 @@
       "Account ID": "963f6819-5b40-4fff-8e8e-a96761844e2e",
       "Salesforce Opportunity ID": "006PH00000nApwHYAS",
       "Objective Created By": "juho.leskinen@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "16cebbe4zd91cz3589z8e70za5de16b02994",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Juho Leskinen",
-      "CSM Owner": "Jesse Kiuru",
-      "Objective Created Date": "2026-10-01",
-      "Account ID": "e6a2f5a8-7d21-4d7d-8a0a-ec90ae871f73",
-      "Salesforce Opportunity ID": "006Rf00000X35ubIAB",
-      "Objective Created By": null,
       "Objective Description": ""
     },
     {
@@ -351,97 +241,9 @@
       "Salesforce Opportunity ID": "006PH00000nApwHYAS",
       "Objective Created By": null,
       "Objective Description": ""
-    },
-    {
-      "objective_id": "4adf746bz80d0z3bedzb47cz3c9711022947",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 3
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Juho Leskinen",
-      "CSM Owner": "Jesse Kiuru",
-      "Objective Created Date": "2026-09-30",
-      "Account ID": "e6a2f5a8-7d21-4d7d-8a0a-ec90ae871f73",
-      "Salesforce Opportunity ID": "006Rf00000X35ubIAB",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "5c1baab5zdabez370bz8956z4ea08effbbb3",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 9
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": ",MI IG Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,,",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Juho Leskinen",
-      "CSM Owner": "Malin Jiremark",
-      "Objective Created Date": "2026-08-30",
-      "Account ID": "6820f8aa-efa4-4a0a-8646-ebfb6887beb6",
-      "Salesforce Opportunity ID": "006PH00000jgtuEYAQ",
-      "Objective Created By": "juho.leskinen@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "d0ee13fez0eaaz3731z87b0z8648740b6456",
-      "display_name": null,
-      "Objective Name": "(FIP) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 50,
-        "number_of_linked_milestones": 4,
-        "number_of_completed_milestones": 2
-      },
-      "Pct Milestones Completed": 50,
-      "Milestone Names": "HS20 Newsletters Articles Read 90D,2. Target Audience Assessed & Activated,1. Content Curation Defined,",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Juho Leskinen",
-      "CSM Owner": "Malin Jiremark",
-      "Objective Created Date": "2026-08-27",
-      "Account ID": "6820f8aa-efa4-4a0a-8646-ebfb6887beb6",
-      "Salesforce Opportunity ID": "006PH00000jgtuEYAQ",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "da8f8414z6fc3z3b4az8666ze7d3c640e5ac",
-      "display_name": null,
-      "Objective Name": "(FIP) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": ",HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,2. Campaign Performance Tracking Fully Operational,1. Campaign & Media Contacts Framework Defined",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Juho Leskinen",
-      "CSM Owner": "Malin Jiremark",
-      "Objective Created Date": "2026-08-27",
-      "Account ID": "6820f8aa-efa4-4a0a-8646-ebfb6887beb6",
-      "Salesforce Opportunity ID": "006PH00000jgtuEYAQ",
-      "Objective Created By": null,
-      "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-15T11:51:14.748Z",
-  "total": 20,
+  "fetched_at": "2026-12-16T11:51:14.755Z",
+  "total": 11,
   "im_name": "Juho Leskinen"
 }
