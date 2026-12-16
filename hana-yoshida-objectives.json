@@ -1,6 +1,72 @@
 {
   "objectives": [
     {
+      "objective_id": "51868cc9zd730z3e4cz9582zd75af632ac94",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Hana Yoshida",
+      "CSM Owner": "Rachel Dam",
+      "Objective Created Date": "2026-12-15",
+      "Account ID": "72d755cc-c3e8-49d9-ae6e-a0077fc95e5e",
+      "Salesforce Opportunity ID": "006PH00000vMCw9YAG",
+      "Objective Created By": "hana.yoshida@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "845d89a7z7e11z37bez8ab5za4d0317aecc7",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,,HS20 Media List Updates 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Hana Yoshida",
+      "CSM Owner": "Rachel Dam",
+      "Objective Created Date": "2026-12-15",
+      "Account ID": "72d755cc-c3e8-49d9-ae6e-a0077fc95e5e",
+      "Salesforce Opportunity ID": "006PH00000vMCw9YAG",
+      "Objective Created By": "hana.yoshida@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "f7ef36b9z3c44z3724z9a96zcd15b6ee865e",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 11.111111,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 1
+      },
+      "Pct Milestones Completed": 11.111111,
+      "Milestone Names": "MI FB Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI IG Setup New,,,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Hana Yoshida",
+      "CSM Owner": "Rachel Dam",
+      "Objective Created Date": "2026-12-15",
+      "Account ID": "72d755cc-c3e8-49d9-ae6e-a0077fc95e5e",
+      "Salesforce Opportunity ID": "006PH00000vMCw9YAG",
+      "Objective Created By": "hana.yoshida@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "86790941z6a34z3007zac33z10a5d48a5235",
       "display_name": null,
       "Objective Name": "(Onboarding) Market & Industry Research",
@@ -29,11 +95,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 57.142857,
+        "percentage_of_completed_milestones": 71.42857,
         "number_of_linked_milestones": 7,
-        "number_of_completed_milestones": 4
+        "number_of_completed_milestones": 5
       },
-      "Pct Milestones Completed": 57.142857,
+      "Pct Milestones Completed": 71.42857,
       "Milestone Names": "HS20 Klear Influencer Profiles Viewed 90D,Klear eCommerce Connected Nbr,HS20 Klear Campaigns Opened 90D,HS20 Klear Influencer Profiles Viewed 90D,,,HS20 Klear Campaigns Opened 90D",
       "Onboarding Stage": "Internal Alignment",
       "Implementation Manager": "Hana Yoshida",
@@ -85,50 +151,6 @@
       "Objective Created Date": "2026-12-03",
       "Account ID": "8e18cfbf-caaa-46b6-81c1-ee2c06c00fae",
       "Salesforce Opportunity ID": "0065f00000IrlbpAAB",
-      "Objective Created By": "hana.yoshida@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "76c4aacbzb37fz3b6bzaeecz0abc2eaeb55c",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 55.555557,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 5
-      },
-      "Pct Milestones Completed": 55.555557,
-      "Milestone Names": ",HS20 Articles Clicked 90D,,,MI IG Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,MI FB Setup New,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Hana Yoshida",
-      "CSM Owner": "Abbey Thompson",
-      "Objective Created Date": "2026-11-23",
-      "Account ID": "f0f1d11f-cc56-45d5-bebe-83be93eacb96",
-      "Salesforce Opportunity ID": "006PH00000m80YfYAI",
-      "Objective Created By": "hana.yoshida@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "d616eabfzc037z3fb7z9ff4z144c162b03ca",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Market & Industry Research",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 55.555557,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 5
-      },
-      "Pct Milestones Completed": 55.555557,
-      "Milestone Names": "HS20 Searches Completed 90D,,HS20 Articles Clicked 90D,,,MI IG Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,MI FB Setup New",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Hana Yoshida",
-      "CSM Owner": "Abbey Thompson",
-      "Objective Created Date": "2026-11-23",
-      "Account ID": "f0f1d11f-cc56-45d5-bebe-83be93eacb96",
-      "Salesforce Opportunity ID": "006PH00000m80YfYAI",
       "Objective Created By": "hana.yoshida@meltwater.com",
       "Objective Description": ""
     },
@@ -195,138 +217,6 @@
       "Objective Created Date": "2026-11-16",
       "Account ID": "694b59e2-a55d-4090-a9e9-2eb31f7c192f",
       "Salesforce Opportunity ID": "006PH00000tTSkPYAW",
-      "Objective Created By": "hana.yoshida@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "6302346cze74fz3445z8101z9c019b15705a",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Market & Industry Research",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 77.77778,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 7
-      },
-      "Pct Milestones Completed": 77.77778,
-      "Milestone Names": "HS20 Searches Completed 90D,MI FB Setup New,MI IG Setup New,HS20 Articles Clicked 90D,,,,HS20 Articles Clicked 90D,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Hana Yoshida",
-      "CSM Owner": "Keanna Chang",
-      "Objective Created Date": "2026-11-12",
-      "Account ID": "a739bca8-500e-4ebe-a121-6a1ba52f734f",
-      "Salesforce Opportunity ID": "006PH00000tguFpYAI",
-      "Objective Created By": "hana.yoshida@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "6a68c96bz0f75z30fcz88eaz041260d473ef",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 77.77778,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 7
-      },
-      "Pct Milestones Completed": 77.77778,
-      "Milestone Names": ",,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI FB Setup New,MI IG Setup New,HS20 Articles Clicked 90D,",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Hana Yoshida",
-      "CSM Owner": "Keanna Chang",
-      "Objective Created Date": "2026-11-12",
-      "Account ID": "a739bca8-500e-4ebe-a121-6a1ba52f734f",
-      "Salesforce Opportunity ID": "006PH00000tguFpYAI",
-      "Objective Created By": "hana.yoshida@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "fa867a6az8311z3e32za032z7f9197bc3eca",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Competitive Benchmarking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 77.77778,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 7
-      },
-      "Pct Milestones Completed": 77.77778,
-      "Milestone Names": "HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI FB Setup New,MI IG Setup New,Mira Studio Usage,HS20 Articles Clicked 90D,,,HS20 Articles Clicked 90D",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Hana Yoshida",
-      "CSM Owner": "Keanna Chang",
-      "Objective Created Date": "2026-11-12",
-      "Account ID": "a739bca8-500e-4ebe-a121-6a1ba52f734f",
-      "Salesforce Opportunity ID": "006PH00000tguFpYAI",
-      "Objective Created By": "hana.yoshida@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "602ffc48zc176z3fe9z9e45z3d54d6f7cd3c",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Journalist Outreach 90D,,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Hana Yoshida",
-      "CSM Owner": "Haruka Matsuzaki",
-      "Objective Created Date": "2026-11-10",
-      "Account ID": "a882cc78-2f17-4a5a-8686-8b1a7e531b49",
-      "Salesforce Opportunity ID": "006PH00000u9MsIYAU",
-      "Objective Created By": "hana.yoshida@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "6d9e5ff1z4515z3035zae72z0e97f32faa16",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 66.666664,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 6
-      },
-      "Pct Milestones Completed": 66.666664,
-      "Milestone Names": "HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI IG Setup New,MI FB Setup New,HS20 Articles Clicked 90D,,,HS20 Articles Clicked 90D,",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Hana Yoshida",
-      "CSM Owner": "Haruka Matsuzaki",
-      "Objective Created Date": "2026-11-10",
-      "Account ID": "a882cc78-2f17-4a5a-8686-8b1a7e531b49",
-      "Salesforce Opportunity ID": "006PH00000u9MsIYAU",
-      "Objective Created By": "hana.yoshida@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "8896b659z2271z3406z9d03z07bd1170f200",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 3
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Hana Yoshida",
-      "CSM Owner": "Haruka Matsuzaki",
-      "Objective Created Date": "2026-11-10",
-      "Account ID": "a882cc78-2f17-4a5a-8686-8b1a7e531b49",
-      "Salesforce Opportunity ID": "006PH00000u9MsIYAU",
       "Objective Created By": "hana.yoshida@meltwater.com",
       "Objective Description": ""
     },
@@ -463,7 +353,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-15T11:51:14.748Z",
-  "total": 21,
+  "fetched_at": "2026-12-16T11:51:14.755Z",
+  "total": 16,
   "im_name": "Hana Yoshida"
 }
