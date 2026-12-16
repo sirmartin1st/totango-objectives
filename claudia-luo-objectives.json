@@ -15,7 +15,7 @@
       "Milestone Names": "MI API Exports 30d,MI API Articles Exported 30d,MI API Exports 30d,MI API Articles Exported 30d",
       "Onboarding Stage": null,
       "Implementation Manager": "Claudia Luo",
-      "CSM Owner": null,
+      "CSM Owner": "Erica Xing",
       "Objective Created Date": "2026-12-13",
       "Account ID": "63e54e9f-ae6d-4d1d-9ada-17a1f2efd7f4",
       "Salesforce Opportunity ID": "006PH00000wm8Y9YAI",
@@ -23,7 +23,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-15T11:51:14.748Z",
+  "fetched_at": "2026-12-16T11:51:14.755Z",
   "total": 1,
   "im_name": "Claudia Luo"
 }
