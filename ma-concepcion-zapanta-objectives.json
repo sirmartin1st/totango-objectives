@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "fcff2227z91efz30cezb542z9eb19d32ea48",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Ma Concepcion Zapanta",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-15",
+      "Account ID": "f48ad039-7777-4868-ba7a-41aed4dc3b44",
+      "Salesforce Opportunity ID": "006PH00000x5HPdYAM",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "bb002cd3z74adz34a0za61dz5edb2fca111e",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -95,11 +117,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
+        "percentage_of_completed_milestones": 20,
         "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
+        "number_of_completed_milestones": 1
       },
-      "Pct Milestones Completed": 0,
+      "Pct Milestones Completed": 20,
       "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D",
       "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Ma Concepcion Zapanta",
@@ -133,7 +155,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-15T11:51:14.748Z",
-  "total": 6,
+  "fetched_at": "2026-12-16T11:51:14.755Z",
+  "total": 7,
   "im_name": "Ma Concepcion Zapanta"
 }
