@@ -1,6 +1,116 @@
 {
   "objectives": [
     {
+      "objective_id": "3c50c77fz7f6cz3ad8zaff9z72541932e377",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 20,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 1
+      },
+      "Pct Milestones Completed": 20,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Marco Cheng",
+      "CSM Owner": "Lisa Igarashi Vanderhoof",
+      "Objective Created Date": "2026-12-15",
+      "Account ID": "67468f30-1215-4878-8d8d-709d25e7a204",
+      "Salesforce Opportunity ID": "006PH00000veCrFYAU",
+      "Objective Created By": "marco.cheng@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "52abde27zc100z37ddzacdaz2a22661c88d1",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Competitive Benchmarking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Articles Clicked 90D,MI FB Setup New,HS20 Searches Completed 90D,Mira Studio Usage,MI IG Setup New,,,HS20 Searches Completed 90D,HS20 Articles Clicked 90D",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Marco Cheng",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-15",
+      "Account ID": "31746f3b-e375-4797-a121-0776b835afaa",
+      "Salesforce Opportunity ID": "006PH00000uMafhYAC",
+      "Objective Created By": "marco.cheng@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "813c3c14zc283z37ebz89a6z5b97fe134cd5",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",,MI IG Setup New,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Marco Cheng",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-15",
+      "Account ID": "31746f3b-e375-4797-a121-0776b835afaa",
+      "Salesforce Opportunity ID": "006PH00000uMafhYAC",
+      "Objective Created By": "marco.cheng@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "931bb381z53e9z3ea3zbe3azbd05d210ddf3",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Marco Cheng",
+      "CSM Owner": "Lisa Igarashi Vanderhoof",
+      "Objective Created Date": "2026-12-15",
+      "Account ID": "67468f30-1215-4878-8d8d-709d25e7a204",
+      "Salesforce Opportunity ID": "006PH00000veCrFYAU",
+      "Objective Created By": "marco.cheng@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "ff7e1758zff40z35f8z9ef6z2c616e51e0b6",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 88.888885,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 8
+      },
+      "Pct Milestones Completed": 88.888885,
+      "Milestone Names": "HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI IG Setup New,MI FB Setup New,,,HS20 Articles Clicked 90D,,HS20 Articles Clicked 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Marco Cheng",
+      "CSM Owner": "Lisa Igarashi Vanderhoof",
+      "Objective Created Date": "2026-12-15",
+      "Account ID": "67468f30-1215-4878-8d8d-709d25e7a204",
+      "Salesforce Opportunity ID": "006PH00000veCrFYAU",
+      "Objective Created By": "marco.cheng@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "6792e6cazf97fz360fzb3bbz2924af164c01",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -85,28 +195,6 @@
       "Objective Created Date": "2026-11-29",
       "Account ID": "6afb3792-e6de-4020-9e9e-3118f1e8b310",
       "Salesforce Opportunity ID": "006PH00000pqgIkYAI",
-      "Objective Created By": "marco.cheng@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "8d75ef8ez0886z3fb3z85d4z72c21785d611",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 66.666664,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 6
-      },
-      "Pct Milestones Completed": 66.666664,
-      "Milestone Names": "HS20 Articles Clicked 90D,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI FB Setup New,MI IG Setup New,HS20 Articles Clicked 90D,,,",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Marco Cheng",
-      "CSM Owner": "Haruka Matsuzaki",
-      "Objective Created Date": "2026-11-18",
-      "Account ID": "9c6086a4-1b2e-4e7e-8343-7374f3562a0a",
-      "Salesforce Opportunity ID": "006PH00000tJ8WuYAK",
       "Objective Created By": "marco.cheng@meltwater.com",
       "Objective Description": ""
     },
@@ -221,7 +309,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-15T11:51:14.748Z",
-  "total": 10,
+  "fetched_at": "2026-12-16T11:51:14.755Z",
+  "total": 14,
   "im_name": "Marco Cheng"
 }
