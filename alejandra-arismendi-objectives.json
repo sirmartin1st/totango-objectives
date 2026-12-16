@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "b4053a7dzd658z37e7zb8b8zd95c5c6a8745",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 44.444443,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 4
+      },
+      "Pct Milestones Completed": 44.444443,
+      "Milestone Names": "HS20 Articles Clicked 90D,,,HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI IG Setup New,MI FB Setup New",
+      "Onboarding Stage": "Training",
+      "Implementation Manager": "Alejandra Arismendi",
+      "CSM Owner": "Patricia Moreno",
+      "Objective Created Date": "2026-12-15",
+      "Account ID": "f0930128-e386-4121-9494-a21774fa74e7",
+      "Salesforce Opportunity ID": "006PH00000vARkVYAW",
+      "Objective Created By": "alejandra.arismendi@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "fd85501eza670z3e88za48bza4a634b3ffb2",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -79,7 +101,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Alejandra Arismendi",
       "CSM Owner": "Linh Ha",
       "Objective Created Date": "2026-11-25",
@@ -199,7 +221,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-15T11:51:14.748Z",
-  "total": 9,
+  "fetched_at": "2026-12-16T11:51:14.755Z",
+  "total": 10,
   "im_name": "Alejandra Arismendi"
 }
