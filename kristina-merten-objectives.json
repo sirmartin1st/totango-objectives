@@ -1,0 +1,29 @@
+{
+  "objectives": [
+    {
+      "objective_id": "5451f46dz17f3z3b34z9d58z904a35c9d6c6",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,,HS20 Media List Updates 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Kristina Merten",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-15",
+      "Account ID": "bb177851-1e50-40b0-9919-6820cacbd10b",
+      "Salesforce Opportunity ID": "006PH00000wdW6fYAE",
+      "Objective Created By": null,
+      "Objective Description": ""
+    }
+  ],
+  "fetched_at": "2026-12-16T11:51:14.755Z",
+  "total": 1,
+  "im_name": "Kristina Merten"
+}
