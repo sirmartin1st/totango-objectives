@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "484e60a9z1133z36f4za8ecz34bcde5a6a94",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Data Connections & Integrations",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 75,
+        "number_of_linked_milestones": 4,
+        "number_of_completed_milestones": 3
+      },
+      "Pct Milestones Completed": 75,
+      "Milestone Names": "MI API Articles Exported 30d,MI API Exports 30d,MI API Exports 30d,MI API Articles Exported 30d",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Brendan Leung",
+      "CSM Owner": "Sibylle BARON",
+      "Objective Created Date": "2026-12-15",
+      "Account ID": "b3f8cbb5-9545-4d6d-8646-b22896a868a8",
+      "Salesforce Opportunity ID": "006PH00000jyAp1YAE",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "e91368abz4fc8z3b59z9f9azf9c71783d05b",
+      "display_name": null,
+      "Objective Name": "Digital SMB Customer Onboarding",
+      "Objective Status": "2",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 100,
+        "number_of_linked_milestones": 7,
+        "number_of_completed_milestones": 7
+      },
+      "Pct Milestones Completed": 100,
+      "Milestone Names": ",Total Num Workshop Registrations ALL TIME,MI Created Searches,users in community,Nbr of MI users Active 30d,MI Daily Digest Sent,MI Created Dashboards",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Brendan Leung",
+      "CSM Owner": "Thomas Moore",
+      "Objective Created Date": "2026-12-15",
+      "Account ID": "9b4b853a-7704-4898-a464-8da9718b00b7",
+      "Salesforce Opportunity ID": "006Rf00000FVr4FIAT",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "becb2dbczb4c7z3ef9za23ezf8a8d5beb1cf",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -123,7 +167,7 @@
       },
       "Pct Milestones Completed": 55.555557,
       "Milestone Names": "HS20 Articles Clicked 90D,,,,HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Brendan Leung",
       "CSM Owner": "Camila Henriquez",
       "Objective Created Date": "2026-12-01",
@@ -139,11 +183,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
+        "percentage_of_completed_milestones": 40,
         "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
+        "number_of_completed_milestones": 2
       },
-      "Pct Milestones Completed": 0,
+      "Pct Milestones Completed": 40,
       "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
       "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Brendan Leung",
@@ -167,7 +211,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Brendan Leung",
       "CSM Owner": "Camila Henriquez",
       "Objective Created Date": "2026-12-01",
@@ -227,13 +271,13 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 66.666664,
+        "percentage_of_completed_milestones": 100,
         "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 2
+        "number_of_completed_milestones": 3
       },
-      "Pct Milestones Completed": 66.666664,
+      "Pct Milestones Completed": 100,
       "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Client Kickoff",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Brendan Leung",
       "CSM Owner": "Kendra Igoe",
       "Objective Created Date": "2026-11-18",
@@ -255,7 +299,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,",
-      "Onboarding Stage": "Client Kickoff",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Brendan Leung",
       "CSM Owner": "Kendra Igoe",
       "Objective Created Date": "2026-11-18",
@@ -507,7 +551,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-15T11:51:14.748Z",
-  "total": 23,
+  "fetched_at": "2026-12-16T11:51:14.755Z",
+  "total": 25,
   "im_name": "Brendan Leung"
 }
