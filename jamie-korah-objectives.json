@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "1d0ed14czd405z35cbz91d0ze73b8ffc3235",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 100,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 1
+      },
+      "Pct Milestones Completed": 100,
+      "Milestone Names": "",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Jamie Korah",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-16",
+      "Account ID": "44341c77-68c0-42d2-b5b5-f36ab047cb13",
+      "Salesforce Opportunity ID": "006PH00000po3ADYAY",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "572168ddz3d4bz30c6zaabez915ea5431aec",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -353,7 +375,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-16T11:51:14.755Z",
-  "total": 16,
+  "fetched_at": "2026-12-17T11:51:15.788Z",
+  "total": 17,
   "im_name": "Jamie Korah"
 }
