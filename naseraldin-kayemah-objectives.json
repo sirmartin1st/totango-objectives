@@ -103,7 +103,7 @@
       "Milestone Names": "MI FB Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D,,HS20 Articles Clicked 90D,,,MI IG Setup New,HS20 Articles Clicked 90D",
       "Onboarding Stage": "Setup",
       "Implementation Manager": "Naseraldin Kayemah",
-      "CSM Owner": null,
+      "CSM Owner": "Marina Shafik",
       "Objective Created Date": "2026-12-01",
       "Account ID": "eea1fee5-fcb0-47a7-8a4a-eab0c0a7d823",
       "Salesforce Opportunity ID": "006PH00000qXJ2kYAG",
@@ -125,7 +125,7 @@
       "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
       "Onboarding Stage": "Setup",
       "Implementation Manager": "Naseraldin Kayemah",
-      "CSM Owner": null,
+      "CSM Owner": "Marina Shafik",
       "Objective Created Date": "2026-12-01",
       "Account ID": "eea1fee5-fcb0-47a7-8a4a-eab0c0a7d823",
       "Salesforce Opportunity ID": "006PH00000qXJ2kYAG",
@@ -441,7 +441,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-16T11:51:14.755Z",
+  "fetched_at": "2026-12-17T11:51:15.788Z",
   "total": 20,
   "im_name": "Naseraldin Kayemah"
 }
