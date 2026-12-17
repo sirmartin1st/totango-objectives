@@ -265,50 +265,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "0705858azda99z3ebazbe15zd6c2d98cd389",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 3
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Sofia ?berg",
-      "CSM Owner": "Maria Maceikianec",
-      "Objective Created Date": "2026-11-17",
-      "Account ID": "38589ee6-2591-4b7b-9e9e-06094f2438d3",
-      "Salesforce Opportunity ID": "006PH00000v5mCrYAI",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "9579be6cz7424z38f3z8f31z3b0ba4b0256a",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 60,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 3
-      },
-      "Pct Milestones Completed": 60,
-      "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Sofia ?berg",
-      "CSM Owner": "Maria Maceikianec",
-      "Objective Created Date": "2026-11-17",
-      "Account ID": "38589ee6-2591-4b7b-9e9e-06094f2438d3",
-      "Salesforce Opportunity ID": "006PH00000v5mCrYAI",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "c15a00d0z29a0z3647z8e1bz60815e3e38f8",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -461,53 +417,9 @@
       "Salesforce Opportunity ID": "006PH00000tlNfpYAE",
       "Objective Created By": "sofia.aberg@meltwater.com",
       "Objective Description": ""
-    },
-    {
-      "objective_id": "57b75a28zae32z3cf7z8623z923054545a76",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Sofia ?berg",
-      "CSM Owner": "Gina Kempen",
-      "Objective Created Date": "2026-10-05",
-      "Account ID": "d4717ca2-f6fa-4d8d-ad6d-82fa6ccef27f",
-      "Salesforce Opportunity ID": "006PH00000rYyzJYAS",
-      "Objective Created By": "sofia.aberg@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "899e3329z2f1bz362az8fdfz927ede9309ed",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 66.666664,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 6
-      },
-      "Pct Milestones Completed": 66.666664,
-      "Milestone Names": ",,,MI FB Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,HS20 Articles Clicked 90D,MI IG Setup New",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Sofia ?berg",
-      "CSM Owner": "Gina Kempen",
-      "Objective Created Date": "2026-10-05",
-      "Account ID": "d4717ca2-f6fa-4d8d-ad6d-82fa6ccef27f",
-      "Salesforce Opportunity ID": "006PH00000rYyzJYAS",
-      "Objective Created By": "sofia.aberg@meltwater.com",
-      "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-16T11:51:14.755Z",
-  "total": 23,
+  "fetched_at": "2026-12-17T11:51:15.788Z",
+  "total": 19,
   "im_name": "Sofia ?berg"
 }
