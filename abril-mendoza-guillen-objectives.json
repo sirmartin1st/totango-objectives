@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "3481d0fbz4318z3f67z8bedz19e0c19d2d77",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Abril Mendoza Guillen",
+      "CSM Owner": "Gene Lim",
+      "Objective Created Date": "2026-12-17",
+      "Account ID": "e0509dc7-e6d3-4dfd-9212-407455692f01",
+      "Salesforce Opportunity ID": "006PH00000sGTuzYAG",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "b72c959cz5978z3e9bz9433zcb9835b285ff",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Abril Mendoza Guillen",
+      "CSM Owner": "Gene Lim",
+      "Objective Created Date": "2026-12-17",
+      "Account ID": "e0509dc7-e6d3-4dfd-9212-407455692f01",
+      "Salesforce Opportunity ID": "006PH00000sGTuzYAG",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "ef081adaz17c5z3acbza8b9z5c914594f28e",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -403,11 +447,11 @@
       "Objective Status": "2",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 42.857143,
+        "percentage_of_completed_milestones": 57.142857,
         "number_of_linked_milestones": 7,
-        "number_of_completed_milestones": 3
+        "number_of_completed_milestones": 4
       },
-      "Pct Milestones Completed": 42.857143,
+      "Pct Milestones Completed": 57.142857,
       "Milestone Names": "Klear eCommerce Connected Nbr,HS20 Klear Campaigns Opened 90D,,,HS20 Klear Campaigns Opened 90D,HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Influencer Profiles Viewed 90D",
       "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Abril Mendoza Guillen",
@@ -441,7 +485,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-17T11:51:15.788Z",
-  "total": 20,
+  "fetched_at": "2026-12-18T11:51:14.444Z",
+  "total": 22,
   "im_name": "Abril Mendoza Guillen"
 }
