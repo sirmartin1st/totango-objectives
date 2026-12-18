@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "83991fe3zd238z342ezbd0az374c66607e60",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Shen Haig",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-17",
+      "Account ID": "fbf1c7d5-199b-4ede-a8e8-abcfb175f8f6",
+      "Salesforce Opportunity ID": "006PH00000vJAVtYAO",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "0147e5b9z2875z3cd3z8cfeze7472414c5b9",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -199,7 +221,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-17T11:51:15.788Z",
-  "total": 9,
+  "fetched_at": "2026-12-18T11:51:14.444Z",
+  "total": 10,
   "im_name": "Shen Haig"
 }
