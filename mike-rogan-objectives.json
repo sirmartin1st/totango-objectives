@@ -1,6 +1,72 @@
 {
   "objectives": [
     {
+      "objective_id": "4255c37fz58aaz3d8bzba13z5a467697ff79",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Mike Rogan",
+      "CSM Owner": "Anne Laure Fulidis",
+      "Objective Created Date": "2026-12-17",
+      "Account ID": "651b96a0-bf10-4757-9ada-a1adf34ec26a",
+      "Salesforce Opportunity ID": "006Rf00000UTSE9IAP",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "a12eccc9z1c81z374dzb29czef19a71d1ba3",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Influencer Marketing",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 7,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Klear Campaigns Opened 90D,,HS20 Klear Campaigns Opened 90D,Klear eCommerce Connected Nbr,HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Influencer Profiles Viewed 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Mike Rogan",
+      "CSM Owner": "Anne Laure Fulidis",
+      "Objective Created Date": "2026-12-17",
+      "Account ID": "651b96a0-bf10-4757-9ada-a1adf34ec26a",
+      "Salesforce Opportunity ID": "006Rf00000UTSE9IAP",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "e6aec770z83ecz3fffz8251z8a441012e326",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Mike Rogan",
+      "CSM Owner": "Anne Laure Fulidis",
+      "Objective Created Date": "2026-12-17",
+      "Account ID": "651b96a0-bf10-4757-9ada-a1adf34ec26a",
+      "Salesforce Opportunity ID": "006Rf00000UTSE9IAP",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "4a86252czbf46z3e4az92a5ze220ee8e12d8",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -243,7 +309,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-17T11:51:15.788Z",
-  "total": 11,
+  "fetched_at": "2026-12-18T11:51:14.444Z",
+  "total": 14,
   "im_name": "Mike Rogan"
 }
