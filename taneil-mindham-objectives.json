@@ -1,7 +1,7 @@
 {
   "objectives": [
     {
-      "objective_id": "7f2e6817zb419z3568z9c89z38e920be5f70",
+      "objective_id": "1f4fe2d1zd615z3f41za2cbz986ef93b7902",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
       "Objective Status": "1",
@@ -12,18 +12,18 @@
         "number_of_completed_milestones": 2
       },
       "Pct Milestones Completed": 40,
-      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": null,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,,HS20 Media List Updates 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": "Setup",
       "Implementation Manager": "Taneil Mindham",
       "CSM Owner": null,
-      "Objective Created Date": "2026-12-14",
+      "Objective Created Date": "2026-12-17",
       "Account ID": "701997e4-2d25-4141-97d7-362edea16625",
       "Salesforce Opportunity ID": "006PH00000vUO05YAG",
       "Objective Created By": null,
       "Objective Description": ""
     },
     {
-      "objective_id": "d726026bz2ba1z346dzb23az16537da136f7",
+      "objective_id": "806a9d56z92fbz3327z90d4zd8fa2063bb88",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
       "Objective Status": "1",
@@ -34,13 +34,57 @@
         "number_of_completed_milestones": 0
       },
       "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,",
-      "Onboarding Stage": "On Hold",
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Internal Alignment",
       "Implementation Manager": "Taneil Mindham",
       "CSM Owner": "Alina Ng",
-      "Objective Created Date": "2026-12-13",
+      "Objective Created Date": "2026-12-17",
       "Account ID": "51d6d0d6-4ffe-43b3-9d9d-9e2b8675f522",
       "Salesforce Opportunity ID": "006PH00000wH073YAC",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "b1dc4a9az735ez3be9zb980zf926d3a5ef7d",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Articles Clicked 90D,,,,MI FB Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI IG Setup New,HS20 Searches Completed 90D",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Taneil Mindham",
+      "CSM Owner": "Eva Brynjarsdottir",
+      "Objective Created Date": "2026-12-17",
+      "Account ID": "c27fd22d-50a7-4aba-8404-d9737eb2a062",
+      "Salesforce Opportunity ID": "006PH00000tyzfGYAQ",
+      "Objective Created By": "taneil.mindham@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "eccd130cz5e38z3a7ez9f7bzcc0b42073dcc",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Taneil Mindham",
+      "CSM Owner": "Eva Brynjarsdottir",
+      "Objective Created Date": "2026-12-17",
+      "Account ID": "c27fd22d-50a7-4aba-8404-d9737eb2a062",
+      "Salesforce Opportunity ID": "006PH00000tyzfGYAQ",
       "Objective Created By": null,
       "Objective Description": ""
     },
@@ -51,11 +95,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 66.666664,
+        "percentage_of_completed_milestones": 77.77778,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 6
+        "number_of_completed_milestones": 7
       },
-      "Pct Milestones Completed": 66.666664,
+      "Pct Milestones Completed": 77.77778,
       "Milestone Names": "HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D,,HS20 Articles Clicked 90D,,",
       "Onboarding Stage": "Setup",
       "Implementation Manager": "Taneil Mindham",
@@ -73,11 +117,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 66.666664,
+        "percentage_of_completed_milestones": 77.77778,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 6
+        "number_of_completed_milestones": 7
       },
-      "Pct Milestones Completed": 66.666664,
+      "Pct Milestones Completed": 77.77778,
       "Milestone Names": "HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D,,HS20 Articles Clicked 90D,,",
       "Onboarding Stage": "Setup",
       "Implementation Manager": "Taneil Mindham",
@@ -155,28 +199,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "20689613z4987z36dfz9a62za79eafb7944c",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Internal Alignment",
-      "Implementation Manager": "Taneil Mindham",
-      "CSM Owner": "Eva Brynjarsdottir",
-      "Objective Created Date": "2026-12-04",
-      "Account ID": "c27fd22d-50a7-4aba-8404-d9737eb2a062",
-      "Salesforce Opportunity ID": "006PH00000tyzfGYAQ",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "77d085b3zad82z3370zba61zca8c082df8c7",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -195,28 +217,6 @@
       "Objective Created Date": "2026-12-04",
       "Account ID": "eb10ef81-0413-4656-8101-2451c2e1c3bd",
       "Salesforce Opportunity ID": "006PH00000oZiPZYA0",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "ccf82ff1ze94cz3329zbc32za809a1dbb144",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Taneil Mindham",
-      "CSM Owner": "Gina Kempen",
-      "Objective Created Date": "2026-12-04",
-      "Account ID": "9b6f4017-9d53-4878-af6f-a5137ebd25bf",
-      "Salesforce Opportunity ID": "006PH00000vRNm6YAG",
       "Objective Created By": null,
       "Objective Description": ""
     },
@@ -255,7 +255,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "",
-      "Onboarding Stage": null,
+      "Onboarding Stage": "Setup",
       "Implementation Manager": "Taneil Mindham",
       "CSM Owner": "Franziska Adelmann",
       "Objective Created Date": "2026-12-02",
@@ -277,7 +277,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,",
-      "Onboarding Stage": null,
+      "Onboarding Stage": "Setup",
       "Implementation Manager": "Taneil Mindham",
       "CSM Owner": "Franziska Adelmann",
       "Objective Created Date": "2026-12-02",
@@ -299,7 +299,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": null,
+      "Onboarding Stage": "Setup",
       "Implementation Manager": "Taneil Mindham",
       "CSM Owner": "Franziska Adelmann",
       "Objective Created Date": "2026-12-02",
@@ -595,7 +595,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-17T11:51:15.788Z",
+  "fetched_at": "2026-12-18T11:51:14.444Z",
   "total": 27,
   "im_name": "Taneil Mindham"
 }
