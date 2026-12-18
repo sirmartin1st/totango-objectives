@@ -15,7 +15,7 @@
       "Milestone Names": "",
       "Onboarding Stage": null,
       "Implementation Manager": "Jamie Korah",
-      "CSM Owner": null,
+      "CSM Owner": "Lorant Herczeg",
       "Objective Created Date": "2026-12-16",
       "Account ID": "44341c77-68c0-42d2-b5b5-f36ab047cb13",
       "Salesforce Opportunity ID": "006PH00000po3ADYAY",
@@ -375,7 +375,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-17T11:51:15.788Z",
+  "fetched_at": "2026-12-18T11:51:14.444Z",
   "total": 17,
   "im_name": "Jamie Korah"
 }
