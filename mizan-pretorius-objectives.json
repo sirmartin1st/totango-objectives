@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "c8ce428fzc790z37e2za764z4997e7cfe9db",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Mizan Pretorius",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-18",
+      "Account ID": "c88d4193-d966-49c9-8aca-c7d4ef955988",
+      "Salesforce Opportunity ID": "006PH00000rcK5dYAE",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "f45fd967z16b0z3465za0c0z099f319a2fdd",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Mizan Pretorius",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-18",
+      "Account ID": "c88d4193-d966-49c9-8aca-c7d4ef955988",
+      "Salesforce Opportunity ID": "006PH00000rcK5dYAE",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "09166b09z7598z3a70z95a1z649c1d0d07bd",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -375,7 +419,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-18T11:51:14.444Z",
-  "total": 17,
+  "fetched_at": "2026-12-19T11:51:15.675Z",
+  "total": 19,
   "im_name": "Mizan Pretorius"
 }
