@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "575da637z67b6z3b8cz9b82z872a41fa1474",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Articles Clicked 90D,MI IG Setup New,MI FB Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D,,,HS20 Articles Clicked 90D,",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Alejandra Arismendi",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-18",
+      "Account ID": "97bf785c-802c-4242-9919-b9a14cf90aad",
+      "Salesforce Opportunity ID": "006PH00000toRwbYAE",
+      "Objective Created By": "alejandra.arismendi@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "b4053a7dzd658z37e7zb8b8zd95c5c6a8745",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -153,31 +175,9 @@
       "Salesforce Opportunity ID": "006PH00000sdRAxYAM",
       "Objective Created By": null,
       "Objective Description": ""
-    },
-    {
-      "objective_id": "55cbf566zfbfaz3ad3z8544zd1244432364a",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Alejandra Arismendi",
-      "CSM Owner": "Linh Ha",
-      "Objective Created Date": "2026-10-09",
-      "Account ID": "4c2a3d1b-40f1-4ddd-bb7b-ba2214cb5e68",
-      "Salesforce Opportunity ID": "006PH00000p8qorYAA",
-      "Objective Created By": null,
-      "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-18T11:51:14.444Z",
+  "fetched_at": "2026-12-19T11:51:15.675Z",
   "total": 8,
   "im_name": "Alejandra Arismendi"
 }
