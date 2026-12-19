@@ -89,28 +89,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "67ab4decz5749z307czaec3zf5bbacf429c5",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "2",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 3
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Maria Tavares",
-      "CSM Owner": "Kendra Igoe",
-      "Objective Created Date": "2026-11-12",
-      "Account ID": "fbf301ef-ba96-4969-af6f-9721dde50b12",
-      "Salesforce Opportunity ID": "006PH00000t6XrGYAU",
-      "Objective Created By": "maria.tavares@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "e7f2e664z90c7z3a10za4cez613069806e14",
       "display_name": null,
       "Objective Name": "(Onboarding) Influencer Marketing",
@@ -129,28 +107,6 @@
       "Objective Created Date": "2026-11-06",
       "Account ID": "126a142c-c7f5-4808-bdbd-ee3df768cad2",
       "Salesforce Opportunity ID": "006PH00000vWH3JYAW",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "6b92d6cbza518z36cbz9017zc6111d3abab4",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 33.333332,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 33.333332,
-      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Maria Tavares",
-      "CSM Owner": "Nicole Lively",
-      "Objective Created Date": "2026-11-04",
-      "Account ID": "640bf0cd-c46a-4d2d-8e8e-b687269e8033",
-      "Salesforce Opportunity ID": "006PH00000sL6g1YAC",
       "Objective Created By": null,
       "Objective Description": ""
     },
@@ -197,97 +153,9 @@
       "Salesforce Opportunity ID": "006PH00000sUrpNYAS",
       "Objective Created By": null,
       "Objective Description": ""
-    },
-    {
-      "objective_id": "04f013c3zd728z3aa5z9140zca67b1a999c7",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Maria Tavares",
-      "CSM Owner": "Nicole Lively",
-      "Objective Created Date": "2026-10-15",
-      "Account ID": "640bf0cd-c46a-4d2d-8e8e-b687269e8033",
-      "Salesforce Opportunity ID": "006PH00000sL6g1YAC",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "2a3c0d9ez9e1az335fz8a8cz824e06662ef4",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Market & Industry Research",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 77.77778,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 7
-      },
-      "Pct Milestones Completed": 77.77778,
-      "Milestone Names": "HS20 Searches Completed 90D,HS20 Searches Completed 90D,,HS20 Articles Clicked 90D,HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,,",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Maria Tavares",
-      "CSM Owner": "Nicole Lively",
-      "Objective Created Date": "2026-10-08",
-      "Account ID": "640bf0cd-c46a-4d2d-8e8e-b687269e8033",
-      "Salesforce Opportunity ID": "006PH00000sL6g1YAC",
-      "Objective Created By": "maria.tavares@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "f6f58f98za4bcz39f3za77bz5a19987b2570",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Market & Industry Research",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 55.555557,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 5
-      },
-      "Pct Milestones Completed": 55.555557,
-      "Milestone Names": ",HS20 Articles Clicked 90D,,,MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D,HS20 Articles Clicked 90D",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Maria Tavares",
-      "CSM Owner": "Juliana Wallace",
-      "Objective Created Date": "2026-10-08",
-      "Account ID": "c0ad6816-7ed6-4b5b-87c7-c077b2887bce",
-      "Salesforce Opportunity ID": "006PH00000txVePYAU",
-      "Objective Created By": "maria.tavares@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "e23e1e72z9fcfz3a73z91f2za6dd35704840",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 20,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 20,
-      "Milestone Names": "HS20 Journalist Outreach 90D,,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Maria Tavares",
-      "CSM Owner": "Nicole Lively",
-      "Objective Created Date": "2026-09-30",
-      "Account ID": "640bf0cd-c46a-4d2d-8e8e-b687269e8033",
-      "Salesforce Opportunity ID": "006PH00000sL6g1YAC",
-      "Objective Created By": null,
-      "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-18T11:51:14.444Z",
-  "total": 13,
+  "fetched_at": "2026-12-19T11:51:15.675Z",
+  "total": 7,
   "im_name": "Maria Tavares"
 }
