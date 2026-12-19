@@ -1,6 +1,72 @@
 {
   "objectives": [
     {
+      "objective_id": "5b39f341zbf8bz342czb9a3z9891d5e319c9",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Anna Genova",
+      "CSM Owner": "Ryan McCourt",
+      "Objective Created Date": "2026-12-18",
+      "Account ID": "346b18fd-eefd-4212-9f1f-9b4c296add30",
+      "Salesforce Opportunity ID": "006Rf00000P6hvCIAR",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "c1cb8f2dz6d72z3763z8c69zd8976e92900a",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Anna Genova",
+      "CSM Owner": "Ryan McCourt",
+      "Objective Created Date": "2026-12-18",
+      "Account ID": "346b18fd-eefd-4212-9f1f-9b4c296add30",
+      "Salesforce Opportunity ID": "006Rf00000P6hvCIAR",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "fce4027fz774bz3a04z9479zee38a4de95ef",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Anna Genova",
+      "CSM Owner": "Ryan McCourt",
+      "Objective Created Date": "2026-12-18",
+      "Account ID": "346b18fd-eefd-4212-9f1f-9b4c296add30",
+      "Salesforce Opportunity ID": "006Rf00000P6hvCIAR",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "698172b3zba6fz3c2czb5c7z7c4cf0866198",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -749,7 +815,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-18T11:51:14.444Z",
-  "total": 34,
+  "fetched_at": "2026-12-19T11:51:15.675Z",
+  "total": 37,
   "im_name": "Anna Genova"
 }
