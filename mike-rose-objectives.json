@@ -265,28 +265,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "0b65b17dzb713z3867z9ba1zafc92bdc4e3c",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Market & Industry Research",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 66.666664,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 6
-      },
-      "Pct Milestones Completed": 66.666664,
-      "Milestone Names": "HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI FB Setup New,HS20 Searches Completed 90D,MI IG Setup New,HS20 Articles Clicked 90D,,,",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Mike Rose",
-      "CSM Owner": "Sharlene Wenner",
-      "Objective Created Date": "2026-11-03",
-      "Account ID": "407f89f1-ddcd-4c0c-92d2-1d205f838caa",
-      "Salesforce Opportunity ID": "006PH00000vKjbGYAS",
-      "Objective Created By": "mike.rose@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "1131e6cczb64ez30ffz9cabz2acd35d2ca56",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -306,50 +284,6 @@
       "Account ID": "5e28fadc-7e4e-43a3-9fdf-250a696442c5",
       "Salesforce Opportunity ID": "006PH00000ucC6LYAU",
       "Objective Created By": "mike.rose@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "0c37b23bzedabz315eza510z33a07fffea2a",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Mike Rose",
-      "CSM Owner": "Sharlene Wenner",
-      "Objective Created Date": "2026-11-02",
-      "Account ID": "407f89f1-ddcd-4c0c-92d2-1d205f838caa",
-      "Salesforce Opportunity ID": "006PH00000vKjbGYAS",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "1f88ee9azfa3dz3dc0z98c4zc099d2e734d8",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Journalist Outreach 90D,,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Mike Rose",
-      "CSM Owner": "Sharlene Wenner",
-      "Objective Created Date": "2026-11-02",
-      "Account ID": "407f89f1-ddcd-4c0c-92d2-1d205f838caa",
-      "Salesforce Opportunity ID": "006PH00000vKjbGYAS",
-      "Objective Created By": null,
       "Objective Description": ""
     },
     {
@@ -463,7 +397,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-18T11:51:14.444Z",
-  "total": 21,
+  "fetched_at": "2026-12-19T11:51:15.675Z",
+  "total": 18,
   "im_name": "Mike Rose"
 }
