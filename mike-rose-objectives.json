@@ -35,7 +35,7 @@
       },
       "Pct Milestones Completed": 100,
       "Milestone Names": "",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Mike Rose",
       "CSM Owner": "Anastasia Severinets",
       "Objective Created Date": "2026-12-07",
@@ -57,7 +57,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Mike Rose",
       "CSM Owner": "Anastasia Severinets",
       "Objective Created Date": "2026-12-06",
@@ -397,7 +397,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-19T11:51:15.675Z",
+  "fetched_at": "2026-12-20T11:51:21.764Z",
   "total": 18,
   "im_name": "Mike Rose"
 }
