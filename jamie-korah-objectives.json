@@ -221,50 +221,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "88b1e725z7f65z326dz95ceze1226f0a96db",
-      "display_name": null,
-      "Objective Name": "(Upsell) Data Connections & Integrations",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 4,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "MI API Exports 30d,MI API Articles Exported 30d,MI API Articles Exported 30d,MI API Exports 30d",
-      "Onboarding Stage": "Live",
-      "Implementation Manager": "Jamie Korah",
-      "CSM Owner": "Nina Kenyon",
-      "Objective Created Date": "2026-11-09",
-      "Account ID": "b6774ce1-514b-4050-aeae-57c385b499b9",
-      "Salesforce Opportunity ID": "006Rf00000FDTgHIAX",
-      "Objective Created By": "jamie.korah@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "370c7e23z4df9z325dzad7dzd010c92c2db8",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Influencer Marketing",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 57.142857,
-        "number_of_linked_milestones": 7,
-        "number_of_completed_milestones": 4
-      },
-      "Pct Milestones Completed": 57.142857,
-      "Milestone Names": ",,HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Campaigns Opened 90D,HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Campaigns Opened 90D,Klear eCommerce Connected Nbr",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Jamie Korah",
-      "CSM Owner": "Louisa Isaacs",
-      "Objective Created Date": "2026-11-02",
-      "Account ID": "dc6708e4-a6f6-4414-97d7-e4c6a89e8a1a",
-      "Salesforce Opportunity ID": "006PH00000vNKI9YAO",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "a33cb9e3z82acz34e8z93d4z81cff2c8d091",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -375,7 +331,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-20T11:51:21.764Z",
-  "total": 17,
+  "fetched_at": "2026-12-21T11:51:19.689Z",
+  "total": 15,
   "im_name": "Jamie Korah"
 }
