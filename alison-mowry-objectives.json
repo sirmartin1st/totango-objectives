@@ -145,7 +145,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Alison Mowry",
       "CSM Owner": "Sharlene Wenner",
       "Objective Created Date": "2026-12-08",
@@ -167,7 +167,7 @@
       },
       "Pct Milestones Completed": 20,
       "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Alison Mowry",
       "CSM Owner": "Sharlene Wenner",
       "Objective Created Date": "2026-12-08",
@@ -595,7 +595,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-20T11:51:21.764Z",
+  "fetched_at": "2026-12-21T11:51:19.689Z",
   "total": 27,
   "im_name": "Alison Mowry"
 }
