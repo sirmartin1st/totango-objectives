@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "b8cf5a90zf78ez3cd3z9227zead6a1dac2e2",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Data Connections & Integrations",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 75,
+        "number_of_linked_milestones": 4,
+        "number_of_completed_milestones": 3
+      },
+      "Pct Milestones Completed": 75,
+      "Milestone Names": "MI API Articles Exported 30d,MI API Exports 30d,MI API Exports 30d,MI API Articles Exported 30d",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Juho Leskinen",
+      "CSM Owner": "Joel Rausch",
+      "Objective Created Date": "2026-12-21",
+      "Account ID": "ebc6cead-97ae-4dbd-b5f5-6b669a0a7e61",
+      "Salesforce Opportunity ID": "006PH00000hO5iXYAS",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "d240a8f2zd53ez34a2za830zfdecf79820e8",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -177,7 +199,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-21T11:51:19.689Z",
-  "total": 8,
+  "fetched_at": "2026-12-22T11:51:15.961Z",
+  "total": 9,
   "im_name": "Juho Leskinen"
 }
