@@ -7,11 +7,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
+        "percentage_of_completed_milestones": 33.333332,
         "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 0
+        "number_of_completed_milestones": 1
       },
-      "Pct Milestones Completed": 0,
+      "Pct Milestones Completed": 33.333332,
       "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
       "Onboarding Stage": "Setup",
       "Implementation Manager": "Anna Genova",
@@ -321,7 +321,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Adoption",
+      "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Anna Genova",
       "CSM Owner": "Ryan Dotter",
       "Objective Created Date": "2026-12-01",
@@ -343,7 +343,7 @@
       },
       "Pct Milestones Completed": 100,
       "Milestone Names": "",
-      "Onboarding Stage": "Adoption",
+      "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Anna Genova",
       "CSM Owner": "Ryan Dotter",
       "Objective Created Date": "2026-12-01",
@@ -507,28 +507,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "f9aaae23z344az3f7azb5f9z5a00106d1076",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Anna Genova",
-      "CSM Owner": "Alyson Harrington",
-      "Objective Created Date": "2026-11-04",
-      "Account ID": "8dff89ef-19b5-4b3b-a565-1f4a979a1be6",
-      "Salesforce Opportunity ID": "0065f00000IsAcTAAV",
-      "Objective Created By": "anna.genova@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "3cb4fbdcz1209z3a85zb6b6z2039b8b260ec",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -569,28 +547,6 @@
       "Objective Created Date": "2026-10-30",
       "Account ID": "968c23d5-94c0-4a0a-9717-198df6fbb7ed",
       "Salesforce Opportunity ID": "006PH00000mBFPtYAO",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "a7cb3e3dzd291z3b6dz88d6z099114051541",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 3
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Adoption",
-      "Implementation Manager": "Anna Genova",
-      "CSM Owner": "Will McCullough",
-      "Objective Created Date": "2026-10-23",
-      "Account ID": "33647e09-40e0-44b4-bf3f-9d608daa905c",
-      "Salesforce Opportunity ID": "006PH00000vBO4bYAG",
       "Objective Created By": null,
       "Objective Description": ""
     },
@@ -815,7 +771,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-21T11:51:19.689Z",
-  "total": 37,
+  "fetched_at": "2026-12-22T11:51:15.961Z",
+  "total": 35,
   "im_name": "Anna Genova"
 }
