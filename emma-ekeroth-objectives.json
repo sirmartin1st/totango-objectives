@@ -13,7 +13,7 @@
       },
       "Pct Milestones Completed": 11.111111,
       "Milestone Names": "HS20 Searches Completed 90D,HS20 Articles Clicked 90D,,,,MI IG Setup New,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Emma Ekeroth",
       "CSM Owner": "Miranda Mart",
       "Objective Created Date": "2026-12-16",
@@ -35,7 +35,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,",
-      "Onboarding Stage": "Setup",
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Emma Ekeroth",
       "CSM Owner": "Miranda Mart",
       "Objective Created Date": "2026-12-15",
@@ -57,7 +57,7 @@
       },
       "Pct Milestones Completed": 66.666664,
       "Milestone Names": "HS20 Searches Completed 90D,HS20 Articles Clicked 90D,,,,MI FB Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI IG Setup New",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Emma Ekeroth",
       "CSM Owner": "Antonia Spencer",
       "Objective Created Date": "2026-12-15",
@@ -101,7 +101,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,,HS20 Media List Updates 90D,HS20 Media List Updates 90D",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Emma Ekeroth",
       "CSM Owner": "Antonia Spencer",
       "Objective Created Date": "2026-12-14",
@@ -815,7 +815,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-21T11:51:19.689Z",
+  "fetched_at": "2026-12-22T11:51:15.961Z",
   "total": 37,
   "im_name": "Emma Ekeroth"
 }
