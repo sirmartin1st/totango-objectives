@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "4fdb7678z4e4dz349fzb97fzd863f1c1a36b",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Evan Zhao",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-21",
+      "Account ID": "0ae7f10a-6049-4ede-9e5e-442ddfc345e5",
+      "Salesforce Opportunity ID": "006PH00000pzBM9YAM",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "873d5f9cz57f4z361ez8f57z4ec4eddeee40",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Evan Zhao",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-21",
+      "Account ID": "0ae7f10a-6049-4ede-9e5e-442ddfc345e5",
+      "Salesforce Opportunity ID": "006PH00000pzBM9YAM",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "227736baz209ez30a3z9a1azbcf2aa667c54",
       "display_name": null,
       "Objective Name": "(Onboarding) Data Connections & Integrations",
@@ -265,7 +309,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-21T11:51:19.689Z",
-  "total": 12,
+  "fetched_at": "2026-12-22T11:51:15.961Z",
+  "total": 14,
   "im_name": "Evan Zhao"
 }
