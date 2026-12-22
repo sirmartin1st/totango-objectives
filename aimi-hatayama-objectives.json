@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "063a36d1zc81az3a4dza1f2zc3c20035c0df",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Integrated Paid/Earned/Owned Reporting",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 75,
+        "number_of_linked_milestones": 4,
+        "number_of_completed_milestones": 3
+      },
+      "Pct Milestones Completed": 75,
+      "Milestone Names": "New Engage Profiles Setup,HS20 Searches Completed 90D,HS20 Searches Completed 90D,",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Aimi Hatayama",
+      "CSM Owner": "Lisa Igarashi Vanderhoof",
+      "Objective Created Date": "2026-12-21",
+      "Account ID": "5726bffd-dae8-41f1-8202-41363b1297d8",
+      "Salesforce Opportunity ID": "006PH00000rDA6KYAW",
+      "Objective Created By": "aimi.hatayama@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "f93001e6zfe51z3a26z9e00z7f0b6759ebf9",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Risk & Crisis Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 55.555557,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 5
+      },
+      "Pct Milestones Completed": 55.555557,
+      "Milestone Names": "HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,,MI FB Setup New,Mira Studio Usage,MI IG Setup New",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Aimi Hatayama",
+      "CSM Owner": "Lisa Igarashi Vanderhoof",
+      "Objective Created Date": "2026-12-21",
+      "Account ID": "5726bffd-dae8-41f1-8202-41363b1297d8",
+      "Salesforce Opportunity ID": "006PH00000rDA6KYAW",
+      "Objective Created By": "aimi.hatayama@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "14ff7764z3c52z3adazb13fz4375f7459026",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -123,7 +167,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "",
-      "Onboarding Stage": "Internal Alignment",
+      "Onboarding Stage": "Setup",
       "Implementation Manager": "Aimi Hatayama",
       "CSM Owner": "Lisa Igarashi Vanderhoof",
       "Objective Created Date": "2026-12-01",
@@ -309,7 +353,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-21T11:51:19.689Z",
-  "total": 14,
+  "fetched_at": "2026-12-22T11:51:15.961Z",
+  "total": 16,
   "im_name": "Aimi Hatayama"
 }
