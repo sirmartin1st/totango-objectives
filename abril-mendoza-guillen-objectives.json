@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "ab60867az936az378azb40bzbfdea46bd3ed",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Abril Mendoza Guillen",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-21",
+      "Account ID": "da08a5c0-c9f9-4d4d-8000-848046da3230",
+      "Salesforce Opportunity ID": "006PH00000mv6Q2YAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "3481d0fbz4318z3f67z8bedz19e0c19d2d77",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -485,7 +507,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-21T11:51:19.689Z",
-  "total": 22,
+  "fetched_at": "2026-12-22T11:51:15.961Z",
+  "total": 23,
   "im_name": "Abril Mendoza Guillen"
 }
