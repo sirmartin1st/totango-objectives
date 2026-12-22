@@ -7,11 +7,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
+        "percentage_of_completed_milestones": 33.333332,
         "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 0
+        "number_of_completed_milestones": 1
       },
-      "Pct Milestones Completed": 0,
+      "Pct Milestones Completed": 33.333332,
       "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
       "Onboarding Stage": "Setup",
       "Implementation Manager": "Hana Yoshida",
@@ -51,11 +51,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 55.555557,
+        "percentage_of_completed_milestones": 66.666664,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 5
+        "number_of_completed_milestones": 6
       },
-      "Pct Milestones Completed": 55.555557,
+      "Pct Milestones Completed": 66.666664,
       "Milestone Names": "MI FB Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI IG Setup New,,,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,",
       "Onboarding Stage": "Setup",
       "Implementation Manager": "Hana Yoshida",
@@ -155,50 +155,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "481fb3bbzf925z3806zbcffz1f17b01956be",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 44.444443,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 4
-      },
-      "Pct Milestones Completed": 44.444443,
-      "Milestone Names": ",HS20 Articles Clicked 90D,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI FB Setup New,MI IG Setup New,HS20 Articles Clicked 90D,,",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Hana Yoshida",
-      "CSM Owner": "Shiori Masumitsu",
-      "Objective Created Date": "2026-11-16",
-      "Account ID": "694b59e2-a55d-4090-a9e9-2eb31f7c192f",
-      "Salesforce Opportunity ID": "006PH00000tTSkPYAW",
-      "Objective Created By": "hana.yoshida@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "fd3ce9a4zf6ddz3a77z99a5zda014563a655",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Competitive Benchmarking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 44.444443,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 4
-      },
-      "Pct Milestones Completed": 44.444443,
-      "Milestone Names": "HS20 Searches Completed 90D,MI FB Setup New,MI IG Setup New,Mira Studio Usage,HS20 Articles Clicked 90D,,,HS20 Articles Clicked 90D,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Hana Yoshida",
-      "CSM Owner": "Shiori Masumitsu",
-      "Objective Created Date": "2026-11-16",
-      "Account ID": "694b59e2-a55d-4090-a9e9-2eb31f7c192f",
-      "Salesforce Opportunity ID": "006PH00000tTSkPYAW",
-      "Objective Created By": "hana.yoshida@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "b40c67a0zdef1z3951z9159zf020bade57e6",
       "display_name": null,
       "Objective Name": "(FIP) Media Relations Management",
@@ -287,7 +243,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-21T11:51:19.689Z",
-  "total": 13,
+  "fetched_at": "2026-12-22T11:51:15.961Z",
+  "total": 11,
   "im_name": "Hana Yoshida"
 }
