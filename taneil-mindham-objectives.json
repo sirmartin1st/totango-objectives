@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "0249bb6ez57eez373eza165zbba7eb6046f8",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 44.444443,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 4
+      },
+      "Pct Milestones Completed": 44.444443,
+      "Milestone Names": "MI IG Setup New,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,,,",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Taneil Mindham",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-22",
+      "Account ID": "701997e4-2d25-4141-97d7-362edea16625",
+      "Salesforce Opportunity ID": "006PH00000vUO05YAG",
+      "Objective Created By": "taneil.mindham@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "1f4fe2d1zd615z3f41za2cbz986ef93b7902",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -221,28 +243,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "df44658fzc5f6z3e01za8b5zcce799ac111a",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 55.555557,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 5
-      },
-      "Pct Milestones Completed": 55.555557,
-      "Milestone Names": "MI IG Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,,,",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Taneil Mindham",
-      "CSM Owner": "Gina Kempen",
-      "Objective Created Date": "2026-12-04",
-      "Account ID": "9b6f4017-9d53-4878-af6f-a5137ebd25bf",
-      "Salesforce Opportunity ID": "006PH00000vRNm6YAG",
-      "Objective Created By": "taneil.mindham@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "0fcaf27cz2879z30a1zaf35z41bbdcab194e",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -393,28 +393,6 @@
       "Objective Created Date": "2026-11-29",
       "Account ID": "33fe261d-d600-4727-8e0e-528690a41cd7",
       "Salesforce Opportunity ID": "006PH00000vkEQXYA2",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "5d5f59e3zc8b0z3af2z8372zb7eaff1960c8",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 66.666664,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 2
-      },
-      "Pct Milestones Completed": 66.666664,
-      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Taneil Mindham",
-      "CSM Owner": "Gina Kempen",
-      "Objective Created Date": "2026-11-27",
-      "Account ID": "9b6f4017-9d53-4878-af6f-a5137ebd25bf",
-      "Salesforce Opportunity ID": "006PH00000vRNm6YAG",
       "Objective Created By": null,
       "Objective Description": ""
     },
@@ -595,7 +573,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-21T11:51:19.689Z",
-  "total": 27,
+  "fetched_at": "2026-12-22T11:51:15.961Z",
+  "total": 26,
   "im_name": "Taneil Mindham"
 }
