@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "bad2cd34z65edz3d55zb2f4ze38883f6da9f",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI IG Setup New,MI FB Setup New,,,HS20 Articles Clicked 90D,HS20 Articles Clicked 90D,",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Jamie Korah",
+      "CSM Owner": "Tirza Lammers",
+      "Objective Created Date": "2026-12-21",
+      "Account ID": "25d67884-d37a-4191-8e4e-a6bd4549e4f9",
+      "Salesforce Opportunity ID": "006PH00000qbknWYAQ",
+      "Objective Created By": "jamie.korah@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "1d0ed14czd405z35cbz91d0ze73b8ffc3235",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -13,7 +35,7 @@
       },
       "Pct Milestones Completed": 100,
       "Milestone Names": "",
-      "Onboarding Stage": null,
+      "Onboarding Stage": "Internal Alignment",
       "Implementation Manager": "Jamie Korah",
       "CSM Owner": "Lorant Herczeg",
       "Objective Created Date": "2026-12-16",
@@ -89,50 +111,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "2dac0b50zf239z309czaa67z6779c9479044",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Jamie Korah",
-      "CSM Owner": "Isabella Grassick",
-      "Objective Created Date": "2026-11-27",
-      "Account ID": "06e2fc34-35b1-4353-a969-42a5cd466ee8",
-      "Salesforce Opportunity ID": "006PH00000uysgPYAQ",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "b0052bd8z91c2z3ed4z9e23z14833f0e181d",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Jamie Korah",
-      "CSM Owner": "Isabella Grassick",
-      "Objective Created Date": "2026-11-27",
-      "Account ID": "06e2fc34-35b1-4353-a969-42a5cd466ee8",
-      "Salesforce Opportunity ID": "006PH00000uysgPYAQ",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "33e7dc2cz0df8z359bza073z51fdc76dfeee",
       "display_name": null,
       "Objective Name": "(Onboarding) Content & Campaign Optimization",
@@ -173,28 +151,6 @@
       "Objective Created Date": "2026-11-23",
       "Account ID": "f92d3a42-ea4d-4222-ae2e-f934d8da284f",
       "Salesforce Opportunity ID": "006PH00000vOPFlYAO",
-      "Objective Created By": "jamie.korah@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "36c29baez0004z3d71z80ddz580acb66b4b8",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 55.555557,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 5
-      },
-      "Pct Milestones Completed": 55.555557,
-      "Milestone Names": ",,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI FB Setup New,MI IG Setup New,HS20 Articles Clicked 90D,",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Jamie Korah",
-      "CSM Owner": "Isabella Grassick",
-      "Objective Created Date": "2026-11-19",
-      "Account ID": "06e2fc34-35b1-4353-a969-42a5cd466ee8",
-      "Salesforce Opportunity ID": "006PH00000uysgPYAQ",
       "Objective Created By": "jamie.korah@meltwater.com",
       "Objective Description": ""
     },
@@ -331,7 +287,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-21T11:51:19.689Z",
-  "total": 15,
+  "fetched_at": "2026-12-22T11:51:15.961Z",
+  "total": 13,
   "im_name": "Jamie Korah"
 }
