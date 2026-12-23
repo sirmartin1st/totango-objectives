@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "94993a46z384ez39c9z810czde07c85317cb",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Competitive Benchmarking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Articles Clicked 90D,MI FB Setup New,HS20 Searches Completed 90D,Mira Studio Usage,MI IG Setup New,,,HS20 Searches Completed 90D,HS20 Articles Clicked 90D",
+      "Onboarding Stage": "Training",
+      "Implementation Manager": "Amanda Shaw",
+      "CSM Owner": "Monica Bondoc",
+      "Objective Created Date": "2026-12-22",
+      "Account ID": "7c8c685b-ad4d-41f1-a363-d470efeb44e5",
+      "Salesforce Opportunity ID": "006PH00000rNvjpYAC",
+      "Objective Created By": "amanda.shaw@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "a386b751zccebz3a77z8be5z85a72d399e76",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,,MI FB Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI IG Setup New",
+      "Onboarding Stage": "Training",
+      "Implementation Manager": "Amanda Shaw",
+      "CSM Owner": "Monica Bondoc",
+      "Objective Created Date": "2026-12-22",
+      "Account ID": "7c8c685b-ad4d-41f1-a363-d470efeb44e5",
+      "Salesforce Opportunity ID": "006PH00000rNvjpYAC",
+      "Objective Created By": "amanda.shaw@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "09db9773zf20cz30aez97c6z5a84b445d7d3",
       "display_name": null,
       "Objective Name": "(Onboarding) Market & Industry Research",
@@ -321,7 +365,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
-      "Onboarding Stage": null,
+      "Onboarding Stage": "Training",
       "Implementation Manager": "Amanda Shaw",
       "CSM Owner": "Monica Bondoc",
       "Objective Created Date": "2026-11-11",
@@ -353,7 +397,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-22T11:51:15.961Z",
-  "total": 16,
+  "fetched_at": "2026-12-23T11:51:12.800Z",
+  "total": 18,
   "im_name": "Amanda Shaw"
 }
