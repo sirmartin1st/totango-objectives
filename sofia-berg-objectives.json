@@ -1,6 +1,116 @@
 {
   "objectives": [
     {
+      "objective_id": "1be6dbb0zf946z3360z9be7z9086eb748337",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI FB Setup New,HS20 Searches Completed 90D,,,,HS20 Articles Clicked 90D,MI IG Setup New",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Sofia ?berg",
+      "CSM Owner": "Tanja Huhta-Koivisto",
+      "Objective Created Date": "2026-12-22",
+      "Account ID": "dc091d70-f34d-4b8b-80c0-79a9ae82f327",
+      "Salesforce Opportunity ID": "006PH00000wb5s9YAA",
+      "Objective Created By": "sofia.aberg@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "41acfddez797fz3cc5z9f35z5c102244bff8",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Sofia ?berg",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-22",
+      "Account ID": "5fe8364a-c107-4bdb-aeee-44bd7e4e6ac6",
+      "Salesforce Opportunity ID": "006PH00000uNmrhYAC",
+      "Objective Created By": "sofia.aberg@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "44debb21z3742z331fza7b8z8284979abf0b",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "MI FB Setup New,HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D,,,HS20 Articles Clicked 90D,MI IG Setup New",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Sofia ?berg",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-22",
+      "Account ID": "5fe8364a-c107-4bdb-aeee-44bd7e4e6ac6",
+      "Salesforce Opportunity ID": "006PH00000uNmrhYAC",
+      "Objective Created By": "sofia.aberg@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "bc28ce71z760dz306dz8df5z80a3feba3c17",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Sofia ?berg",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-22",
+      "Account ID": "fe9e39ca-155a-40a0-9919-247b53bbddeb",
+      "Salesforce Opportunity ID": "006PH00000sERu6YAG",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "cf24c9bfz1883z31bazaab4z20d9c1166fe3",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,,HS20 Media List Updates 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Sofia ?berg",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-22",
+      "Account ID": "5fe8364a-c107-4bdb-aeee-44bd7e4e6ac6",
+      "Salesforce Opportunity ID": "006PH00000uNmrhYAC",
+      "Objective Created By": "sofia.aberg@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "7538b2a0zf10az3699z84e6z770ac5482831",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -419,7 +529,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-22T11:51:15.961Z",
-  "total": 19,
+  "fetched_at": "2026-12-23T11:51:12.800Z",
+  "total": 24,
   "im_name": "Sofia ?berg"
 }
