@@ -67,50 +67,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "4a86252czbf46z3e4az92a5ze220ee8e12d8",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Mike Rogan",
-      "CSM Owner": "Gina Kempen",
-      "Objective Created Date": "2026-11-16",
-      "Account ID": "ef6abc9a-d510-48d8-8989-ad41d373441a",
-      "Salesforce Opportunity ID": "006PH00000vNYTBYA4",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "5f7c8b12zf260z3815z9a4bzb51b7d14d3d2",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Mike Rogan",
-      "CSM Owner": "Gina Kempen",
-      "Objective Created Date": "2026-11-16",
-      "Account ID": "ef6abc9a-d510-48d8-8989-ad41d373441a",
-      "Salesforce Opportunity ID": "006PH00000vNYTBYA4",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "15c4625az088cz35d8zabcbz02121082fcce",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -199,7 +155,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-22T11:51:15.961Z",
-  "total": 9,
+  "fetched_at": "2026-12-23T11:51:12.800Z",
+  "total": 7,
   "im_name": "Mike Rogan"
 }
