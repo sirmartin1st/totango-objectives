@@ -345,7 +345,7 @@
       "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
       "Onboarding Stage": "Live",
       "Implementation Manager": "Sean DeRossett",
-      "CSM Owner": "Lauren Watkins",
+      "CSM Owner": "Ryan Dotter",
       "Objective Created Date": "2026-12-03",
       "Account ID": "39d643b6-9f49-4bdb-aaaa-c8c36284ffa4",
       "Salesforce Opportunity ID": "006PH00000j4H0LYAU",
@@ -433,7 +433,7 @@
       "Milestone Names": "HS20 Klear Campaigns Opened 90D,HS20 Klear Influencer Profiles Viewed 90D,Klear eCommerce Connected Nbr,HS20 Klear Campaigns Opened 90D,HS20 Klear Influencer Profiles Viewed 90D,,",
       "Onboarding Stage": "Live",
       "Implementation Manager": "Sean DeRossett",
-      "CSM Owner": "Lauren Watkins",
+      "CSM Owner": "Ryan Dotter",
       "Objective Created Date": "2026-12-03",
       "Account ID": "39d643b6-9f49-4bdb-aaaa-c8c36284ffa4",
       "Salesforce Opportunity ID": "006PH00000j4H0LYAU",
@@ -793,72 +793,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "36aad1dfzbcc4z39b7zacdezeb83fe3aacdb",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Sean DeRossett",
-      "CSM Owner": "Natascha Woodard",
-      "Objective Created Date": "2026-10-28",
-      "Account ID": "8a5dfcc4-bb6b-4a3a-8303-1b9fb2ddbb1e",
-      "Salesforce Opportunity ID": "006PH00000raXVBYA2",
-      "Objective Created By": "sean.derossett@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "4490b7e0z0cf9z3d93z95edz50daa610d473",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 33.333332,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 33.333332,
-      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Sean DeRossett",
-      "CSM Owner": "Natascha Woodard",
-      "Objective Created Date": "2026-10-28",
-      "Account ID": "8a5dfcc4-bb6b-4a3a-8303-1b9fb2ddbb1e",
-      "Salesforce Opportunity ID": "006PH00000raXVBYA2",
-      "Objective Created By": "sean.derossett@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "5c03191fzb1efz3b04za13fzbcac193ae0cf",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 77.77778,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 7
-      },
-      "Pct Milestones Completed": 77.77778,
-      "Milestone Names": "MI IG Setup New,MI FB Setup New,HS20 Articles Clicked 90D,,,HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Sean DeRossett",
-      "CSM Owner": "Natascha Woodard",
-      "Objective Created Date": "2026-10-28",
-      "Account ID": "8a5dfcc4-bb6b-4a3a-8303-1b9fb2ddbb1e",
-      "Salesforce Opportunity ID": "006PH00000raXVBYA2",
-      "Objective Created By": "sean.derossett@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "5f1efebfzb851z3a83zb8eezfd8204436750",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -921,28 +855,6 @@
       "Objective Created Date": "2026-10-28",
       "Account ID": "7fc33eef-99b5-4787-9515-2359343e4f6f",
       "Salesforce Opportunity ID": "006PH00000ra2xdYAA",
-      "Objective Created By": "sean.derossett@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "bea3048ez73c6z3c59z98b1zd96596dd13b4",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Sean DeRossett",
-      "CSM Owner": "Natascha Woodard",
-      "Objective Created Date": "2026-10-28",
-      "Account ID": "8a5dfcc4-bb6b-4a3a-8303-1b9fb2ddbb1e",
-      "Salesforce Opportunity ID": "006PH00000raXVBYA2",
       "Objective Created By": "sean.derossett@meltwater.com",
       "Objective Description": ""
     },
@@ -1041,11 +953,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
+        "percentage_of_completed_milestones": 20,
         "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
+        "number_of_completed_milestones": 1
       },
-      "Pct Milestones Completed": 0,
+      "Pct Milestones Completed": 20,
       "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
       "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Sean DeRossett",
@@ -1079,7 +991,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-22T11:51:15.961Z",
-  "total": 49,
+  "fetched_at": "2026-12-23T11:51:12.800Z",
+  "total": 45,
   "im_name": "Sean DeRossett"
 }
