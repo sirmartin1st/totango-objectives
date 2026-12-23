@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "879c8a5fz6d94z3fbfz98b4z287528369baf",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Mike Rose",
+      "CSM Owner": "Ellen Bruns",
+      "Objective Created Date": "2026-12-22",
+      "Account ID": "458b1bd1-e2ed-4191-b535-27a00c5730e8",
+      "Salesforce Opportunity ID": "006PH00000wwvXZYAY",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "a599c271z5d40z3d39zbe8czf14097bc952c",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -145,7 +167,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "",
-      "Onboarding Stage": "Client Kickoff",
+      "Onboarding Stage": "Setup",
       "Implementation Manager": "Mike Rose",
       "CSM Owner": "Bryan Bartolome",
       "Objective Created Date": "2026-12-01",
@@ -397,7 +419,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-22T11:51:15.961Z",
-  "total": 18,
+  "fetched_at": "2026-12-23T11:51:12.800Z",
+  "total": 19,
   "im_name": "Mike Rose"
 }
