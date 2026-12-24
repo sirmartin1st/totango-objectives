@@ -1,0 +1,29 @@
+{
+  "objectives": [
+    {
+      "objective_id": "13fbc557zd710z391czbc53z1e3edb6f1d9f",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Thembelihle Msimango",
+      "CSM Owner": "Alina Ng",
+      "Objective Created Date": "2026-12-23",
+      "Account ID": "d788c407-9978-4626-9c5c-566ab42695fc",
+      "Salesforce Opportunity ID": "006PH00000vUZ2kYAG",
+      "Objective Created By": null,
+      "Objective Description": ""
+    }
+  ],
+  "fetched_at": "2026-12-24T11:51:13.914Z",
+  "total": 1,
+  "im_name": "Thembelihle Msimango"
+}
