@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "4fde7b56zc83ez30f9z8480zde575d2abb17",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Anna Genova",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-23",
+      "Account ID": "a4399425-2078-48e8-8dcd-62a55dca6895",
+      "Salesforce Opportunity ID": "006PH00000v2UFhYAM",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "5b749a5czc2d7z34c0z95d0zeaca3c62911d",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Anna Genova",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-23",
+      "Account ID": "a4399425-2078-48e8-8dcd-62a55dca6895",
+      "Salesforce Opportunity ID": "006PH00000v2UFhYAM",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "5b39f341zbf8bz342czb9a3z9891d5e319c9",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -771,7 +815,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-23T11:51:12.800Z",
-  "total": 35,
+  "fetched_at": "2026-12-24T11:51:13.914Z",
+  "total": 37,
   "im_name": "Anna Genova"
 }
