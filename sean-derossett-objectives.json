@@ -1,6 +1,226 @@
 {
   "objectives": [
     {
+      "objective_id": "3abba467z85aaz3dd1za7b3z210c54fb3fbd",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Campaign Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI IG Setup New,MI FB Setup New,,,HS20 Articles Clicked 90D,,HS20 Articles Clicked 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Sean DeRossett",
+      "CSM Owner": "Alyson Harrington",
+      "Objective Created Date": "2026-12-23",
+      "Account ID": "0901b5fd-37c5-4eae-8181-da1bfd6a3e49",
+      "Salesforce Opportunity ID": "006PH00000wCQzqYAG",
+      "Objective Created By": "sean.derossett@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "4d7c00d5z1366z3007z8e22z2cdb2e9b09d4",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Sean DeRossett",
+      "CSM Owner": "Gene Lim",
+      "Objective Created Date": "2026-12-23",
+      "Account ID": "534ed190-fcb0-4e0e-b7b7-b786e646d327",
+      "Salesforce Opportunity ID": "006PH00000s5QR0YAM",
+      "Objective Created By": "sean.derossett@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "504edc43z206ez3685zbd63z4e61138791c1",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 33.333332,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 3
+      },
+      "Pct Milestones Completed": 33.333332,
+      "Milestone Names": "MI FB Setup New,HS20 Searches Completed 90D,MI IG Setup New,,,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,HS20 Articles Clicked 90D,",
+      "Onboarding Stage": "Adoption",
+      "Implementation Manager": "Sean DeRossett",
+      "CSM Owner": "Lyndsey Wallen",
+      "Objective Created Date": "2026-12-23",
+      "Account ID": "41b3d7dc-1c14-4545-aded-dac869d1bb53",
+      "Salesforce Opportunity ID": "006PH00000vYabKYAS",
+      "Objective Created By": "sean.derossett@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "7098cd12z5910z37fbz85e8z062b06859ddf",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Influencer Marketing",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 7,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Campaigns Opened 90D,Klear eCommerce Connected Nbr,,,HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Campaigns Opened 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Sean DeRossett",
+      "CSM Owner": "Owen Tracy",
+      "Objective Created Date": "2026-12-23",
+      "Account ID": "6ac07f64-5fca-4636-afaf-bc1c6ce8e13e",
+      "Salesforce Opportunity ID": "006PH00000u38aIYAQ",
+      "Objective Created By": "sean.derossett@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "83cabbecz126az375dz9e1bz98bd1a568d24",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Articles Clicked 90D,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI IG Setup New,MI FB Setup New,,,HS20 Articles Clicked 90D,",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Sean DeRossett",
+      "CSM Owner": "Owen Tracy",
+      "Objective Created Date": "2026-12-23",
+      "Account ID": "6ac07f64-5fca-4636-afaf-bc1c6ce8e13e",
+      "Salesforce Opportunity ID": "006PH00000u38aIYAQ",
+      "Objective Created By": "sean.derossett@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "91d6ea6ez22a7z367bz8548z0bb2fd068aa1",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Sean DeRossett",
+      "CSM Owner": "Natascha Woodard",
+      "Objective Created Date": "2026-12-23",
+      "Account ID": "7e3cad07-894e-40d0-afaf-c7e430245c1f",
+      "Salesforce Opportunity ID": "006PH00000x3O2DYAU",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "95f9880bz58c3z3855zb87az226fcca67d43",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D,,,HS20 Articles Clicked 90D,MI IG Setup New,MI FB Setup New",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Sean DeRossett",
+      "CSM Owner": "Gene Lim",
+      "Objective Created Date": "2026-12-23",
+      "Account ID": "534ed190-fcb0-4e0e-b7b7-b786e646d327",
+      "Salesforce Opportunity ID": "006PH00000s5QR0YAM",
+      "Objective Created By": "sean.derossett@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "d95ae576z1337z3224zad4bzff43d49a0cbe",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",,,HS20 Articles Clicked 90D,MI IG Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI FB Setup New,HS20 Searches Completed 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Sean DeRossett",
+      "CSM Owner": "Natascha Woodard",
+      "Objective Created Date": "2026-12-23",
+      "Account ID": "7e3cad07-894e-40d0-afaf-c7e430245c1f",
+      "Salesforce Opportunity ID": "006PH00000x3O2DYAU",
+      "Objective Created By": "sean.derossett@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "de666babz38bcz3b4cz8159z4d565b9416e5",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Training",
+      "Implementation Manager": "Sean DeRossett",
+      "CSM Owner": "Lyndsey Golden",
+      "Objective Created Date": "2026-12-23",
+      "Account ID": "9b82e745-5699-4dbd-9bdb-d4294712b192",
+      "Salesforce Opportunity ID": "006PH00000vELrnYAG",
+      "Objective Created By": "sean.derossett@meltwater.com",
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "fa05bd4fzf0eez360ez984azd6c58feaaf8e",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 33.333332,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 3
+      },
+      "Pct Milestones Completed": 33.333332,
+      "Milestone Names": "HS20 Searches Completed 90D,HS20 Articles Clicked 90D,,,,MI FB Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI IG Setup New",
+      "Onboarding Stage": "Training",
+      "Implementation Manager": "Sean DeRossett",
+      "CSM Owner": "Lyndsey Golden",
+      "Objective Created Date": "2026-12-23",
+      "Account ID": "9b82e745-5699-4dbd-9bdb-d4294712b192",
+      "Salesforce Opportunity ID": "006PH00000vELrnYAG",
+      "Objective Created By": "sean.derossett@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "a14c9f72zf74az300azb734z438a8493e7c7",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -79,7 +299,7 @@
       },
       "Pct Milestones Completed": 11.111111,
       "Milestone Names": "HS20 Searches Completed 90D,,,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,HS20 Articles Clicked 90D,,MI IG Setup New,MI FB Setup New",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Sean DeRossett",
       "CSM Owner": "Ellen Bruns",
       "Objective Created Date": "2026-12-16",
@@ -101,7 +321,7 @@
       },
       "Pct Milestones Completed": 44.444443,
       "Milestone Names": "MI IG Setup New,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D,,",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Sean DeRossett",
       "CSM Owner": "Catie Farwick",
       "Objective Created Date": "2026-12-15",
@@ -123,7 +343,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "MI API Exports 30d,MI API Articles Exported 30d,MI API Articles Exported 30d,MI API Exports 30d",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Sean DeRossett",
       "CSM Owner": "Catie Farwick",
       "Objective Created Date": "2026-12-15",
@@ -189,7 +409,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Sean DeRossett",
       "CSM Owner": "Catie Farwick",
       "Objective Created Date": "2026-12-12",
@@ -211,7 +431,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Sean DeRossett",
       "CSM Owner": "Ellen Bruns",
       "Objective Created Date": "2026-12-09",
@@ -705,28 +925,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "b639e2a8z0683z357aza717zcd122bba86b1",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 77.77778,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 7
-      },
-      "Pct Milestones Completed": 77.77778,
-      "Milestone Names": "MI FB Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI IG Setup New,,,HS20 Articles Clicked 90D,,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Sean DeRossett",
-      "CSM Owner": "Zachary Leibell",
-      "Objective Created Date": "2026-11-02",
-      "Account ID": "ed47ad49-09f4-4b9b-b232-403436f7c06d",
-      "Salesforce Opportunity ID": "006PH00000ltJ29YAE",
-      "Objective Created By": "sean.derossett@meltwater.com",
-      "Objective Description": ""
-    },
-    {
       "objective_id": "1357d94azdd1cz3a04za052z8fae14f705c5",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -755,11 +953,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
+        "percentage_of_completed_milestones": 33.333332,
         "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 0
+        "number_of_completed_milestones": 1
       },
-      "Pct Milestones Completed": 0,
+      "Pct Milestones Completed": 33.333332,
       "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
       "Onboarding Stage": "Training",
       "Implementation Manager": "Sean DeRossett",
@@ -768,50 +966,6 @@
       "Account ID": "7fc33eef-99b5-4787-9515-2359343e4f6f",
       "Salesforce Opportunity ID": "006PH00000ra2xdYAA",
       "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "06a8d69az4912z30afz8648zcd852e388752",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Product Ratings & Review Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 80,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 4
-      },
-      "Pct Milestones Completed": 80,
-      "Milestone Names": "HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Sean DeRossett",
-      "CSM Owner": "Rob Casper",
-      "Objective Created Date": "2026-10-28",
-      "Account ID": "666b4df0-f196-4a0a-ae6e-2e500cefbbd5",
-      "Salesforce Opportunity ID": "006PH00000uHn46YAC",
-      "Objective Created By": "sean.derossett@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "5f1efebfzb851z3a83zb8eezfd8204436750",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 88.888885,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 8
-      },
-      "Pct Milestones Completed": 88.888885,
-      "Milestone Names": "HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI IG Setup New,MI FB Setup New,HS20 Articles Clicked 90D,,",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Sean DeRossett",
-      "CSM Owner": "Rob Casper",
-      "Objective Created Date": "2026-10-28",
-      "Account ID": "666b4df0-f196-4a0a-ae6e-2e500cefbbd5",
-      "Salesforce Opportunity ID": "006PH00000uHn46YAC",
-      "Objective Created By": "sean.derossett@meltwater.com",
       "Objective Description": ""
     },
     {
@@ -859,116 +1013,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "12a61df3za421z35c3z97cdz26afa6c2bbe9",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Competitive Benchmarking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 88.888885,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 8
-      },
-      "Pct Milestones Completed": 88.888885,
-      "Milestone Names": ",HS20 Articles Clicked 90D,,MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D,Mira Studio Usage,HS20 Articles Clicked 90D",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Sean DeRossett",
-      "CSM Owner": "Connor Love",
-      "Objective Created Date": "2026-10-26",
-      "Account ID": "31cf38d0-d9cd-4cbc-9656-09f8db14bde6",
-      "Salesforce Opportunity ID": "006PH00000tj913YAA",
-      "Objective Created By": "sean.derossett@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "43ce62cfzed07z3e17z81b1zbbcf497391ae",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Product Ratings & Review Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 5
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "HS20 Searches Completed 90D,HS20 Articles Clicked 90D,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Sean DeRossett",
-      "CSM Owner": "Connor Love",
-      "Objective Created Date": "2026-10-26",
-      "Account ID": "31cf38d0-d9cd-4cbc-9656-09f8db14bde6",
-      "Salesforce Opportunity ID": "006PH00000tj913YAA",
-      "Objective Created By": "sean.derossett@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "51719989zff86z39a7zb647z91fe4d178f15",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 33.333332,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 33.333332,
-      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Sean DeRossett",
-      "CSM Owner": "Zachary Leibell",
-      "Objective Created Date": "2026-10-01",
-      "Account ID": "ed47ad49-09f4-4b9b-b232-403436f7c06d",
-      "Salesforce Opportunity ID": "006PH00000ltJ29YAE",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "a487dbeeza46fz3a3ez90fbzc4d059cf3bbc",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": "",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Sean DeRossett",
-      "CSM Owner": "Zachary Leibell",
-      "Objective Created Date": "2026-10-01",
-      "Account ID": "ed47ad49-09f4-4b9b-b232-403436f7c06d",
-      "Salesforce Opportunity ID": "006PH00000ltJ29YAE",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "e449b6a2ze743z3b37z88bez6b753a6308c4",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 20,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 1
-      },
-      "Pct Milestones Completed": 20,
-      "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Sean DeRossett",
-      "CSM Owner": "Zachary Leibell",
-      "Objective Created Date": "2026-10-01",
-      "Account ID": "ed47ad49-09f4-4b9b-b232-403436f7c06d",
-      "Salesforce Opportunity ID": "006PH00000ltJ29YAE",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "879c6f9ez5c4az35a5za5a7z2f9d3b11b5b8",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -991,7 +1035,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-23T11:51:12.800Z",
-  "total": 45,
+  "fetched_at": "2026-12-24T11:51:13.914Z",
+  "total": 47,
   "im_name": "Sean DeRossett"
 }
