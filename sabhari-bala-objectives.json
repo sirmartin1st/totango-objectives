@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "028cc450z7be1z37baz8059zac1ff127700a",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Sabhari Bala",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-23",
+      "Account ID": "d5573453-0b18-4434-b535-834628a479d4",
+      "Salesforce Opportunity ID": "006PH00000uTvaYYAS",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "529de72bz2953z3a61zbd38zdc5df142a744",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Sabhari Bala",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-23",
+      "Account ID": "d5573453-0b18-4434-b535-834628a479d4",
+      "Salesforce Opportunity ID": "006PH00000uTvaYYAS",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "3407313az9933z31aeza7c3z1274f3f29be7",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -155,7 +199,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-23T11:51:12.800Z",
-  "total": 7,
+  "fetched_at": "2026-12-24T11:51:13.914Z",
+  "total": 9,
   "im_name": "Sabhari Bala"
 }
