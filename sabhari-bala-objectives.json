@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "81c8ee97ze7c6z3343z9c3cz96f87fdc5ce6",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Sabhari Bala",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-24",
+      "Account ID": "d5573453-0b18-4434-b535-834628a479d4",
+      "Salesforce Opportunity ID": "006PH00000uTvaYYAS",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "028cc450z7be1z37baz8059zac1ff127700a",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -199,7 +221,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-24T11:51:13.914Z",
-  "total": 9,
+  "fetched_at": "2026-12-25T11:51:13.860Z",
+  "total": 10,
   "im_name": "Sabhari Bala"
 }
