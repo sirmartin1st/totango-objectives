@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "914ba512z43f0z3263z9513z7cd0d8ab8784",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Data Connections & Integrations",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 50,
+        "number_of_linked_milestones": 4,
+        "number_of_completed_milestones": 2
+      },
+      "Pct Milestones Completed": 50,
+      "Milestone Names": "MI API Exports 30d,MI API Exports 30d,MI API Articles Exported 30d,MI API Articles Exported 30d",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Kimberly Heng",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-26",
+      "Account ID": "feafe149-659c-4e0e-a6e6-2782ad6233c3",
+      "Salesforce Opportunity ID": "006PH00000wfaSkYAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "2b9db984zee2az3906za177z0e0012e2c662",
       "display_name": null,
       "Objective Name": "(Onboarding) Executive Reporting & Dashboards",
@@ -265,7 +287,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-26T11:51:13.403Z",
-  "total": 12,
+  "fetched_at": "2026-12-27T11:51:17.478Z",
+  "total": 13,
   "im_name": "Kimberly Heng"
 }
