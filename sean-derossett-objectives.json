@@ -623,11 +623,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
+        "percentage_of_completed_milestones": 100,
         "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 0
+        "number_of_completed_milestones": 1
       },
-      "Pct Milestones Completed": 0,
+      "Pct Milestones Completed": 100,
       "Milestone Names": "",
       "Onboarding Stage": "Adoption",
       "Implementation Manager": "Sean DeRossett",
@@ -1035,7 +1035,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-27T11:51:17.478Z",
+  "fetched_at": "2026-12-28T11:51:21.652Z",
   "total": 47,
   "im_name": "Sean DeRossett"
 }
