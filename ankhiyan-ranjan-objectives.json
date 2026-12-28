@@ -265,72 +265,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "60911cf3z98d8z369cz88b0zdd48b6cbd872",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Ankhiyan Ranjan",
-      "CSM Owner": "Shalini Govindasamy",
-      "Objective Created Date": "2026-10-13",
-      "Account ID": "f94f5ab6-ef59-4f7f-88c8-fb76f1a812d7",
-      "Salesforce Opportunity ID": "006PH00000h9FqHYAU",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "aa3eaf3az2aecz3bf9za730zadcf8478151c",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Ankhiyan Ranjan",
-      "CSM Owner": "Shalini Govindasamy",
-      "Objective Created Date": "2026-10-13",
-      "Account ID": "f94f5ab6-ef59-4f7f-88c8-fb76f1a812d7",
-      "Salesforce Opportunity ID": "006PH00000h9FqHYAU",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "ad03709dz44b1z308czada0zb410cbff1d8e",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Influencer Marketing",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 28.571428,
-        "number_of_linked_milestones": 7,
-        "number_of_completed_milestones": 2
-      },
-      "Pct Milestones Completed": 28.571428,
-      "Milestone Names": ",,HS20 Klear Campaigns Opened 90D,Klear eCommerce Connected Nbr,HS20 Klear Campaigns Opened 90D,HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Influencer Profiles Viewed 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Ankhiyan Ranjan",
-      "CSM Owner": "Shalini Govindasamy",
-      "Objective Created Date": "2026-10-13",
-      "Account ID": "f94f5ab6-ef59-4f7f-88c8-fb76f1a812d7",
-      "Salesforce Opportunity ID": "006PH00000h9FqHYAU",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "7d16ae92zaf36z3640z9857zb9ca3c6675b7",
       "display_name": null,
       "Objective Name": "(Onboarding) Competitive Benchmarking",
@@ -595,7 +529,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-27T11:51:17.478Z",
-  "total": 27,
+  "fetched_at": "2026-12-28T11:51:21.652Z",
+  "total": 24,
   "im_name": "Ankhiyan Ranjan"
 }
