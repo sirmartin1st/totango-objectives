@@ -57,7 +57,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Mike Rose",
       "CSM Owner": "Will Swift",
       "Objective Created Date": "2026-12-15",
@@ -441,7 +441,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-27T11:51:17.478Z",
+  "fetched_at": "2026-12-28T11:51:21.652Z",
   "total": 20,
   "im_name": "Mike Rose"
 }
