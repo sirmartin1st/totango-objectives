@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "ad456a80z94dbz3583z9abczc647c79f1b65",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Data Connections & Integrations",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 50,
+        "number_of_linked_milestones": 4,
+        "number_of_completed_milestones": 2
+      },
+      "Pct Milestones Completed": 50,
+      "Milestone Names": "MI API Exports 30d,MI API Exports 30d,MI API Articles Exported 30d,MI API Articles Exported 30d",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Evan Zhao",
+      "CSM Owner": "Erica Xing",
+      "Objective Created Date": "2026-12-28",
+      "Account ID": "f2427a3f-12ee-4333-9757-7c9d91aac6b7",
+      "Salesforce Opportunity ID": "006PH00000w4tEGYAY",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "4fdb7678z4e4dz349fzb97fzd863f1c1a36b",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -309,7 +331,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-28T11:51:21.652Z",
-  "total": 14,
+  "fetched_at": "2026-12-29T11:51:12.411Z",
+  "total": 15,
   "im_name": "Evan Zhao"
 }
