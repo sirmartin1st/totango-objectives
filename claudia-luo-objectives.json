@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "dddb4de2z1e9az35bfz878dzcc47a5ceee3c",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Claudia Luo",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-28",
+      "Account ID": "dcf1ef67-8b4d-4b9b-8242-8d87e6e7c5df",
+      "Salesforce Opportunity ID": "006PH00000nzFp7YAE",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "72dfb5e5z47bdz317cz9863ze9f57f2b79b3",
       "display_name": null,
       "Objective Name": "(Onboarding) Data Connections & Integrations",
@@ -23,7 +45,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-28T11:51:21.652Z",
-  "total": 1,
+  "fetched_at": "2026-12-29T11:51:12.411Z",
+  "total": 2,
   "im_name": "Claudia Luo"
 }
