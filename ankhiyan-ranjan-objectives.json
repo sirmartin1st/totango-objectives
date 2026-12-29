@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "6bcd37e5z8293z3227zbf20zf9202256669c",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Data Connections & Integrations",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 75,
+        "number_of_linked_milestones": 4,
+        "number_of_completed_milestones": 3
+      },
+      "Pct Milestones Completed": 75,
+      "Milestone Names": "MI API Articles Exported 30d,MI API Exports 30d,MI API Exports 30d,MI API Articles Exported 30d",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Ankhiyan Ranjan",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-28",
+      "Account ID": "4c80d5fb-6411-4a5a-8747-f6068227be7e",
+      "Salesforce Opportunity ID": "006PH00000wAavFYAS",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "6ddcb45fzef69z3b4az8544zab094a86b2ec",
       "display_name": null,
       "Objective Name": "(Onboarding) Influencer Marketing",
@@ -129,138 +151,6 @@
       "Objective Created Date": "2026-11-16",
       "Account ID": "61558568-d7fa-45d5-a666-5c5251d33c8c",
       "Salesforce Opportunity ID": "006PH00000ui7jtYAA",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "0e73bf29z6b3fz3a39z871dz0b05f12f486b",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Competitive Benchmarking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 88.888885,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 8
-      },
-      "Pct Milestones Completed": 88.888885,
-      "Milestone Names": ",,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI FB Setup New,HS20 Searches Completed 90D,MI IG Setup New,HS20 Articles Clicked 90D,Mira Studio Usage",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Ankhiyan Ranjan",
-      "CSM Owner": "Jannelle Leong",
-      "Objective Created Date": "2026-11-08",
-      "Account ID": "4515178a-b093-4717-a6a6-df854479fad8",
-      "Salesforce Opportunity ID": "006PH00000rK5mcYAC",
-      "Objective Created By": "ankhiyan.ranjan@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "215c3e93z642fz3150za076z0b85790c2261",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 88.888885,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 8
-      },
-      "Pct Milestones Completed": 88.888885,
-      "Milestone Names": "HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI IG Setup New,MI FB Setup New,HS20 Articles Clicked 90D,,",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Ankhiyan Ranjan",
-      "CSM Owner": "Jannelle Leong",
-      "Objective Created Date": "2026-11-08",
-      "Account ID": "4515178a-b093-4717-a6a6-df854479fad8",
-      "Salesforce Opportunity ID": "006PH00000rK5mcYAC",
-      "Objective Created By": "ankhiyan.ranjan@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "d23dbab9zce73z3fe2zbda4z61a6d885d812",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Executive Reporting & Dashboards",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 100,
-        "number_of_linked_milestones": 4,
-        "number_of_completed_milestones": 4
-      },
-      "Pct Milestones Completed": 100,
-      "Milestone Names": ",,HS20 Searches Completed 90D,HS20 Searches Completed 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Ankhiyan Ranjan",
-      "CSM Owner": "Jannelle Leong",
-      "Objective Created Date": "2026-11-08",
-      "Account ID": "4515178a-b093-4717-a6a6-df854479fad8",
-      "Salesforce Opportunity ID": "006PH00000rK5mcYAC",
-      "Objective Created By": "ankhiyan.ranjan@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "f41cb948z9415z3f4az89b0za284a7ba1246",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Campaign Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 88.888885,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 8
-      },
-      "Pct Milestones Completed": 88.888885,
-      "Milestone Names": ",,HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,MI FB Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI IG Setup New",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Ankhiyan Ranjan",
-      "CSM Owner": "Jannelle Leong",
-      "Objective Created Date": "2026-11-08",
-      "Account ID": "4515178a-b093-4717-a6a6-df854479fad8",
-      "Salesforce Opportunity ID": "006PH00000rK5mcYAC",
-      "Objective Created By": "ankhiyan.ranjan@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "1cd822eezac75z3be4zbe8ez2aefedd12879",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Ankhiyan Ranjan",
-      "CSM Owner": "Jannelle Leong",
-      "Objective Created Date": "2026-10-29",
-      "Account ID": "4515178a-b093-4717-a6a6-df854479fad8",
-      "Salesforce Opportunity ID": "006PH00000rK5mcYAC",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "6beb27b1zc0d7z3b98za3f9z0490b0c28ed8",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Ankhiyan Ranjan",
-      "CSM Owner": "Jannelle Leong",
-      "Objective Created Date": "2026-10-29",
-      "Account ID": "4515178a-b093-4717-a6a6-df854479fad8",
-      "Salesforce Opportunity ID": "006PH00000rK5mcYAC",
       "Objective Created By": null,
       "Objective Description": ""
     },
@@ -529,7 +419,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-28T11:51:21.652Z",
-  "total": 24,
+  "fetched_at": "2026-12-29T11:51:12.411Z",
+  "total": 19,
   "im_name": "Ankhiyan Ranjan"
 }
