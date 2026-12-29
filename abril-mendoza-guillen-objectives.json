@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "7bcb82c6z0541z3647zaf35z00f4bdd333f7",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 11.111111,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 1
+      },
+      "Pct Milestones Completed": 11.111111,
+      "Milestone Names": "HS20 Searches Completed 90D,,,HS20 Articles Clicked 90D,,HS20 Articles Clicked 90D,MI IG Setup New,MI FB Setup New,HS20 Searches Completed 90D",
+      "Onboarding Stage": "Onboarding Closure",
+      "Implementation Manager": "Abril Mendoza Guillen",
+      "CSM Owner": "Ellen Silva",
+      "Objective Created Date": "2026-12-28",
+      "Account ID": "3a588bab-2d29-4616-9f9f-06f9de9ecf6b",
+      "Salesforce Opportunity ID": "006PH00000oTWkTYAW",
+      "Objective Created By": "abril.mendoza@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "ab60867az936az378azb40bzbfdea46bd3ed",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -497,7 +519,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
-      "Onboarding Stage": "Client Kickoff",
+      "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Abril Mendoza Guillen",
       "CSM Owner": "Ellen Silva",
       "Objective Created Date": "2026-11-14",
@@ -507,7 +529,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-28T11:51:21.652Z",
-  "total": 23,
+  "fetched_at": "2026-12-29T11:51:12.411Z",
+  "total": 24,
   "im_name": "Abril Mendoza Guillen"
 }
