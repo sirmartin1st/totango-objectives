@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "0c67f4b9z471cz3b15zb6c1z0e66d486d382",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Brand Monitoring",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 33.333332,
+        "number_of_linked_milestones": 9,
+        "number_of_completed_milestones": 3
+      },
+      "Pct Milestones Completed": 33.333332,
+      "Milestone Names": ",HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI IG Setup New,MI FB Setup New,HS20 Articles Clicked 90D,",
+      "Onboarding Stage": "Adoption",
+      "Implementation Manager": "Abril Mendoza Guillen",
+      "CSM Owner": "Antonia Spencer",
+      "Objective Created Date": "2026-12-29",
+      "Account ID": "cbe19bf4-6650-4cfc-9ede-fde8835c4b42",
+      "Salesforce Opportunity ID": "006PH00000vPOG2YAO",
+      "Objective Created By": "abril.mendoza@meltwater.com",
+      "Objective Description": ""
+    },
+    {
       "objective_id": "7bcb82c6z0541z3647zaf35z00f4bdd333f7",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -117,11 +139,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 22.222221,
+        "percentage_of_completed_milestones": 33.333332,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 2
+        "number_of_completed_milestones": 3
       },
-      "Pct Milestones Completed": 22.222221,
+      "Pct Milestones Completed": 33.333332,
       "Milestone Names": ",MI FB Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI IG Setup New,,,HS20 Searches Completed 90D,HS20 Articles Clicked 90D",
       "Onboarding Stage": "Internal Alignment",
       "Implementation Manager": "Abril Mendoza Guillen",
@@ -529,7 +551,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-29T11:51:12.411Z",
-  "total": 24,
+  "fetched_at": "2026-12-30T11:51:15.947Z",
+  "total": 25,
   "im_name": "Abril Mendoza Guillen"
 }
