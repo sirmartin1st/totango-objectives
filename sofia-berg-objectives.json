@@ -375,28 +375,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "c15a00d0z29a0z3647z8e1bz60815e3e38f8",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Content Distribution",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 3,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Onboarding Closure",
-      "Implementation Manager": "Sofia ?berg",
-      "CSM Owner": "Jakob Holst",
-      "Objective Created Date": "2026-10-30",
-      "Account ID": "3d557857-2e70-4c5c-9ddd-8215f1cb3415",
-      "Salesforce Opportunity ID": "006PH00000njAdJYAU",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "861e96c6zde00z31fbzbd10zfb05f7c6cea4",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -529,7 +507,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-29T11:51:12.411Z",
-  "total": 24,
+  "fetched_at": "2026-12-30T11:51:15.947Z",
+  "total": 23,
   "im_name": "Sofia ?berg"
 }
