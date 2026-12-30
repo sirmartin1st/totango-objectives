@@ -13,7 +13,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Alison Mowry",
       "CSM Owner": "Owen Tracy",
       "Objective Created Date": "2026-12-17",
@@ -35,7 +35,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Adoption",
       "Implementation Manager": "Alison Mowry",
       "CSM Owner": "Owen Tracy",
       "Objective Created Date": "2026-12-16",
@@ -375,28 +375,6 @@
       "Objective Description": ""
     },
     {
-      "objective_id": "dbcfdb43zf591z33e4zaccazea6454224396",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": ",HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
-      "Onboarding Stage": "Adoption",
-      "Implementation Manager": "Alison Mowry",
-      "CSM Owner": "Nikita Sharma",
-      "Objective Created Date": "2026-11-02",
-      "Account ID": "d6ce79fc-4952-4171-be7e-900660029caf",
-      "Salesforce Opportunity ID": "006PH00000tjakdYAA",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
       "objective_id": "1ba0eee0zd0f9z3197zb47aza7db8b7dd91f",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -595,7 +573,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-29T11:51:12.411Z",
-  "total": 27,
+  "fetched_at": "2026-12-30T11:51:15.947Z",
+  "total": 26,
   "im_name": "Alison Mowry"
 }
