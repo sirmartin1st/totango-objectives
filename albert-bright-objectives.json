@@ -13,7 +13,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": ",Total Num Workshop Registrations ALL TIME,MI Created Searches,users in community,Nbr of MI users Active 30d,MI Daily Digest Sent,MI Created Dashboards",
-      "Onboarding Stage": "Client Kickoff",
+      "Onboarding Stage": "Setup",
       "Implementation Manager": "Albert Bright",
       "CSM Owner": "Ashley Rocchio",
       "Objective Created Date": "2026-12-28",
@@ -227,11 +227,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 44.444443,
+        "percentage_of_completed_milestones": 55.555557,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 4
+        "number_of_completed_milestones": 5
       },
-      "Pct Milestones Completed": 44.444443,
+      "Pct Milestones Completed": 55.555557,
       "Milestone Names": ",,,MI IG Setup New,MI FB Setup New,HS20 Articles Clicked 90D,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,HS20 Searches Completed 90D",
       "Onboarding Stage": "Training",
       "Implementation Manager": "Albert Bright",
@@ -1553,7 +1553,7 @@
       },
       "Pct Milestones Completed": 66.666664,
       "Milestone Names": "HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D,,HS20 Articles Clicked 90D,,",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Albert Bright",
       "CSM Owner": "Thomas Moore",
       "Objective Created Date": "2026-12-01",
@@ -1575,78 +1575,12 @@
       },
       "Pct Milestones Completed": 71.42857,
       "Milestone Names": "Nbr of MI users Active 30d,users in community,,MI Created Searches,Total Num Workshop Registrations ALL TIME,MI Created Dashboards,MI Daily Digest Sent",
-      "Onboarding Stage": "Training",
+      "Onboarding Stage": "Onboarding Closure",
       "Implementation Manager": "Albert Bright",
       "CSM Owner": "Thomas Moore",
       "Objective Created Date": "2026-12-01",
       "Account ID": "f9b00099-1790-4b1b-9a9a-65a9d5a58839",
       "Salesforce Opportunity ID": "006PH00000wYBPSYA4",
-      "Objective Created By": "albert.bright@meltwater.com",
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "5e275766z343fz3615z88c8z586eab9e3c5c",
-      "display_name": null,
-      "Objective Name": "(Onboarding) AI Visibility Tracking",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
-        "number_of_linked_milestones": 1,
-        "number_of_completed_milestones": 0
-      },
-      "Pct Milestones Completed": 0,
-      "Milestone Names": "",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Albert Bright",
-      "CSM Owner": "Camila Henriquez",
-      "Objective Created Date": "2026-11-24",
-      "Account ID": "30a71c42-6a70-46e6-8141-a856e77fdfb0",
-      "Salesforce Opportunity ID": "006PH00000wTgNRYA0",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "6b7f9ae0z705bz3790z9195z470189eb1f04",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Media Relations Management",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 60,
-        "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 3
-      },
-      "Pct Milestones Completed": 60,
-      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Albert Bright",
-      "CSM Owner": "Camila Henriquez",
-      "Objective Created Date": "2026-11-24",
-      "Account ID": "30a71c42-6a70-46e6-8141-a856e77fdfb0",
-      "Salesforce Opportunity ID": "006PH00000wTgNRYA0",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "c0d92f61z9bd7z35e8z871ezd7196f1f9f49",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Brand Monitoring",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 77.77778,
-        "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 7
-      },
-      "Pct Milestones Completed": 77.77778,
-      "Milestone Names": "MI FB Setup New,MI IG Setup New,HS20 Searches Completed 90D,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,,,,HS20 Articles Clicked 90D",
-      "Onboarding Stage": "Setup",
-      "Implementation Manager": "Albert Bright",
-      "CSM Owner": "Camila Henriquez",
-      "Objective Created Date": "2026-11-24",
-      "Account ID": "30a71c42-6a70-46e6-8141-a856e77fdfb0",
-      "Salesforce Opportunity ID": "006PH00000wTgNRYA0",
       "Objective Created By": "albert.bright@meltwater.com",
       "Objective Description": ""
     },
@@ -1849,7 +1783,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-29T11:51:12.411Z",
-  "total": 84,
+  "fetched_at": "2026-12-30T11:51:15.947Z",
+  "total": 81,
   "im_name": "Albert Bright"
 }
