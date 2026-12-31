@@ -1,29 +1,7 @@
 {
   "objectives": [
     {
-      "objective_id": "e58bdc92zb8e9z36a7zacaezbc493c8c881d",
-      "display_name": null,
-      "Objective Name": "(Onboarding) Data Connections & Integrations",
-      "Objective Status": "1",
-      "Milestones Progress": {
-        "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 75,
-        "number_of_linked_milestones": 4,
-        "number_of_completed_milestones": 3
-      },
-      "Pct Milestones Completed": 75,
-      "Milestone Names": "MI API Exports 30d,MI API Articles Exported 30d,MI API Articles Exported 30d,MI API Exports 30d",
-      "Onboarding Stage": "Training",
-      "Implementation Manager": "Maria Tavares",
-      "CSM Owner": "Owen Tracy",
-      "Objective Created Date": "2026-12-09",
-      "Account ID": "54760a13-0960-4777-ae6e-ad0dced74e20",
-      "Salesforce Opportunity ID": "006PH00000rU046YAC",
-      "Objective Created By": null,
-      "Objective Description": ""
-    },
-    {
-      "objective_id": "4d8fa5b5z409fz32aezb1b1zac6bfcf291a8",
+      "objective_id": "13525218z5e29z311azad01z06712909d495",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
       "Objective Status": "1",
@@ -34,18 +12,18 @@
         "number_of_completed_milestones": 0
       },
       "Pct Milestones Completed": 0,
-      "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
-      "Onboarding Stage": "Training",
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,",
+      "Onboarding Stage": null,
       "Implementation Manager": "Maria Tavares",
-      "CSM Owner": "Owen Tracy",
-      "Objective Created Date": "2026-11-18",
-      "Account ID": "54760a13-0960-4777-ae6e-ad0dced74e20",
-      "Salesforce Opportunity ID": "006PH00000rU046YAC",
+      "CSM Owner": "Josh Paradise",
+      "Objective Created Date": "2026-12-30",
+      "Account ID": "6d917800-3f63-4000-9696-a8b7af4a4955",
+      "Salesforce Opportunity ID": "006PH00000xaYFhYAM",
       "Objective Created By": null,
       "Objective Description": ""
     },
     {
-      "objective_id": "ba6840b0z12e1z3038z8befz4f1d6436f915",
+      "objective_id": "60a00255ze093z34c4za255z55f707a6f004",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
       "Objective Status": "1",
@@ -56,18 +34,18 @@
         "number_of_completed_milestones": 0
       },
       "Pct Milestones Completed": 0,
-      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
-      "Onboarding Stage": "Training",
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
       "Implementation Manager": "Maria Tavares",
-      "CSM Owner": "Owen Tracy",
-      "Objective Created Date": "2026-11-18",
-      "Account ID": "54760a13-0960-4777-ae6e-ad0dced74e20",
-      "Salesforce Opportunity ID": "006PH00000rU046YAC",
+      "CSM Owner": "Josh Paradise",
+      "Objective Created Date": "2026-12-30",
+      "Account ID": "6d917800-3f63-4000-9696-a8b7af4a4955",
+      "Salesforce Opportunity ID": "006PH00000xaYFhYAM",
       "Objective Created By": null,
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-23T11:51:12.800Z",
-  "total": 3,
+  "fetched_at": "2026-12-31T11:51:15.191Z",
+  "total": 2,
   "im_name": "Maria Tavares"
 }
