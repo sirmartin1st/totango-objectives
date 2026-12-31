@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "aea09cceza895z31cdzaf4ez91e41f08ed6d",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Alejandra Arismendi",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-30",
+      "Account ID": "bf07b7e4-9c8d-4909-8f0f-cc5c7f156b76",
+      "Salesforce Opportunity ID": "006PH00000u7Y6SYAU",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "460e10d8z5e1az3936za770z45c78456a6d9",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -15,7 +37,7 @@
       "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
       "Onboarding Stage": null,
       "Implementation Manager": "Alejandra Arismendi",
-      "CSM Owner": null,
+      "CSM Owner": "R?my Da Costa",
       "Objective Created Date": "2026-12-21",
       "Account ID": "1e75f3ec-a512-4e7e-8b8b-1e810ef18964",
       "Salesforce Opportunity ID": "006PH00000wfzfdYAA",
@@ -37,7 +59,7 @@
       "Milestone Names": "",
       "Onboarding Stage": null,
       "Implementation Manager": "Alejandra Arismendi",
-      "CSM Owner": null,
+      "CSM Owner": "R?my Da Costa",
       "Objective Created Date": "2026-12-21",
       "Account ID": "1e75f3ec-a512-4e7e-8b8b-1e810ef18964",
       "Salesforce Opportunity ID": "006PH00000wfzfdYAA",
@@ -155,7 +177,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-30T11:51:15.947Z",
-  "total": 7,
+  "fetched_at": "2026-12-31T11:51:15.191Z",
+  "total": 8,
   "im_name": "Alejandra Arismendi"
 }
