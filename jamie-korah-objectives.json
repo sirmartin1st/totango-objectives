@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "290d7493z2fb9z35cazbde6z27afb3456849",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Jamie Korah",
+      "CSM Owner": "Maria Maceikianec",
+      "Objective Created Date": "2026-12-30",
+      "Account ID": "2ed1c4f0-cd4f-40a0-9151-64c73c151e33",
+      "Salesforce Opportunity ID": "006PH00000thzwbYAA",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "23bdca8cz0136z3717z980bz5f68a3349084",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -287,7 +309,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-30T11:51:15.947Z",
-  "total": 13,
+  "fetched_at": "2026-12-31T11:51:15.191Z",
+  "total": 14,
   "im_name": "Jamie Korah"
 }
