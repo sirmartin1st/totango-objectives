@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "407c5d3bz2446z3d8azb28aza66a89937ec2",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Ma Concepcion Zapanta",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "828b7114-30e5-4faf-9111-de7f622f5b89",
+      "Salesforce Opportunity ID": "006PH00000wmFBRYA2",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "bb48a3a5z3977z389fzb788z0b46db2e50e0",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -67,7 +89,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-30T11:51:15.947Z",
-  "total": 3,
+  "fetched_at": "2026-12-31T11:51:15.191Z",
+  "total": 4,
   "im_name": "Ma Concepcion Zapanta"
 }
