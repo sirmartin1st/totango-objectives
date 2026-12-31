@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "2d28ab1aza80ez3756z8477z081ad52ff778",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 33.333332,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 1
+      },
+      "Pct Milestones Completed": 33.333332,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Sabhari Bala",
+      "CSM Owner": "Lizzie Cooper",
+      "Objective Created Date": "2026-12-30",
+      "Account ID": "578f5e7e-1215-4f5f-8888-3f37c753fa34",
+      "Salesforce Opportunity ID": "006PH00000qLPWvYAO",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "56de80d4ze6a5z3273z9c2az5bf40ea6bf24",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Sabhari Bala",
+      "CSM Owner": "Lizzie Cooper",
+      "Objective Created Date": "2026-12-30",
+      "Account ID": "578f5e7e-1215-4f5f-8888-3f37c753fa34",
+      "Salesforce Opportunity ID": "006PH00000qLPWvYAO",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "81c8ee97ze7c6z3343z9c3cz96f87fdc5ce6",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -221,7 +265,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-30T11:51:15.947Z",
-  "total": 10,
+  "fetched_at": "2026-12-31T11:51:15.191Z",
+  "total": 12,
   "im_name": "Sabhari Bala"
 }
