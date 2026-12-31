@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "51401e99zc749z3163za3ddzda2de0bcb919",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Alison Mowry",
+      "CSM Owner": "Owen Tracy",
+      "Objective Created Date": "2026-12-30",
+      "Account ID": "38e28054-4e1a-43e3-90d0-b8d18a1a43f0",
+      "Salesforce Opportunity ID": "006PH00000uPgdKYAS",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "b6077c39z8fddz39d3z828az6648c1157940",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Alison Mowry",
+      "CSM Owner": "Owen Tracy",
+      "Objective Created Date": "2026-12-30",
+      "Account ID": "38e28054-4e1a-43e3-90d0-b8d18a1a43f0",
+      "Salesforce Opportunity ID": "006PH00000uPgdKYAS",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "c0e7b4eaz2a9cz30a4z8c3az845d0a7e0f82",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -425,11 +469,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
+        "percentage_of_completed_milestones": 20,
         "number_of_linked_milestones": 5,
-        "number_of_completed_milestones": 0
+        "number_of_completed_milestones": 1
       },
-      "Pct Milestones Completed": 0,
+      "Pct Milestones Completed": 20,
       "Milestone Names": ",HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
       "Onboarding Stage": "Adoption",
       "Implementation Manager": "Alison Mowry",
@@ -573,7 +617,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-30T11:51:15.947Z",
-  "total": 26,
+  "fetched_at": "2026-12-31T11:51:15.191Z",
+  "total": 28,
   "im_name": "Alison Mowry"
 }
