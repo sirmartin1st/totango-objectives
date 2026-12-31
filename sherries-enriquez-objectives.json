@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "80857808z6e87z32c0zbb74z6a58c58477f7",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Influencer Marketing",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 28.571428,
+        "number_of_linked_milestones": 7,
+        "number_of_completed_milestones": 2
+      },
+      "Pct Milestones Completed": 28.571428,
+      "Milestone Names": ",HS20 Klear Campaigns Opened 90D,HS20 Klear Influencer Profiles Viewed 90D,,HS20 Klear Influencer Profiles Viewed 90D,Klear eCommerce Connected Nbr,HS20 Klear Campaigns Opened 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Sherries Enriquez",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-30",
+      "Account ID": "fd49661a-41a8-4030-8b0b-0691db4ac74e",
+      "Salesforce Opportunity ID": "006PH00000xPm13YAC",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "f048bd45z8301z3a0bz93edz319ba0728c0b",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -23,7 +45,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-30T11:51:15.947Z",
-  "total": 1,
+  "fetched_at": "2026-12-31T11:51:15.191Z",
+  "total": 2,
   "im_name": "Sherries Enriquez"
 }
