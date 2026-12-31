@@ -1,6 +1,72 @@
 {
   "objectives": [
     {
+      "objective_id": "6a4ee7a2zba69z3f4ezb914z05328e46cac0",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Zahrah Dungarwalla",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-30",
+      "Account ID": "39cf2ad5-92ee-4171-8d0d-34c6c8dcca11",
+      "Salesforce Opportunity ID": "006PH00000jrBReYAM",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "917751a6zcf2fz3a3azb0a7z834dbc4b36a5",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Zahrah Dungarwalla",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-30",
+      "Account ID": "39cf2ad5-92ee-4171-8d0d-34c6c8dcca11",
+      "Salesforce Opportunity ID": "006PH00000jrBReYAM",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "f46af5fbzde81z31d8z9f04zd2bca0f01657",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Influencer Marketing",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 7,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",Klear eCommerce Connected Nbr,HS20 Klear Campaigns Opened 90D,,HS20 Klear Campaigns Opened 90D,HS20 Klear Influencer Profiles Viewed 90D,HS20 Klear Influencer Profiles Viewed 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Zahrah Dungarwalla",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-30",
+      "Account ID": "39cf2ad5-92ee-4171-8d0d-34c6c8dcca11",
+      "Salesforce Opportunity ID": "006PH00000jrBReYAM",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "3e3585f3zc0cfz319ez8960z1e84f0927643",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -133,7 +199,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-30T11:51:15.947Z",
-  "total": 6,
+  "fetched_at": "2026-12-31T11:51:15.191Z",
+  "total": 9,
   "im_name": "Zahrah Dungarwalla"
 }
