@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "be9562dez599ez3548z8291z079fafeb5e9b",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Data Connections & Integrations",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 50,
+        "number_of_linked_milestones": 4,
+        "number_of_completed_milestones": 2
+      },
+      "Pct Milestones Completed": 50,
+      "Milestone Names": "MI API Articles Exported 30d,MI API Exports 30d,MI API Exports 30d,MI API Articles Exported 30d",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Ankhiyan Ranjan",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-30",
+      "Account ID": "d67296b9-090f-4d0d-a7a7-60df10d2b2d5",
+      "Salesforce Opportunity ID": "006PH00000wxyJhYAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "6bcd37e5z8293z3227zbf20zf9202256669c",
       "display_name": null,
       "Objective Name": "(Onboarding) Data Connections & Integrations",
@@ -419,7 +441,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-30T11:51:15.947Z",
-  "total": 19,
+  "fetched_at": "2026-12-31T11:51:15.191Z",
+  "total": 20,
   "im_name": "Ankhiyan Ranjan"
 }
