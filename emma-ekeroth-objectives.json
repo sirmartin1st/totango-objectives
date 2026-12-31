@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "a8a68cb0ze89az3be3zaa8fz3e292f66a9ee",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Emma Ekeroth",
+      "CSM Owner": "Will Swift",
+      "Objective Created Date": "2026-12-30",
+      "Account ID": "64beb37f-dcf0-4d3d-b7b7-44de8b79e6e4",
+      "Salesforce Opportunity ID": "006PH00000sR3QvYAK",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "04bf349czf5c5z3935zb316z2278261d2402",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -145,7 +167,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": ",HS20 Articles Clicked 90D,HS20 Searches Completed 90D,HS20 Searches Completed 90D,,,MI FB Setup New,MI IG Setup New,HS20 Articles Clicked 90D",
-      "Onboarding Stage": null,
+      "Onboarding Stage": "Internal Alignment",
       "Implementation Manager": "Emma Ekeroth",
       "CSM Owner": "Mike Mauldin",
       "Objective Created Date": "2026-12-29",
@@ -321,7 +343,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "",
-      "Onboarding Stage": null,
+      "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Emma Ekeroth",
       "CSM Owner": "Will Swift",
       "Objective Created Date": "2026-12-14",
@@ -431,7 +453,7 @@
       },
       "Pct Milestones Completed": 11.111111,
       "Milestone Names": "HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,,,MI FB Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI IG Setup New",
-      "Onboarding Stage": null,
+      "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Emma Ekeroth",
       "CSM Owner": "Will Swift",
       "Objective Created Date": "2026-12-14",
@@ -1013,7 +1035,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-30T11:51:15.947Z",
-  "total": 46,
+  "fetched_at": "2026-12-31T11:51:15.191Z",
+  "total": 47,
   "im_name": "Emma Ekeroth"
 }
