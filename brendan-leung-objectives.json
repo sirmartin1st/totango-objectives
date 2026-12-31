@@ -1,6 +1,116 @@
 {
   "objectives": [
     {
+      "objective_id": "9aba4bd3za5e1z3c41z8a14z21cfbc66c227",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Brendan Leung",
+      "CSM Owner": "Miranda Mart",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "84525a86-8fd5-4cbc-8080-da04029b4598",
+      "Salesforce Opportunity ID": "006PH00000wNhu6YAC",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "a8e89db9zd918z3a72zac70z1245e3ba1c69",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Brendan Leung",
+      "CSM Owner": "Miranda Mart",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "84525a86-8fd5-4cbc-8080-da04029b4598",
+      "Salesforce Opportunity ID": "006PH00000wNhu6YAC",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "3e24a31fz1726z3663zb03czc30cede6785d",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Influencer Marketing",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 7,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Klear Influencer Profiles Viewed 90D,Klear eCommerce Connected Nbr,HS20 Klear Campaigns Opened 90D,,HS20 Klear Campaigns Opened 90D,HS20 Klear Influencer Profiles Viewed 90D,",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Brendan Leung",
+      "CSM Owner": "Natascha Woodard",
+      "Objective Created Date": "2026-12-30",
+      "Account ID": "86b06857-e27a-4ebe-8848-bdc6f865d14e",
+      "Salesforce Opportunity ID": "006PH00000w6dDOYAY",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "8ac6fdc1zb183z310dz8409z579b8668354a",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Brendan Leung",
+      "CSM Owner": "Nathan Roshelli",
+      "Objective Created Date": "2026-12-30",
+      "Account ID": "1195916e-38d9-4595-adad-bb506f357293",
+      "Salesforce Opportunity ID": "006PH00000x8MNxYAM",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "ee638ba8z302bz36c9zb657z92d06ae7abd5",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Brendan Leung",
+      "CSM Owner": "Nathan Roshelli",
+      "Objective Created Date": "2026-12-30",
+      "Account ID": "1195916e-38d9-4595-adad-bb506f357293",
+      "Salesforce Opportunity ID": "006PH00000x8MNxYAM",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "484e60a9z1133z36f4za8ecz34bcde5a6a94",
       "display_name": null,
       "Objective Name": "(Onboarding) Data Connections & Integrations",
@@ -485,7 +595,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-30T11:51:15.947Z",
-  "total": 22,
+  "fetched_at": "2026-12-31T11:51:15.191Z",
+  "total": 27,
   "im_name": "Brendan Leung"
 }
