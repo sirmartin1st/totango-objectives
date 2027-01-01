@@ -1,6 +1,138 @@
 {
   "objectives": [
     {
+      "objective_id": "18f1211fz5622z34cdz8876zeab15a3c9020",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Emma Ekeroth",
+      "CSM Owner": "Sharlene Wenner",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "aa436efd-1847-4dfd-94d4-683a0fc4efb5",
+      "Salesforce Opportunity ID": "006PH00000ruxQHYAY",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "2a385a42z7fcaz32f4z81bdzedfa0a794044",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 20,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 1
+      },
+      "Pct Milestones Completed": 20,
+      "Milestone Names": ",HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Emma Ekeroth",
+      "CSM Owner": "Bryan Bartolome",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "ee63de47-07f6-4999-aded-1f99e2946e6c",
+      "Salesforce Opportunity ID": "006PH00000qZU6wYAG",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "96da1580zc399z3eb3zb6f4zf5dbd29bd999",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Emma Ekeroth",
+      "CSM Owner": "Connor Love",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "5e9d61b4-661d-49b9-9191-33461dd1e0c1",
+      "Salesforce Opportunity ID": "006PH00000sUDNKYA4",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "bfea4466z5396z3805zb589z88aa4b655044",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Emma Ekeroth",
+      "CSM Owner": "Bryan Bartolome",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "ee63de47-07f6-4999-aded-1f99e2946e6c",
+      "Salesforce Opportunity ID": "006PH00000qZU6wYAG",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "e4c9d2ffzae15z3b99za25fz4e32f627a94d",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Emma Ekeroth",
+      "CSM Owner": "Rob Casper",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "6c3e4a74-c99f-4686-8141-1674b01236ef",
+      "Salesforce Opportunity ID": "006PH00000uovIzYAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "fc932defz0a00z3b39z9a02z92109fdb4e65",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Emma Ekeroth",
+      "CSM Owner": "Nathan Roshelli",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "69fb2095-ffa3-4080-bbbb-91f11197489e",
+      "Salesforce Opportunity ID": "006PH00000wb3NJYAY",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "a8a68cb0ze89az3be3zaa8fz3e292f66a9ee",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -35,7 +167,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "MI IG Setup New,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI FB Setup New,,,,HS20 Articles Clicked 90D",
-      "Onboarding Stage": "Internal Alignment",
+      "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Emma Ekeroth",
       "CSM Owner": "Rebecca Mello",
       "Objective Created Date": "2026-12-29",
@@ -51,13 +183,13 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
+        "percentage_of_completed_milestones": 11.111111,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 0
+        "number_of_completed_milestones": 1
       },
-      "Pct Milestones Completed": 0,
+      "Pct Milestones Completed": 11.111111,
       "Milestone Names": ",,MI FB Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI IG Setup New,,HS20 Searches Completed 90D,HS20 Articles Clicked 90D",
-      "Onboarding Stage": "Internal Alignment",
+      "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Emma Ekeroth",
       "CSM Owner": "Nathan Roshelli",
       "Objective Created Date": "2026-12-29",
@@ -79,7 +211,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": "MI FB Setup New,MI IG Setup New,HS20 Articles Clicked 90D,,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,HS20 Searches Completed 90D,,",
-      "Onboarding Stage": null,
+      "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Emma Ekeroth",
       "CSM Owner": "Connor Love",
       "Objective Created Date": "2026-12-29",
@@ -117,13 +249,13 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
+        "percentage_of_completed_milestones": 11.111111,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 0
+        "number_of_completed_milestones": 1
       },
-      "Pct Milestones Completed": 0,
+      "Pct Milestones Completed": 11.111111,
       "Milestone Names": ",,HS20 Articles Clicked 90D,MI FB Setup New,MI IG Setup New,,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,HS20 Searches Completed 90D",
-      "Onboarding Stage": null,
+      "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Emma Ekeroth",
       "CSM Owner": "Connor Love",
       "Objective Created Date": "2026-12-29",
@@ -145,7 +277,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": ",,,HS20 Articles Clicked 90D,HS20 Articles Clicked 90D,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI FB Setup New,MI IG Setup New",
-      "Onboarding Stage": null,
+      "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Emma Ekeroth",
       "CSM Owner": "Nathan Roshelli",
       "Objective Created Date": "2026-12-29",
@@ -189,7 +321,7 @@
       },
       "Pct Milestones Completed": 11.111111,
       "Milestone Names": "HS20 Searches Completed 90D,MI FB Setup New,HS20 Searches Completed 90D,,,,HS20 Articles Clicked 90D,MI IG Setup New,HS20 Articles Clicked 90D",
-      "Onboarding Stage": "Internal Alignment",
+      "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Emma Ekeroth",
       "CSM Owner": "Ron Nocek",
       "Objective Created Date": "2026-12-29",
@@ -205,13 +337,13 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 0,
+        "percentage_of_completed_milestones": 11.111111,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 0
+        "number_of_completed_milestones": 1
       },
-      "Pct Milestones Completed": 0,
+      "Pct Milestones Completed": 11.111111,
       "Milestone Names": ",,HS20 Articles Clicked 90D,HS20 Articles Clicked 90D,Mira Studio Usage,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI IG Setup New,MI FB Setup New",
-      "Onboarding Stage": "Internal Alignment",
+      "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Emma Ekeroth",
       "CSM Owner": "Nathan Roshelli",
       "Objective Created Date": "2026-12-29",
@@ -365,7 +497,7 @@
       },
       "Pct Milestones Completed": 100,
       "Milestone Names": "",
-      "Onboarding Stage": null,
+      "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Emma Ekeroth",
       "CSM Owner": "Bryan Bartolome",
       "Objective Created Date": "2026-12-14",
@@ -409,7 +541,7 @@
       },
       "Pct Milestones Completed": 55.555557,
       "Milestone Names": "HS20 Articles Clicked 90D,,,HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,HS20 Searches Completed 90D,MI IG Setup New,MI FB Setup New",
-      "Onboarding Stage": null,
+      "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Emma Ekeroth",
       "CSM Owner": "Bryan Bartolome",
       "Objective Created Date": "2026-12-14",
@@ -447,11 +579,11 @@
       "Objective Status": "1",
       "Milestones Progress": {
         "number_of_overdue_milestones": 0,
-        "percentage_of_completed_milestones": 11.111111,
+        "percentage_of_completed_milestones": 22.222221,
         "number_of_linked_milestones": 9,
-        "number_of_completed_milestones": 1
+        "number_of_completed_milestones": 2
       },
-      "Pct Milestones Completed": 11.111111,
+      "Pct Milestones Completed": 22.222221,
       "Milestone Names": "HS20 Articles Clicked 90D,,HS20 Searches Completed 90D,,,MI FB Setup New,HS20 Searches Completed 90D,HS20 Articles Clicked 90D,MI IG Setup New",
       "Onboarding Stage": "Client Kickoff",
       "Implementation Manager": "Emma Ekeroth",
@@ -1035,7 +1167,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-31T11:51:15.191Z",
-  "total": 47,
+  "fetched_at": "2027-01-01T11:51:13.937Z",
+  "total": 53,
   "im_name": "Emma Ekeroth"
 }
