@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "10d97127z3589z3ec5zb53az88522dff0f40",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Zahrah Dungarwalla",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "0d4e47ea-f8b8-4f9f-8aca-2552a3580cf4",
+      "Salesforce Opportunity ID": "006PH00000v1tb7YAA",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "4a4686e2za77fz3330z8ad1z0b01955acb56",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Zahrah Dungarwalla",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "0d4e47ea-f8b8-4f9f-8aca-2552a3580cf4",
+      "Salesforce Opportunity ID": "006PH00000v1tb7YAA",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "6a4ee7a2zba69z3f4ezb914z05328e46cac0",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -199,7 +243,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-31T11:51:15.191Z",
-  "total": 9,
+  "fetched_at": "2027-01-01T11:51:13.937Z",
+  "total": 11,
   "im_name": "Zahrah Dungarwalla"
 }
