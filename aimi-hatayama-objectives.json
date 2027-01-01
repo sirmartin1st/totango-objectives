@@ -1,6 +1,94 @@
 {
   "objectives": [
     {
+      "objective_id": "0920b79dzb14az303bz9576zf50d290f30f8",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Aimi Hatayama",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "ac124ecb-6e10-4111-9797-49c758739b60",
+      "Salesforce Opportunity ID": "006PH00000umDUAYA2",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "46b25113za3f1z3bf2z8b15zcfc0a6c0288a",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Aimi Hatayama",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "9c402528-25fc-4868-9353-69eb9186cbf1",
+      "Salesforce Opportunity ID": "006PH00000svDPdYAM",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "59741d8bz0e97z381fzb520zb9297090db3b",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Aimi Hatayama",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "ac124ecb-6e10-4111-9797-49c758739b60",
+      "Salesforce Opportunity ID": "006PH00000umDUAYA2",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "9f0ac8b7z9d98z36e1zb3cezd8dc28eeb593",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Aimi Hatayama",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "9c402528-25fc-4868-9353-69eb9186cbf1",
+      "Salesforce Opportunity ID": "006PH00000svDPdYAM",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "063a36d1zc81az3a4dza1f2zc3c20035c0df",
       "display_name": null,
       "Objective Name": "(Onboarding) Integrated Paid/Earned/Owned Reporting",
@@ -133,7 +221,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-31T11:51:15.191Z",
-  "total": 6,
+  "fetched_at": "2027-01-01T11:51:13.937Z",
+  "total": 10,
   "im_name": "Aimi Hatayama"
 }
