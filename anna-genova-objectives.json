@@ -1,6 +1,72 @@
 {
   "objectives": [
     {
+      "objective_id": "218c5194zf681z386dzb800zd489dd85e555",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Anna Genova",
+      "CSM Owner": "Luken Dalessandro",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "0e2c5d65-5a7f-4222-9cdc-f73faba69764",
+      "Salesforce Opportunity ID": "006PH00000wOABJYA4",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "46fbfe37z7ce5z3d8aza3edz834a77d27ffc",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Data Connections & Integrations",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 50,
+        "number_of_linked_milestones": 4,
+        "number_of_completed_milestones": 2
+      },
+      "Pct Milestones Completed": 50,
+      "Milestone Names": "MI API Exports 30d,MI API Exports 30d,MI API Articles Exported 30d,MI API Articles Exported 30d",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Anna Genova",
+      "CSM Owner": "Sarah Price",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "c10628a4-afb3-4515-9757-1392f12aceec",
+      "Salesforce Opportunity ID": "006PH00000ucs5ZYAQ",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "77dabfacz06cdz3143zb4a0z1f02c44ebf7d",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Anna Genova",
+      "CSM Owner": "Luken Dalessandro",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "0e2c5d65-5a7f-4222-9cdc-f73faba69764",
+      "Salesforce Opportunity ID": "006PH00000wOABJYA4",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "4fde7b56zc83ez30f9z8480zde575d2abb17",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -815,7 +881,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-31T11:51:15.191Z",
-  "total": 37,
+  "fetched_at": "2027-01-01T11:51:13.937Z",
+  "total": 40,
   "im_name": "Anna Genova"
 }
