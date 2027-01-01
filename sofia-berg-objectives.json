@@ -1,6 +1,94 @@
 {
   "objectives": [
     {
+      "objective_id": "6479ead8zb417z352cza45dz6c225dcb7902",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 40,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 2
+      },
+      "Pct Milestones Completed": 40,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Sofia ?berg",
+      "CSM Owner": "Riikka Viitanen",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "d0787919-fdea-4050-bebe-95ee9e58f133",
+      "Salesforce Opportunity ID": "006PH00000tdykbYAA",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "c5da345cz359fz332azac23zb578aa2e91f5",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Sofia ?berg",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "5fe8364a-c107-4bdb-aeee-44bd7e4e6ac6",
+      "Salesforce Opportunity ID": "006PH00000uNmrhYAC",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "dadb750bz0f10z3774z9c09za6914e9e214f",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Sofia ?berg",
+      "CSM Owner": "David Samuelsson",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "0cc8764b-70ac-42c2-b676-f3a9348544fb",
+      "Salesforce Opportunity ID": "006Rf00000PxPNOIA3",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "ff15530cz3adbz34b6z9cf8z8f20cf6acc5f",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Sofia ?berg",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "b70e8196-0ec5-4c4c-90d0-9e9644021cfc",
+      "Salesforce Opportunity ID": "006PH00000vN1c5YAC",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "1be6dbb0zf946z3360z9be7z9086eb748337",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -507,7 +595,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-31T11:51:15.191Z",
-  "total": 23,
+  "fetched_at": "2027-01-01T11:51:13.937Z",
+  "total": 27,
   "im_name": "Sofia ?berg"
 }
