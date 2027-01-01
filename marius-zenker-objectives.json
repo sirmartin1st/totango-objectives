@@ -1,6 +1,292 @@
 {
   "objectives": [
     {
+      "objective_id": "0f83b620z3b95z3cf0z96e6z471bd29f49aa",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Marius Zenker",
+      "CSM Owner": "Franziska Adelmann",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "a96b576b-0828-4868-b434-a91c571f8071",
+      "Salesforce Opportunity ID": "006PH00000t2AWfYAM",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "31d270a7z3687z36c3z997bzaf642e9a67e9",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Marius Zenker",
+      "CSM Owner": "Theda Jeinsen",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "81738012-ff3b-4c0c-b6f6-ec7973a27434",
+      "Salesforce Opportunity ID": "006PH00000l6rHuYAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "35d733fez229ez3489z8335za37e4dede4f6",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Marius Zenker",
+      "CSM Owner": "Vanessa Viertel",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "6eb22233-e2df-4202-9f1f-b26999e22665",
+      "Salesforce Opportunity ID": "006PH00000vQzLZYA0",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "456052a5z7c32z35cdz80c3z0e65821eb847",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Marius Zenker",
+      "CSM Owner": "Theda Jeinsen",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "81738012-ff3b-4c0c-b6f6-ec7973a27434",
+      "Salesforce Opportunity ID": "006PH00000l6rHuYAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "4a348032zc26ez3afazb758z08258349363c",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Marius Zenker",
+      "CSM Owner": "Vanessa Viertel",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "6f84f3a9-ef75-4f1f-bd3d-cfb7f1a4e399",
+      "Salesforce Opportunity ID": "006PH00000qJD3dYAG",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "54127e6ezacf6z3d08z911az78dbb23fe595",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Marius Zenker",
+      "CSM Owner": "Franziska Adelmann",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "a96b576b-0828-4868-b434-a91c571f8071",
+      "Salesforce Opportunity ID": "006PH00000t2AWfYAM",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "6e7e8740zd320z334fza495z74bd788049b8",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Marius Zenker",
+      "CSM Owner": "Franziska Adelmann",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "8b0fee13-372f-4191-a262-c8fcb323352e",
+      "Salesforce Opportunity ID": "006PH00000s0YH8YAM",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "9893c401zb8a9z3039zae52zc8ac0b47c14b",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,,HS20 Media List Updates 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Marius Zenker",
+      "CSM Owner": "Vanessa Viertel",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "6eb22233-e2df-4202-9f1f-b26999e22665",
+      "Salesforce Opportunity ID": "006PH00000vQzLZYA0",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "9f882e15za792z3705z8192ze6ae1e7ef332",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Marius Zenker",
+      "CSM Owner": "Franziska Adelmann",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "77646ae8-4b8a-4bbb-9393-408e8232f085",
+      "Salesforce Opportunity ID": "006PH00000olxPeYAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "a8bac094z4d32z31bdz923fz1ad8c4b69109",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Marius Zenker",
+      "CSM Owner": "Theda Jeinsen",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "33d81ad8-409b-4b2b-aa6a-b0590d160a6f",
+      "Salesforce Opportunity ID": "006PH00000kutQjYAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "dc81c5dfz3b3cz3f28zadb9zf9408d0f7d82",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Marius Zenker",
+      "CSM Owner": "Theda Jeinsen",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "33d81ad8-409b-4b2b-aa6a-b0590d160a6f",
+      "Salesforce Opportunity ID": "006PH00000kutQjYAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "dd18e761za327z328bzb98ez671d42c83ee6",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Marius Zenker",
+      "CSM Owner": "Vanessa Viertel",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "6f84f3a9-ef75-4f1f-bd3d-cfb7f1a4e399",
+      "Salesforce Opportunity ID": "006PH00000qJD3dYAG",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "e714dce4zc3dez38b0z9149z1b6a97f18785",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Marius Zenker",
+      "CSM Owner": "Franziska Adelmann",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "77646ae8-4b8a-4bbb-9393-408e8232f085",
+      "Salesforce Opportunity ID": "006PH00000olxPeYAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "5afbbe16z3e45z3cdfz8c18zfdb70f738dad",
       "display_name": null,
       "Objective Name": "(Onboarding) Brand Monitoring",
@@ -287,7 +573,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-31T11:51:15.191Z",
-  "total": 13,
+  "fetched_at": "2027-01-01T11:51:13.937Z",
+  "total": 26,
   "im_name": "Marius Zenker"
 }
