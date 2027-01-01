@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "bd263534zea38z3762za188z2e8375d721e3",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Maria Tavares",
+      "CSM Owner": "Josh Paradise",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "6d917800-3f63-4000-9696-a8b7af4a4955",
+      "Salesforce Opportunity ID": "006PH00000xaYFhYAM",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "13525218z5e29z311azad01z06712909d495",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -45,7 +67,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-31T11:51:15.191Z",
-  "total": 2,
+  "fetched_at": "2027-01-01T11:51:13.937Z",
+  "total": 3,
   "im_name": "Maria Tavares"
 }
