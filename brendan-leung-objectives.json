@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "21d4cae8z6273z3d2czad4fz0bbb746f64d2",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Brendan Leung",
+      "CSM Owner": "Alyson Harrington",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "e6b11c2b-bf0f-4ccc-87c7-3a346deb20f1",
+      "Salesforce Opportunity ID": "006PH00000tVOO9YAO",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "9aba4bd3za5e1z3c41z8a14z21cfbc66c227",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -595,7 +617,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-31T11:51:15.191Z",
-  "total": 27,
+  "fetched_at": "2027-01-01T11:51:13.937Z",
+  "total": 28,
   "im_name": "Brendan Leung"
 }
