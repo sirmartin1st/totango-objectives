@@ -1,0 +1,183 @@
+{
+  "objectives": [
+    {
+      "objective_id": "20de2ff2zdce9z36a5zba54z8fbe8ddf00ed",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Nicki Zietsman",
+      "CSM Owner": "Helena Herzberg",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "36ca1595-ff41-40c0-9515-c35e2ddbdf0e",
+      "Salesforce Opportunity ID": "006PH00000vltzVYAQ",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "21f6391fz86c8z3d83z8413z5d79e2652cd6",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Nicki Zietsman",
+      "CSM Owner": "Katja Gottfried",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "7811684e-ff99-41b1-a6e6-7125475fb543",
+      "Salesforce Opportunity ID": "006PH00000xKh0QYAS",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "331d99d3z42bbz3c0bz8e9cz575d949cf237",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Nicki Zietsman",
+      "CSM Owner": "Katja Gottfried",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "7811684e-ff99-41b1-a6e6-7125475fb543",
+      "Salesforce Opportunity ID": "006PH00000xKh0QYAS",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "452d2ff1zc22ez390az87afzc80d1ceb8ff8",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Nicki Zietsman",
+      "CSM Owner": "Vanessa Viertel",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "6b2e9247-c0bd-4fdf-bcfc-fec5806f09fb",
+      "Salesforce Opportunity ID": "006PH00000uGNTRYA4",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "463ed91bz8097z30edzadd4ze58cd3860394",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Nicki Zietsman",
+      "CSM Owner": "Helena Herzberg",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "36ca1595-ff41-40c0-9515-c35e2ddbdf0e",
+      "Salesforce Opportunity ID": "006PH00000vltzVYAQ",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "ce41d992z07abz3467zaf7cze7f9b76b976a",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Nicki Zietsman",
+      "CSM Owner": "Vanessa Viertel",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "6b2e9247-c0bd-4fdf-bcfc-fec5806f09fb",
+      "Salesforce Opportunity ID": "006PH00000uGNTRYA4",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "d2741e38z9b58z3390z8cc9zb8522826aad7",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Nicki Zietsman",
+      "CSM Owner": "Helena Ossanna",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "8d67f4e1-efae-4d5d-b434-979e0cd50b65",
+      "Salesforce Opportunity ID": "006PH00000sIc9NYAS",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "f3f8f076zcf1dz31d1za52dze86043a16ca5",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Nicki Zietsman",
+      "CSM Owner": "Vanessa Viertel",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "40311ad4-652f-4181-9494-2c01c3375561",
+      "Salesforce Opportunity ID": "006PH00000rxMdtYAE",
+      "Objective Created By": null,
+      "Objective Description": ""
+    }
+  ],
+  "fetched_at": "2027-01-01T11:51:13.937Z",
+  "total": 8,
+  "im_name": "Nicki Zietsman"
+}
