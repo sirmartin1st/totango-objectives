@@ -1,6 +1,116 @@
 {
   "objectives": [
     {
+      "objective_id": "1893dc23z5f0fz349fz9c47z2bcc235b810d",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Ankhiyan Ranjan",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "0c445857-5d90-4454-bc3c-03a718812bbf",
+      "Salesforce Opportunity ID": "006PH00000oVjorYAC",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "1e82c807z0e94z3c1az8318z6e8972309d69",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Ankhiyan Ranjan",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "095a2a44-8827-48f8-b979-8c63d497ce11",
+      "Salesforce Opportunity ID": "006PH00000thNJRYA2",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "3d95bce4ze5d9z356aza5eaz427831d5c88c",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Ankhiyan Ranjan",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "0c445857-5d90-4454-bc3c-03a718812bbf",
+      "Salesforce Opportunity ID": "006PH00000oVjorYAC",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "c4eb5ec6zb812z3f50za02bzb4d40f7fe35c",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Ankhiyan Ranjan",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "0c445857-5d90-4454-bc3c-03a718812bbf",
+      "Salesforce Opportunity ID": "006PH00000oVjorYAC",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "c9a566fez1b75z3b13zb71bz99b96434b0e9",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Ankhiyan Ranjan",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "095a2a44-8827-48f8-b979-8c63d497ce11",
+      "Salesforce Opportunity ID": "006PH00000thNJRYA2",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "be9562dez599ez3548z8291z079fafeb5e9b",
       "display_name": null,
       "Objective Name": "(Onboarding) Data Connections & Integrations",
@@ -441,7 +551,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-31T11:51:15.191Z",
-  "total": 20,
+  "fetched_at": "2027-01-01T11:51:13.937Z",
+  "total": 25,
   "im_name": "Ankhiyan Ranjan"
 }
