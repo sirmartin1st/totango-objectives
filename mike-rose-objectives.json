@@ -1,6 +1,116 @@
 {
   "objectives": [
     {
+      "objective_id": "01e5bb3cz3140z30f4z8fc1z186182eed5bd",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Mike Rose",
+      "CSM Owner": "Sophie Deziel",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "8a680489-7fa3-40c0-aeae-9ab36383974d",
+      "Salesforce Opportunity ID": "006PH00000usg21YAA",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "4bcd78d3z4e57z3f8cz9ccezb62e705f2d82",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Mike Rose",
+      "CSM Owner": "Nathan Roshelli",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "6c7d803e-0352-47c7-8e8e-b5113ed6225a",
+      "Salesforce Opportunity ID": "006PH00000rQCi9YAG",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "642c393fz7ca5z34ebz98cdzaa1592a87665",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Mike Rose",
+      "CSM Owner": "Mike Mauldin",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "00f66512-e4b3-4bcb-a121-7ce0910213da",
+      "Salesforce Opportunity ID": "006PH00000tSdGTYA0",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "b20c0a1cz928az3551zb1b8zd3f2c9806e0f",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Mike Rose",
+      "CSM Owner": "Nathan Roshelli",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "a0025a0b-fb8e-4919-bfff-9c5e211a98e7",
+      "Salesforce Opportunity ID": "006PH00000tHqfGYAS",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "fb0d907bz090ez34a2z9509z5fbd98f5b183",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Mike Rose",
+      "CSM Owner": "Bryan Bartolome",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "5a9cf653-c635-48a8-9656-1afdb9a8b7a5",
+      "Salesforce Opportunity ID": "006PH00000ws1fGYAQ",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "0fe4a45cz1ec9z3637zab7dz1deff9c6c522",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -123,7 +233,7 @@
       },
       "Pct Milestones Completed": 0,
       "Milestone Names": ",HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D",
-      "Onboarding Stage": "Client Kickoff",
+      "Onboarding Stage": "Setup",
       "Implementation Manager": "Mike Rose",
       "CSM Owner": "Ellen Bruns",
       "Objective Created Date": "2026-12-22",
@@ -529,7 +639,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-31T11:51:15.191Z",
-  "total": 24,
+  "fetched_at": "2027-01-01T11:51:13.937Z",
+  "total": 29,
   "im_name": "Mike Rose"
 }
