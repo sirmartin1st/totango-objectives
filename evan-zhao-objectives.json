@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "69e67396z7987z30dazaa33z4317c2675ceb",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Influencer Marketing",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 7,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Klear Influencer Profiles Viewed 90D,Klear eCommerce Connected Nbr,HS20 Klear Campaigns Opened 90D,,,HS20 Klear Campaigns Opened 90D,HS20 Klear Influencer Profiles Viewed 90D",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Evan Zhao",
+      "CSM Owner": "Stella Chu",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "6c3552ae-3560-4bfb-b333-a8cd9b5dc9a5",
+      "Salesforce Opportunity ID": "006PH00000snvnfYAA",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "fe92a324zcd66z3ac6z8f59zb46dc4b84b78",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Evan Zhao",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "100965c0-3231-4b1b-8e0e-4c642f58cc67",
+      "Salesforce Opportunity ID": "006PH00000xKf8KYAS",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "ad456a80z94dbz3583z9abczc647c79f1b65",
       "display_name": null,
       "Objective Name": "(Onboarding) Data Connections & Integrations",
@@ -111,7 +155,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-31T11:51:15.191Z",
-  "total": 5,
+  "fetched_at": "2027-01-01T11:51:13.937Z",
+  "total": 7,
   "im_name": "Evan Zhao"
 }
