@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "1d582ad8z8245z3142z93fdz822ca2e9d277",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Ma Concepcion Zapanta",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "c29c9322-e046-4d4d-9515-7e805a47afc2",
+      "Salesforce Opportunity ID": "006PH00000upXhdYAE",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "407c5d3bz2446z3d8azb28aza66a89937ec2",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -19,6 +41,28 @@
       "Objective Created Date": "2026-12-31",
       "Account ID": "828b7114-30e5-4faf-9111-de7f622f5b89",
       "Salesforce Opportunity ID": "006PH00000wmFBRYA2",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "f443ffebz67d4z3da1za5c2zd261aff1b0e7",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Ma Concepcion Zapanta",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "c29c9322-e046-4d4d-9515-7e805a47afc2",
+      "Salesforce Opportunity ID": "006PH00000upXhdYAE",
       "Objective Created By": null,
       "Objective Description": ""
     },
@@ -89,7 +133,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-31T11:51:15.191Z",
-  "total": 4,
+  "fetched_at": "2027-01-01T11:51:13.937Z",
+  "total": 6,
   "im_name": "Ma Concepcion Zapanta"
 }
