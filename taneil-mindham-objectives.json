@@ -1,6 +1,72 @@
 {
   "objectives": [
     {
+      "objective_id": "53a5af3ez27f7z3548zb984z9c6fb2a31b62",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Taneil Mindham",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "9af556d7-4a03-42f2-b979-86c02f113552",
+      "Salesforce Opportunity ID": "006PH00000wJa6PYAS",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "9726ffc5zaf4ez35f3z9974z23c5165054b7",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Taneil Mindham",
+      "CSM Owner": "Sapna Tej Manglani",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "33387e44-0fb7-4d5d-b8b8-8fce4e7d351e",
+      "Salesforce Opportunity ID": "006PH00000wPWbBYAW",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "cd3c4366z189cz335bzbff4zdebb358d50e0",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Taneil Mindham",
+      "CSM Owner": "Isabella Grassick",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "205f8c12-ee94-4aea-a767-6065d17e35e1",
+      "Salesforce Opportunity ID": "006PH00000vsvwXYAQ",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "b50c1a8dzbe03z3077zbc47zc75f547d6c70",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -617,7 +683,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-31T11:51:15.191Z",
-  "total": 28,
+  "fetched_at": "2027-01-01T11:51:13.937Z",
+  "total": 31,
   "im_name": "Taneil Mindham"
 }
