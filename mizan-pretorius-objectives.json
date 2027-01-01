@@ -1,6 +1,204 @@
 {
   "objectives": [
     {
+      "objective_id": "3f742c22zffdcz3b59z827az0513065fd650",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Mizan Pretorius",
+      "CSM Owner": null,
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "109dda4a-8e34-4e2e-9c9c-74fe829540ee",
+      "Salesforce Opportunity ID": "006PH00000wfwwIYAQ",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "4635bc43z1aa8z3ffdzaf5bzff0560bb4020",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 66.666664,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 2
+      },
+      "Pct Milestones Completed": 66.666664,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Mizan Pretorius",
+      "CSM Owner": "Birte Trochelmann",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "c01a751d-b733-4e4e-a323-7ee6ebdcc26d",
+      "Salesforce Opportunity ID": "006PH00000uctuTYAQ",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "4d42e593ze079z3f42z9295zc8a3de3a8e57",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Mizan Pretorius",
+      "CSM Owner": "Helena Herzberg",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "33a31777-9d39-49e9-9b1b-39c234c739b9",
+      "Salesforce Opportunity ID": "006PH00000oVjSHYA0",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "6178251azaa98z3368zb366zcf0fded51e3e",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Mizan Pretorius",
+      "CSM Owner": "Helena Ossanna",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "2239bc72-dd19-4cac-9ede-269418d1cfa8",
+      "Salesforce Opportunity ID": "006PH00000wh5flYAA",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "65e3db18zb5cdz3dabzbe5fza192b5b28a9a",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 66.666664,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 2
+      },
+      "Pct Milestones Completed": 66.666664,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,,HS20 Newsletters Articles Read 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Mizan Pretorius",
+      "CSM Owner": "Birte Trochelmann",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "cbc3fab7-77e7-4636-b9b9-f69e27c92ca2",
+      "Salesforce Opportunity ID": "006PH00000l2rmjYAA",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "844c96d1z16e0z3a27z95d9z19c3a48a3b77",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Journalist Outreach 90D,,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Mizan Pretorius",
+      "CSM Owner": "Helena Ossanna",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "2239bc72-dd19-4cac-9ede-269418d1cfa8",
+      "Salesforce Opportunity ID": "006PH00000wh5flYAA",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "9ceeddcazd15dz37cfzbcbcz57f9a880c96a",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Mizan Pretorius",
+      "CSM Owner": "Merle Johann",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "5ced395f-f60f-41f1-9515-e38a3ab583c1",
+      "Salesforce Opportunity ID": "006PH00000k5DBpYAM",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "dfa9a356z5f7az3285z85f0zbc9e4bf02aa2",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Media Relations Management",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 5,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": ",HS20 Journalist Outreach 90D,HS20 Media List Updates 90D,HS20 Media List Updates 90D,HS20 Journalist Outreach 90D",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Mizan Pretorius",
+      "CSM Owner": "Birte Trochelmann",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "c01a751d-b733-4e4e-a323-7ee6ebdcc26d",
+      "Salesforce Opportunity ID": "006PH00000uctuTYAQ",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "f69e2e5ezbb8cz333cza977zbdc51dda697f",
+      "display_name": null,
+      "Objective Name": "(Onboarding) Content Distribution",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 3,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "HS20 Newsletters Articles Read 90D,HS20 Newsletters Articles Read 90D,",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Mizan Pretorius",
+      "CSM Owner": "Helena Herzberg",
+      "Objective Created Date": "2026-12-31",
+      "Account ID": "33a31777-9d39-49e9-9b1b-39c234c739b9",
+      "Salesforce Opportunity ID": "006PH00000oVjSHYA0",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "c8ce428fzc790z37e2za764z4997e7cfe9db",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -331,7 +529,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2026-12-31T11:51:15.191Z",
-  "total": 15,
+  "fetched_at": "2027-01-01T11:51:13.937Z",
+  "total": 24,
   "im_name": "Mizan Pretorius"
 }
