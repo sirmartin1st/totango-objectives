@@ -1,6 +1,94 @@
 {
   "objectives": [
     {
+      "objective_id": "1f689c55zb9baz35e8z98d9z625eb948f026",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Jamie Korah",
+      "CSM Owner": "Franziska Adelmann",
+      "Objective Created Date": "2027-01-01",
+      "Account ID": "9a02bf88-c9ff-45a5-8fcf-7ff63937d44f",
+      "Salesforce Opportunity ID": "006PH00000t66MQYAY",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "b025642fz59f6z30b7z9237zdb7afa1b9251",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Jamie Korah",
+      "CSM Owner": "Maria Maceikianec",
+      "Objective Created Date": "2027-01-01",
+      "Account ID": "569a600b-1d0e-41a1-89c9-b3ddc5ec3f1d",
+      "Salesforce Opportunity ID": "006PH00000slxLhYAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "c7b14570z7450z33a1z8a97z38afd1005800",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Jamie Korah",
+      "CSM Owner": "Maria Maceikianec",
+      "Objective Created Date": "2027-01-01",
+      "Account ID": "9dfe3095-59cf-4111-9ddd-8ba05a99e337",
+      "Salesforce Opportunity ID": "006PH00000qI8POYA0",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "d100e8c5zbb42z3be7zb01bzc858a29f58c7",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Jamie Korah",
+      "CSM Owner": "Tirza Lammers",
+      "Objective Created Date": "2027-01-01",
+      "Account ID": "25d67884-d37a-4191-8e4e-a6bd4549e4f9",
+      "Salesforce Opportunity ID": "006PH00000qbknWYAQ",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "086012dcz0ff7z387dzb04cz54e1165ffdf2",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -441,7 +529,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2027-01-01T11:51:13.937Z",
-  "total": 20,
+  "fetched_at": "2027-01-02T11:51:12.242Z",
+  "total": 24,
   "im_name": "Jamie Korah"
 }
