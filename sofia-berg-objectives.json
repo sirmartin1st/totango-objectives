@@ -1,6 +1,72 @@
 {
   "objectives": [
     {
+      "objective_id": "37daf52bz60b7z39bfz871ez2004501ed9b4",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Sofia ?berg",
+      "CSM Owner": "David Samuelsson",
+      "Objective Created Date": "2027-01-01",
+      "Account ID": "7c3b67f9-8735-4515-9050-00f14e72d895",
+      "Salesforce Opportunity ID": "006PH00000shSWbYAM",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "5b391d1ezdeb5z35abz94e0z93a38eedd06e",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Sofia ?berg",
+      "CSM Owner": "Jakob Holst",
+      "Objective Created Date": "2027-01-01",
+      "Account ID": "b379063c-7fe5-4fef-a525-0e3afb5cb1e5",
+      "Salesforce Opportunity ID": "006PH00000vD8zpYAC",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "b0229c8bz8ff6z396bzaba3z0a6710e11bc5",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Sofia ?berg",
+      "CSM Owner": "David Samuelsson",
+      "Objective Created Date": "2027-01-01",
+      "Account ID": "0cc8764b-70ac-42c2-b676-f3a9348544fb",
+      "Salesforce Opportunity ID": "006Rf00000PxPNOIA3",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "6479ead8zb417z352cza45dz6c225dcb7902",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -595,7 +661,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2027-01-01T11:51:13.937Z",
-  "total": 27,
+  "fetched_at": "2027-01-02T11:51:12.242Z",
+  "total": 30,
   "im_name": "Sofia ?berg"
 }
