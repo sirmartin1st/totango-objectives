@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "1b03d396z197bz319dza836z5fcdffacd515",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Marius Zenker",
+      "CSM Owner": "Theda Jeinsen",
+      "Objective Created Date": "2027-01-01",
+      "Account ID": "81738012-ff3b-4c0c-b6f6-ec7973a27434",
+      "Salesforce Opportunity ID": "006PH00000l6rHuYAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "f1c3dc16z2f8bz3a16z815bze118c93d9caf",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Marius Zenker",
+      "CSM Owner": "Theda Jeinsen",
+      "Objective Created Date": "2027-01-01",
+      "Account ID": "33d81ad8-409b-4b2b-aa6a-b0590d160a6f",
+      "Salesforce Opportunity ID": "006PH00000kutQjYAI",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "0f83b620z3b95z3cf0z96e6z471bd29f49aa",
       "display_name": null,
       "Objective Name": "(Onboarding) Media Relations Management",
@@ -573,7 +617,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2027-01-01T11:51:13.937Z",
-  "total": 26,
+  "fetched_at": "2027-01-02T11:51:12.242Z",
+  "total": 28,
   "im_name": "Marius Zenker"
 }
