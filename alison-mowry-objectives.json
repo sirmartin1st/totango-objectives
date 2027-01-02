@@ -23,6 +23,28 @@
       "Objective Description": ""
     },
     {
+      "objective_id": "9f4650e0z761cz3d3dz9654z21604fd40886",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Client Kickoff",
+      "Implementation Manager": "Alison Mowry",
+      "CSM Owner": "Nathan Roshelli",
+      "Objective Created Date": "2027-01-01",
+      "Account ID": "d9577b9a-db3d-4b9b-b474-da6f9d55e728",
+      "Salesforce Opportunity ID": "006PH00000xTl4oYAC",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "05d1b593zb34dz3de3za067za900a086eb5a",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -793,7 +815,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2027-01-01T11:51:13.937Z",
-  "total": 36,
+  "fetched_at": "2027-01-02T11:51:12.242Z",
+  "total": 37,
   "im_name": "Alison Mowry"
 }
