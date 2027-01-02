@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "bbb3e38bzf097z3a75z833dzf52501dcafce",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Setup",
+      "Implementation Manager": "Naseraldin Kayemah",
+      "CSM Owner": "Khushboo Manghnani",
+      "Objective Created Date": "2027-01-01",
+      "Account ID": "cf094c13-263c-40e0-8ccc-16df7d2abd87",
+      "Salesforce Opportunity ID": "006PH00000mbmDKYAY",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "82ad40c7z2914z3a96zb0e6zf39474c06844",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -331,7 +353,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2027-01-01T11:51:13.937Z",
-  "total": 15,
+  "fetched_at": "2027-01-02T11:51:12.242Z",
+  "total": 16,
   "im_name": "Naseraldin Kayemah"
 }
