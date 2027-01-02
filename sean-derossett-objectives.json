@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "434dfc23z2dafz3122z803bz5ba659298d50",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Sean DeRossett",
+      "CSM Owner": null,
+      "Objective Created Date": "2027-01-01",
+      "Account ID": "6b74c183-dcff-43b3-9454-ae40a8e0f8a4",
+      "Salesforce Opportunity ID": "006PH00000wzaTOYAY",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "b27bfc91z60bdz3a4az8762z931e36ca8690",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -837,7 +859,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2027-01-01T11:51:13.937Z",
-  "total": 38,
+  "fetched_at": "2027-01-02T11:51:12.242Z",
+  "total": 39,
   "im_name": "Sean DeRossett"
 }
