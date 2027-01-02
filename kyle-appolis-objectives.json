@@ -1,6 +1,28 @@
 {
   "objectives": [
     {
+      "objective_id": "6b5ac2d9z451az35b2za7c9zf1c951061d36",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Kyle Appolis",
+      "CSM Owner": "Sapna Tej Manglani",
+      "Objective Created Date": "2027-01-01",
+      "Account ID": "f5b1c1c5-eca3-4fbf-b373-e49979546b08",
+      "Salesforce Opportunity ID": "006PH00000sEXkzYAG",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "07d57e7bz1048z3b63z9cd7zd6be15e3a920",
       "display_name": null,
       "Objective Name": "(Onboarding) Content Distribution",
@@ -45,7 +67,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2027-01-01T11:51:13.937Z",
-  "total": 2,
+  "fetched_at": "2027-01-02T11:51:12.242Z",
+  "total": 3,
   "im_name": "Kyle Appolis"
 }
