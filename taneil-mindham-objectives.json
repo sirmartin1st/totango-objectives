@@ -1,6 +1,50 @@
 {
   "objectives": [
     {
+      "objective_id": "34da3b98zd185z3ee3zb7bcz2416f3eeb908",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": null,
+      "Implementation Manager": "Taneil Mindham",
+      "CSM Owner": "Sapna Tej Manglani",
+      "Objective Created Date": "2027-01-01",
+      "Account ID": "33387e44-0fb7-4d5d-b8b8-8fce4e7d351e",
+      "Salesforce Opportunity ID": "006PH00000wPWbBYAW",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
+      "objective_id": "650ab02ez3330z3568zb68bz88a2b3bf7746",
+      "display_name": null,
+      "Objective Name": "(Onboarding) AI Visibility Tracking",
+      "Objective Status": "1",
+      "Milestones Progress": {
+        "number_of_overdue_milestones": 0,
+        "percentage_of_completed_milestones": 0,
+        "number_of_linked_milestones": 1,
+        "number_of_completed_milestones": 0
+      },
+      "Pct Milestones Completed": 0,
+      "Milestone Names": "",
+      "Onboarding Stage": "Internal Alignment",
+      "Implementation Manager": "Taneil Mindham",
+      "CSM Owner": "Isabella Grassick",
+      "Objective Created Date": "2027-01-01",
+      "Account ID": "205f8c12-ee94-4aea-a767-6065d17e35e1",
+      "Salesforce Opportunity ID": "006PH00000vsvwXYAQ",
+      "Objective Created By": null,
+      "Objective Description": ""
+    },
+    {
       "objective_id": "53a5af3ez27f7z3548zb984z9c6fb2a31b62",
       "display_name": null,
       "Objective Name": "(Onboarding) AI Visibility Tracking",
@@ -683,7 +727,7 @@
       "Objective Description": ""
     }
   ],
-  "fetched_at": "2027-01-01T11:51:13.937Z",
-  "total": 31,
+  "fetched_at": "2027-01-02T11:51:12.242Z",
+  "total": 33,
   "im_name": "Taneil Mindham"
 }
